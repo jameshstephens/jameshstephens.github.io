@@ -9,6 +9,5 @@ I am a PhD student in mathematics at Stanford University. I graduated from Colum
 
 ## Talks and notes
 
-In July 2026, at the 4th Simons Math Summer Workshop, I gave a lightning talk on branching-selection particle systems. [Slides](/stephens_scgp_2026.pdf). In this talk, I claimed a proof of a strong selection principle for a variant of N-BBM. [Here](/fkpp_strong_selection_v1-2.pdf) is a writeup.
-
+In July 2026, at the 4th Simons Math Summer Workshop, I gave a lightning talk on branching-selection particle systems. [Slides](/stephens_scgp_2026.pdf). 
 
