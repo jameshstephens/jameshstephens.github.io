@@ -11,3 +11,5 @@ I am a PhD student in mathematics at Stanford University. I graduated from Colum
 
 In July 2026, at the 4th Simons Math Summer Workshop, I gave a lightning talk on branching-selection particle systems. [Slides](/stephens_scgp_2026.pdf). 
 
+[Here](/lpp.md) is a discussion of a recent result. 
+
