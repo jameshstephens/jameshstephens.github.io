@@ -14,6 +14,13 @@ k &= \lfloor N^a\rfloor, & T &= N+k-1, \\
 \end{aligned}
 $$
 
+If $\xi$ has the GUE Tracy–Widom law, then
+$$
+\boxed{\frac{L(N,k)-\mathbb E L(N,k)}{\sigma d}
+       \ \Longrightarrow\ \xi-\mathbb E\xi.}
+\tag{T}
+$$
+
 
 ## Remarks on the Production of the Result
 
