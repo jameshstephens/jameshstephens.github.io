@@ -1,0 +1,93 @@
+---
+layout: default
+title: AI use in arXiv probability papers
+---
+<link rel="stylesheet" href="/assets/arxiv-tracker/tracker.css">
+
+<h2>AI use in arXiv probability papers</h2>
+
+<p>
+  Every new arXiv paper in probability (<code>math.PR</code>, including cross-lists) since January 2025
+  is downloaded and its full source searched for a claim that AI was used in the work. Papers are sorted
+  into three groups: <b>substantive use</b> (AI contributed to the mathematics: ideas, proofs, computations,
+  checking arguments, formalization, code), <b>other use</b> (writing, editing, literature search, or
+  unspecified), and <b>no claim</b>. The counts update daily.
+</p>
+
+<div id="tracker" class="trk" aria-busy="true">
+  <div class="trk-hero" id="trk-hero">
+    <div class="trk-hero-num" id="trk-hero-num">&nbsp;</div>
+    <div class="trk-hero-label" id="trk-hero-label">Loading data…</div>
+  </div>
+
+  <div class="trk-controls" role="group" aria-label="Filters">
+    <label>Range
+      <select id="trk-range">
+        <option value="90">Last 3 months</option>
+        <option value="365" selected>Last 12 months</option>
+        <option value="all">Since Jan 2025</option>
+      </select>
+    </label>
+    <label>Group by
+      <select id="trk-gran">
+        <option value="day">Day</option>
+        <option value="week" selected>Week</option>
+        <option value="month">Month</option>
+      </select>
+    </label>
+    <label>Papers
+      <select id="trk-listing">
+        <option value="all" selected>Primary + cross-lists</option>
+        <option value="primary">Primary only</option>
+        <option value="cross">Cross-lists only</option>
+      </select>
+    </label>
+    <label>Also listed in
+      <select id="trk-colist"><option value="">Any area</option></select>
+    </label>
+    <div class="trk-seg" role="radiogroup" aria-label="Show">
+      <button type="button" role="radio" aria-checked="true" data-mode="count">Counts</button>
+      <button type="button" role="radio" aria-checked="false" data-mode="share">Share</button>
+    </div>
+  </div>
+
+  <div class="trk-card">
+    <div class="trk-legend" id="trk-legend"></div>
+    <div class="trk-chart" id="trk-chart"></div>
+    <p class="trk-note" id="trk-chart-note"></p>
+    <details class="trk-table-view">
+      <summary>Table view</summary>
+      <div id="trk-table-wrap"></div>
+    </details>
+  </div>
+
+  <h3 id="trk-models-title">Which AI?</h3>
+  <p class="trk-sub" id="trk-models-sub"></p>
+  <div id="trk-models"></div>
+
+  <h3>By co-listed area</h3>
+  <p class="trk-sub">Papers in the current selection that are also listed in another arXiv area. Click a row to filter by it.</p>
+  <div id="trk-areas"></div>
+
+  <h3 id="trk-list-title">Papers</h3>
+  <div class="trk-chips" id="trk-chips" role="group" aria-label="Which papers to list"></div>
+  <ol class="trk-list" id="trk-list"></ol>
+  <button type="button" class="trk-more" id="trk-more" hidden>Show more</button>
+</div>
+
+<h3>How this works</h3>
+<p class="trk-method">
+  Paper metadata comes from arXiv's OAI-PMH feed. Each paper's LaTeX source (or its PDF, for PDF-only
+  submissions) is fetched once, comments and displayed math are stripped, and the text is searched for
+  AI models and tools (ChatGPT/GPT, Claude, Gemini, DeepSeek, …) and generic terms (LLM, “AI tools”, …).
+  Ambiguous names such as “Claude” only count near AI-related words. When a paper says the authors
+  <em>used</em> AI (an “AI use” statement, or a sentence like “we used Claude to …”), it is classified as
+  substantive if those sentences mention mathematical work, and as other use otherwise. The
+  classification is a heuristic, so each paper's quoted statement is shown and can be checked.
+  Dates are first-version submission dates (UTC). The last few days fill in as arXiv announces papers.
+  The code is
+  <a href="https://github.com/jameshstephens/jameshstephens.github.io/tree/main/_tracker">on GitHub</a>.
+  <span id="trk-updated"></span>
+</p>
+
+<script src="/assets/arxiv-tracker/tracker.js" defer></script>

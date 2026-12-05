@@ -1,0 +1,120 @@
+.trk, .trk-method {
+  --surface: #ffffff;
+  --ink: #191919;
+  --ink-2: #666666;
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+  --hair: rgba(11, 11, 11, 0.10);
+  --sub: #1b64be;      /* substantive use (blue 550) */
+  --wri: #84b9f3;      /* other AI use (blue 250) */
+  --none: #d9d9d9;     /* no claim */
+  --pend: #b3b3b3;     /* not yet scanned (hatched) */
+  --wash: rgba(37, 125, 224, 0.08);
+}
+
+.trk {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.trk h3 { font-family: Georgia, "Times New Roman", serif; font-size: 20px; margin: 36px 0 4px; }
+.trk-sub, .trk-note { color: var(--ink-2); font-size: 13px; margin: 0 0 12px; }
+.trk-method { font-size: 16px; }
+
+.trk-hero { margin: 24px 0 20px; }
+.trk-hero-num { font-size: 52px; font-weight: 600; line-height: 1.05; letter-spacing: -0.01em; }
+.trk-hero-label { color: var(--ink-2); max-width: 520px; }
+
+.trk-controls {
+  display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end;
+  margin: 0 0 14px;
+}
+.trk-controls label { display: flex; flex-direction: column; font-size: 12px; color: var(--ink-2); gap: 3px; }
+.trk select {
+  font: inherit; font-size: 14px; color: var(--ink);
+  border: 1px solid var(--axis); border-radius: 6px; padding: 4px 6px; background: var(--surface);
+}
+.trk-seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 6px; overflow: hidden; }
+.trk-seg button {
+  font: inherit; font-size: 14px; border: 0; background: var(--surface); color: var(--ink-2);
+  padding: 5px 10px; cursor: pointer;
+}
+.trk-seg button[aria-checked="true"] { background: var(--ink); color: #fff; }
+
+.trk-card { border: 1px solid var(--hair); border-radius: 10px; padding: 14px 14px 8px; }
+.trk-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--ink-2); margin-bottom: 6px; }
+.trk-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.trk-legend span[hidden] { display: none; }
+.trk-legend svg { flex: none; }
+.trk-chart { position: relative; }
+.trk-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.trk-chart svg:focus { outline: none; }
+.trk-chart svg:focus-visible { outline: 2px solid var(--sub); outline-offset: 4px; border-radius: 4px; }
+.trk-chart text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 11px; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.trk-col { cursor: pointer; }
+
+.trk-tip {
+  position: absolute; pointer-events: none; z-index: 2;
+  background: var(--surface); border: 1px solid var(--hair); border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+  padding: 8px 10px; font-size: 12px; min-width: 170px; white-space: nowrap;
+}
+.trk-tip .tt-h { color: var(--ink-2); margin-bottom: 4px; }
+.trk-tip .tt-r { display: flex; align-items: center; gap: 6px; }
+.trk-tip .tt-r b { font-weight: 600; color: var(--ink); min-width: 28px; text-align: right; font-variant-numeric: tabular-nums; }
+.trk-tip .tt-r span { color: var(--ink-2); }
+.trk-tip .tt-key { width: 10px; height: 3px; border-radius: 2px; flex: none; }
+.trk-tip .tt-f { color: var(--ink-2); margin-top: 4px; border-top: 1px solid var(--grid); padding-top: 4px; }
+
+.trk-table-view summary { font-size: 13px; color: var(--ink-2); cursor: pointer; margin: 4px 0; }
+.trk table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.trk th, .trk td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; }
+.trk th:first-child, .trk td:first-child { text-align: left; }
+.trk th { font-weight: 500; color: var(--ink-2); }
+#trk-table-wrap { max-height: 320px; overflow-y: auto; }
+
+.trk-hbar { display: grid; grid-template-columns: 210px 1fr; align-items: center; gap: 8px; margin: 6px 0; font-size: 13px; }
+.trk-hbar .lab { color: var(--ink); }
+.trk-hbar .track { display: flex; align-items: center; gap: 6px; }
+.trk-hbar .bar { height: 14px; background: var(--sub); border-radius: 0 4px 4px 0; min-width: 0; }
+.trk-hbar .val { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+.trk-areas tr { cursor: pointer; }
+.trk-areas tr:hover td, .trk-areas tr:focus-within td { background: var(--wash); }
+.trk-areas tr.on td { background: var(--wash); font-weight: 600; }
+.trk-areas button { all: unset; cursor: pointer; }
+.trk-areas button:focus-visible { outline: 2px solid var(--sub); outline-offset: 2px; }
+.trk-areas .mini { display: inline-block; height: 8px; border-radius: 0 3px 3px 0; background: var(--sub); vertical-align: middle; margin-right: 6px; }
+
+.trk-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+.trk-chips button {
+  font: inherit; font-size: 13px; border: 1px solid var(--axis); background: var(--surface);
+  border-radius: 999px; padding: 3px 10px; cursor: pointer; color: var(--ink-2);
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.trk-chips button[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); }
+.trk-chips .dot { width: 8px; height: 8px; border-radius: 50%; }
+
+.trk-list { list-style: none; padding: 0; margin: 0; }
+.trk-list li { border-top: 1px solid var(--grid); padding: 12px 0; }
+.trk-list .meta { font-size: 12px; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+.trk-list .badge { display: inline-flex; align-items: center; gap: 5px; color: var(--ink); font-weight: 500; }
+.trk-list .badge i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.trk-list .title { font-family: Georgia, "Times New Roman", serif; font-size: 17px; margin: 3px 0 6px; }
+.trk-list .title a { text-decoration: none; }
+.trk-list .title a:hover { text-decoration: underline; }
+.trk-list blockquote {
+  margin: 0; padding: 0 0 0 10px; border-left: 2px solid var(--grid); color: #444; font-size: 13.5px;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.trk-list blockquote.open { display: block; }
+.trk-list .expand { font: inherit; font-size: 12px; border: 0; background: none; color: var(--ink-2); padding: 2px 0; cursor: pointer; text-decoration: underline; }
+.trk-empty { color: var(--ink-2); font-size: 14px; padding: 12px 0; }
+.trk-more { font: inherit; font-size: 14px; margin: 10px 0; border: 1px solid var(--axis); background: var(--surface); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
+.trk-clear { font: inherit; font-size: 13px; border: 0; background: none; color: var(--ink-2); text-decoration: underline; cursor: pointer; padding: 0 0 0 6px; }
+
+@media (max-width: 600px) {
+  .trk-hero-num { font-size: 44px; }
+  .trk-hbar { grid-template-columns: 130px 1fr; }
+}
