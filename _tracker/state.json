@@ -1,5 +1,5 @@
 {
-"harvested_through": "2026-12-08",
+"harvested_through": "2026-12-09",
 "papers": {
 "2501.00703": {
 "c": [
@@ -9,6 +9,8 @@
 "math.PR"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 2,
 "t": "Information geometry for types in the large-$n$ limit of random matrices",
 "v": 2
 },
@@ -18,10 +20,25 @@
 "math.OC"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 2,
 "t": "A system of Schr\\\"odinger's problems and functional equations",
 "v": 2
 },
 "2501.00762": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…uan Liu, Lifeng Wang, Changcheng Li, and Maosong Sun. Graph neural networks: A review of methods and applications. AI Open, 1:57--81, 2020. [ZLLT21]zhang2021graph Xiao-Meng Zhang, Li Liang, Lin Liu, and Ming-Jing Tang. Graph neural ne…"
+}
+],
+"tier": "men"
+},
 "c": [
 "cs.LG",
 "math.DS",
@@ -29,6 +46,8 @@
 "stat.ML"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 2,
 "t": "Residual connections provably mitigate oversmoothing in graph neural networks",
 "v": 2
 },
@@ -37,6 +56,8 @@
 "math.PR"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 2,
 "t": "Macroscopic Hausdorff dimension of the level sets of the Airy processes",
 "v": 2
 },
@@ -47,6 +68,8 @@
 "math.PR"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 1,
 "t": "Solving McKean-Vlasov Equation by deep learning particle method",
 "v": 1
 },
@@ -55,6 +78,8 @@
 "math.PR"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 1,
 "t": "Central limit theorem for random walks in divergence free random drift field -- revisited",
 "v": 1
 },
@@ -64,6 +89,8 @@
 "math.PR"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 2,
 "t": "Wiener-type Criterion for the Removability of the Fundamental Singularity for the Heat Equation and its Consequences",
 "v": 2
 },
@@ -72,14 +99,48 @@
 "math.PR"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 3,
 "t": "An upper tail field of the KPZ fixed point",
 "v": 3
 },
 "2501.01079": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6.2",
+"x": "…Xiv in January 2025. That version contained a number of errors. In preparing the present version, the author used the large language models GPT-6.2 (OpenAI) and Claude Opus 5.5 (Anthropic) to check the arguments, to simplify some of the proofs, to strengthen some of the statements, to l…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…ained a number of errors. In preparing the present version, the author used the large language models GPT-6.2 (OpenAI) and Claude Opus 5.5 (Anthropic) to check the arguments, to simplify some of the proofs, to strengthen some of the statements, to locate and verify references, and to corr…"
+},
+{
+"f": "generic",
+"t": "large language models",
+"x": "…rsion was posted on arXiv in January 2025. That version contained a number of errors. In preparing the present version, the author used the large language models GPT-6.2 (OpenAI) and Claude Opus 5.5 (Anthropic) to check the arguments, to simplify some of the proofs, to strengthen some of the statemen…"
+}
+],
+"st": "Use of AI tools The results of this paper were mainly obtained in late 2024, and a first version was posted on arXiv in January 2025. In preparing the present version, the author used the large language models GPT-6.2 (OpenAI) and Claude Opus 5.5 (Anthropic) to check the arguments, to simplify some of the proofs, to strengthen some of the statements, to locate and verify references, and to correct and rewrite the text throughout.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
 "c": [
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 3,
 "t": "Spectral radius concentration for inhomogeneous random matrices with independent entries",
 "v": 3
 },
@@ -89,6 +150,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 1,
 "t": "Projected Spread Models",
 "v": 1
 },
@@ -98,6 +161,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 2,
 "t": "Unbounded rough drivers, rough PDEs and applications",
 "v": 2
 },
@@ -110,6 +175,8 @@
 "nlin.AO"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 2,
 "t": "The clock advance description of the Epidemic Type Aftershock Sequence (ETAS) model",
 "v": 2
 },
@@ -118,6 +185,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 2,
 "t": "Cutoff for non-negatively curved diffusions",
 "v": 2
 },
@@ -126,6 +195,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 1,
 "t": "A central limit theorem for the giant in a stochastic block model",
 "v": 1
 },
@@ -134,6 +205,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 1,
 "t": "Fluctuations of the giant of Poisson random graphs",
 "v": 1
 },
@@ -142,6 +215,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 2,
 "t": "On the Analysis of a Singular Stochastic Volterra Differential Equation driven by a Wiener Noise",
 "v": 2
 },
@@ -151,6 +226,8 @@
 "math.DS"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 1,
 "t": "Random walks and Lorentz processes",
 "v": 1
 },
@@ -159,6 +236,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 1,
 "t": "The Pseudospectrum of Random Compressions of Matrices",
 "v": 1
 },
@@ -169,6 +248,8 @@
 "math.NA"
 ],
 "d": "2025-01-01",
+"scan": "tex",
+"sv": 1,
 "t": "Order-one explicit approximations of random periodic solutions of semi-linear SDEs with multiplicative noise",
 "v": 1
 },
@@ -179,6 +260,8 @@
 "math.PR"
 ],
 "d": "2025-01-02",
+"scan": "tex",
+"sv": 1,
 "t": "Nesting of double-dimer loops: local fluctuations and convergence to the nesting field of CLE(4)",
 "v": 1
 },
@@ -189,6 +272,8 @@
 "math.PR"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 1,
 "t": "Viscosity Solutions of Fully second-order HJB Equations in the Wasserstein Space",
 "v": 1
 },
@@ -199,6 +284,8 @@
 "math.PR"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 2,
 "t": "Continuity of asymptotic entropy on wreath products",
 "v": 2
 },
@@ -210,6 +297,8 @@
 "math.PR"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 2,
 "t": "Beyond Non-Degeneracy: Revisiting Certainty Equivalent Heuristic for Online Linear Programming",
 "v": 2
 },
@@ -220,8 +309,10 @@
 "math.MP"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 5,
 "t": "Delocalization of One-Dimensional Random Band Matrices",
-"v": 4
+"v": 5
 },
 "2501.01750": {
 "c": [
@@ -230,6 +321,8 @@
 "math.PR"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 1,
 "t": "Decomposition of discontinuous flows of diffeomorphisms: jumpings, geometrical and topological aspects",
 "v": 1
 },
@@ -239,6 +332,8 @@
 "math.AP"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 2,
 "t": "Stochastic flows for H\\\"older drifts and transport/continuity equations with noise",
 "v": 2
 },
@@ -249,6 +344,8 @@
 "stat.TH"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 1,
 "t": "A Topological Proof of the Archimedean Axiom for Archimedean Copulas",
 "v": 1
 },
@@ -258,6 +355,8 @@
 "math.AP"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 1,
 "t": "Long time behavior of the stochastic 2D Navier-Stokes equations",
 "v": 1
 },
@@ -269,6 +368,8 @@
 "math.PR"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 1,
 "t": "Kinetic Model of the Emergence of Autocatalysis",
 "v": 1
 },
@@ -278,6 +379,8 @@
 "math.OC"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 1,
 "t": "Existence of optimal controls for stochastic partial differential equations with fully local monotone coefficients",
 "v": 1
 },
@@ -286,6 +389,8 @@
 "math.PR"
 ],
 "d": "2025-01-03",
+"scan": "tex",
+"sv": 2,
 "t": "Limit theorems for globally perturbed random walks",
 "v": 2
 },
@@ -294,6 +399,8 @@
 "math.PR"
 ],
 "d": "2025-01-04",
+"scan": "tex",
+"sv": 1,
 "t": "On a class of critical Markov branching processes with non-homogeneous Poisson immigration",
 "v": 1
 },
@@ -304,6 +411,8 @@
 "math.PR"
 ],
 "d": "2025-01-04",
+"scan": "tex",
+"sv": 1,
 "t": "How Associative Can a Non-Associative Moufang Loop Be?",
 "v": 1
 },
@@ -313,6 +422,8 @@
 "q-fin.MF"
 ],
 "d": "2025-01-04",
+"scan": "tex",
+"sv": 1,
 "t": "On the entropy minimal martingale measure in the exponential Ornstein-Uhlenbeck stochastic volatility model",
 "v": 1
 },
@@ -322,6 +433,8 @@
 "math.CO"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 4,
 "t": "On the jump of the cover time in random geometric graphs",
 "v": 4
 },
@@ -332,6 +445,8 @@
 "physics.soc-ph"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 1,
 "t": "Limiting distributions of generalized money exchange models",
 "v": 1
 },
@@ -342,16 +457,33 @@
 "q-fin.RM"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 1,
 "t": "Second order asymptotics for discounted aggregate claims of continuous-time renewal risk models with constant interest force",
 "v": 1
 },
 "2501.02553": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "language model",
+"x": "…eddefending and (ii) providing quantitative privacy guarantee when the dataset used for training contains sensitive information, such as a language model trained on private emails. In both examples, the framework is quite similar: given a randomized algorithm assigning to a dataset some distr…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.PR",
 "math.ST",
 "stat.TH"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 1,
 "t": "Upper and lower bounds on TVD and KLD between centered elliptical distributions in high-dimensional setting",
 "v": 1
 },
@@ -360,6 +492,8 @@
 "math.PR"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 1,
 "t": "There are no geodesic hubs in the Brownian sphere",
 "v": 1
 },
@@ -368,6 +502,8 @@
 "math.PR"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 2,
 "t": "The density of zeros of random power series with stationary complex Gaussian coefficients",
 "v": 2
 },
@@ -377,6 +513,8 @@
 "math.CA"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 2,
 "t": "Probabilistic frames and Wasserstein distances",
 "v": 2
 },
@@ -389,6 +527,8 @@
 "math.PR"
 ],
 "d": "2025-01-05",
+"scan": "nosrc",
+"sv": 4,
 "t": "Parsings of Stationary Processes, Stopping Times and the Fundamental Pointwise Convergence Theorems of Ergodic Theory",
 "v": 4
 },
@@ -398,6 +538,8 @@
 "math.PR"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 1,
 "t": "Major-minor mean field games: common noise helps",
 "v": 1
 },
@@ -406,6 +548,8 @@
 "math.PR"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 1,
 "t": "Constructing stochastic flows of kernels",
 "v": 1
 },
@@ -414,6 +558,8 @@
 "math.PR"
 ],
 "d": "2025-01-05",
+"scan": "tex",
+"sv": 3,
 "t": "On the components of random geometric graphs in the dense limit",
 "v": 3
 },
@@ -424,6 +570,8 @@
 "math.MP"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "A maximum principle for the Coulomb gas: microscopic density bounds, confinement estimates, and high temperature limits",
 "v": 1
 },
@@ -436,6 +584,8 @@
 "stat.TH"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 2,
 "t": "A Large-Dimensional Analysis of ESPRIT DoA Estimation: Inconsistency and a Correction via RMT",
 "v": 2
 },
@@ -444,6 +594,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Conditioning to avoid bounded sets for a one-dimensional L\\'{e}vy processes",
 "v": 1
 },
@@ -452,6 +604,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 4,
 "t": "Stochastic Calculus via Stopping Derivatives",
 "v": 4
 },
@@ -464,6 +618,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 2,
 "t": "Multi-indexed Orthogonal Polynomials of a Discrete Variable and Exactly Solvable Birth and Death Processes",
 "v": 2
 },
@@ -472,6 +628,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Chemical Distance for the Level Sets of the Gaussian Free Field",
 "v": 1
 },
@@ -480,6 +638,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Yamada-Watanabe uniqueness results for SPDEs driven by Wiener and pure jump processes",
 "v": 1
 },
@@ -488,6 +648,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 4,
 "t": "Homogenization and corrector results for the stochastic non-homogeneous incompressible Navier-Stokes equations with rapid oscillation",
 "v": 4
 },
@@ -498,6 +660,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 4,
 "t": "Improved Approximation Algorithms for Orthogonally Constrained Problems Using Semidefinite Optimization",
 "v": 4
 },
@@ -508,6 +672,8 @@
 "math.MP"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Growth-fragmentations, Brownian cone excursions and SLE(6) explorations of a quantum disc",
 "v": 1
 },
@@ -517,6 +683,8 @@
 "math.AP"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Propagation of chaos for multi-species moderately interacting particle systems up to Newtonian singularity",
 "v": 1
 },
@@ -527,6 +695,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 3,
 "t": "A probabilistic proof of Euler's pentagonal number theorem",
 "v": 3
 },
@@ -536,6 +706,8 @@
 "math.CO"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Parking on the Random Recursive Tree",
 "v": 1
 },
@@ -544,6 +716,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "$q$-deformed Perelomov-Popov measures and quantized free probability",
 "v": 1
 },
@@ -557,6 +731,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 5,
 "t": "When Should Selfish Miners Double-Spend?",
 "v": 5
 },
@@ -565,6 +741,8 @@
 "math.PR"
 ],
 "d": "2025-01-04",
+"scan": "tex",
+"sv": 1,
 "t": "Markov branching process with infinite variance and non-homogeneous immigration with infinite mean",
 "v": 1
 },
@@ -575,6 +753,8 @@
 "stat.TH"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Modeling directional monotonicity with copulas",
 "v": 1
 },
@@ -583,6 +763,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Aspects of a randomly growing cluster in $\\reals^d,d\\geq 2",
 "v": 1
 },
@@ -593,14 +775,18 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 3,
 "t": "The hard-core model in graph theory",
-"v": 2
+"v": 3
 },
 "2501.03389": {
 "c": [
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Rabbit Hunting using Set Theory and Probability",
 "v": 1
 },
@@ -610,6 +796,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 2,
 "t": "On the upper tail of star counts in random graphs",
 "v": 2
 },
@@ -620,6 +808,8 @@
 "math.FA"
 ],
 "d": "2025-01-06",
+"scan": "tex",
+"sv": 1,
 "t": "Sharp two-weight inequality for fractional maximal operators",
 "v": 1
 },
@@ -629,6 +819,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Benjamini-Schramm limits of high genus translation surfaces: research announcement",
 "v": 1
 },
@@ -641,6 +833,8 @@
 "math.MP"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Analyticity of the pressure function for products of matrices",
 "v": 1
 },
@@ -649,6 +843,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "An estimation of Fisher information bound for distribution-dependent SDEs driven by fractional Brownian motion with small noise",
 "v": 1
 },
@@ -658,6 +854,8 @@
 "math.DS"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Pullback measure attractors for non-autonomous stochastic FitzHugh-Nagumo system with distribution dependence on unbounded domains",
 "v": 1
 },
@@ -666,10 +864,25 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 2,
 "t": "On the spectral radius and the characteristic polynomial of a random matrix with independent elements and a variance profile",
 "v": 2
 },
 "2501.03668": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial Intelligence",
+"x": "…ilier C. Boutilier, R. Dearden, and M. Goldszmidt. Stochastic dynamic programming with factored representations. Artificial Intelligence., 121 0 (1): 0 49--107, 2000. [Sabbadin et al.(2012)Sabbadin, Peyrard, and Forsell]Sabbadin1 R. Sabbadin, N. Pey…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.OC",
 "math-ph",
@@ -677,6 +890,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Controlling the low-temperature Ising model using spatiotemporal Markov decision theory",
 "v": 1
 },
@@ -687,6 +902,8 @@
 "stat.TH"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Finite-sample properties of the trimmed mean",
 "v": 1
 },
@@ -697,6 +914,8 @@
 "stat.TH"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "An explicit link between graphical models and Gaussian Markov random fields on metric graphs",
 "v": 1
 },
@@ -706,15 +925,32 @@
 "math.CV"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Spectral representation of correlation functions for zeros of Gaussian power series with stationary coefficients",
 "v": 1
 },
 "2501.03725": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…their gratitude to Dr. Ikuo Takeda of Shimane University for providing a part of the water quality data used in this paper. Declaration of generative AI in scientific writing The authors did not use generative AI for scientific writing of this manuscript. 1 1. Introduction 1.1 Study…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.PR",
 "math.DS"
 ],
 "d": "2025-01-07",
+"scan": "pdf",
+"sv": 3,
 "t": "Stochastic volatility model with long memory for water quantity-quality dynamics",
 "v": 3
 },
@@ -723,6 +959,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Several facts about Theodor Wittstein, Gaetano Balducci, and some expressions of the net single premiums under their mortality assumption",
 "v": 1
 },
@@ -731,6 +969,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Dormancy in random environment: Symmetric exclusion",
 "v": 1
 },
@@ -745,6 +985,8 @@
 "stat.TH"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Concentration of Empirical First-Passage Times",
 "v": 1
 },
@@ -753,6 +995,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 2,
 "t": "Temporal regularity for the stochastic heat equation with rough dependence in space",
 "v": 2
 },
@@ -763,6 +1007,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 2,
 "t": "A regularized transportation cost stemming from entropic approximation",
 "v": 2
 },
@@ -771,6 +1017,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 1,
 "t": "Self-Normalized Moderate Deviations for Degenerate U-Statistics",
 "v": 1
 },
@@ -781,6 +1029,8 @@
 "math.MP"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 2,
 "t": "Mixing times for the open ASEP at the triple point",
 "v": 2
 },
@@ -792,6 +1042,8 @@
 "math.PR"
 ],
 "d": "2025-01-06",
+"scan": "pdf",
+"sv": 2,
 "t": "New probabilistic methods for physics",
 "v": 2
 },
@@ -802,6 +1054,8 @@
 "math.PR"
 ],
 "d": "2025-01-07",
+"scan": "tex",
+"sv": 2,
 "t": "Asymptotic Normality of Divisors of Random Holomorphic Sections on Non-compact Complex Manifolds",
 "v": 2
 },
@@ -810,6 +1064,8 @@
 "math.PR"
 ],
 "d": "2025-01-08",
+"scan": "pdf",
+"sv": 1,
 "t": "Asymptotics of survival probabilities and lower tail probability problem",
 "v": 1
 },
@@ -819,6 +1075,8 @@
 "math.PR"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 2,
 "t": "Heat Kernel Estimates for Schr\\\"odinger Operators with Decay at Infinity on Parabolic Manifolds",
 "v": 2
 },
@@ -827,6 +1085,8 @@
 "math.PR"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 4,
 "t": "Local Convergence near Equilibria for Distribution-Dependent SDEs in a Generalized Kantorovich--Rubinstein Metric",
 "v": 4
 },
@@ -836,14 +1096,31 @@
 "math.CV"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 2,
 "t": "Some Gaussianity criteria for Khinchin families",
 "v": 2
 },
 "2501.04554": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "A.I.",
+"x": "…block Proc. Fifth Berkeley Symp. Math. Stat. Prob., 2:1236-1249, 1965. DHSW22 Denisov D., Hinrichs G., Sakhanenko A.I. and V.Wachtel. Crossing an asymptotically square root boundary by the Brownian motion. Proceedings of the Steklov I…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.PR"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 1,
 "t": "Random walks with square-root boundaries: the case of exact boundaries $g(t)=c\\sqrt{t+b}-a$",
 "v": 1
 },
@@ -853,6 +1130,8 @@
 "math.FA"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 1,
 "t": "Weighted Besov spaces on Heisenberg groups and applications to the Parabolic Anderson model",
 "v": 1
 },
@@ -861,10 +1140,27 @@
 "math.PR"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 2,
 "t": "Maximum gap in complex Ginibre matrices",
 "v": 2
 },
 "2501.04656": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…of [ref]. To better navigate through the paper, we invite the reader to look at the table of contents on the first page. AI Declaration All mathematical ideas, arguments, and proofs in this paper were developed entirely by the authors, without AI assistance. We…"
+}
+],
+"st": "We used AI only to help us track the dependence of the constant on and in [ref], and to assist with the prose and exposition in Sections [ref]--[ref].",
+"tier": "wri",
+"uf": []
+},
 "c": [
 "math.FA",
 "math.AP",
@@ -873,6 +1169,8 @@
 "math.PR"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 2,
 "t": "Sharp Quantitative Stability for the Pr\\'ekopa-Leindler and Borell-Brascamp-Lieb Inequalities",
 "v": 2
 },
@@ -882,6 +1180,8 @@
 "math.OC"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 5,
 "t": "Quadratic-form Optimal Transport",
 "v": 5
 },
@@ -890,6 +1190,8 @@
 "math.PR"
 ],
 "d": "2025-01-08",
+"scan": "tex",
+"sv": 1,
 "t": "Limiting behavior of mixed coherent systems with L\\'evy-frailty Marshall-Olkin failure times",
 "v": 1
 },
@@ -901,6 +1203,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Properties of the one-component Coulomb gas on a sphere with two macroscopic external charges",
 "v": 1
 },
@@ -909,6 +1213,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "A probabilistic study of the set of stationary solutions to spatial kinetic-type equations",
 "v": 1
 },
@@ -917,6 +1223,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Random Tessellations -- An Overview of Models",
 "v": 1
 },
@@ -926,6 +1234,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Transition pathways for a class of degenerate stochastic dynamical systems with L\\'evy noise",
 "v": 1
 },
@@ -935,6 +1245,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Dynamics and Wong-Zakai approximations of stochastic nonlocal PDEs with long time memory",
 "v": 1
 },
@@ -945,10 +1257,25 @@
 "math.MP"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 2,
 "t": "The supercritical phase of the $\\varphi^4$ model is well behaved",
 "v": 2
 },
 "2501.05380": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…n many changes: the growth of the Internet, the web, mobile communications, social networks, platforms, data centers, machine learning, and AI. Given this, it is reasonable that the attention of the performance evaluation community has been elsewhere. To the best of our kn…"
+}
+],
+"tier": "men"
+},
 "c": [
 "quant-ph",
 "cs.NI",
@@ -956,6 +1283,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Optimal Scheduling in a Quantum Switch",
 "v": 1
 },
@@ -966,6 +1295,8 @@
 "math.MP"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "The Ising model: Highlights and perspectives",
 "v": 1
 },
@@ -975,6 +1306,8 @@
 "math.DS"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 3,
 "t": "Entropy Theory for Random Walks on Lie Groups",
 "v": 3
 },
@@ -983,6 +1316,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Limit theorems for the generator of a symmetric Levy process with the delta potential",
 "v": 1
 },
@@ -992,6 +1327,8 @@
 "math.PR"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Heat Kernel Estimates for Schr\\\"odinger Operators in the Domain Above a Bounded Lipschitz Function",
 "v": 1
 },
@@ -1002,6 +1339,8 @@
 "math.SP"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Enumeration of walks in multidimensional orthants and reflection groups",
 "v": 1
 },
@@ -1011,6 +1350,8 @@
 "math.CO"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Lonely passenger problem: the more buses there are, the more lonely passengers there will be",
 "v": 1
 },
@@ -1019,6 +1360,8 @@
 "math.PR"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Simulations of multivariate gamma distributions and multifactor gamma distributions",
 "v": 1
 },
@@ -1027,6 +1370,8 @@
 "math.PR"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Symmetry Analysis of Semi-Linear Partial Differential Equations and Forward Backward Stochastic Differential Equations",
 "v": 1
 },
@@ -1035,6 +1380,8 @@
 "math.PR"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Averaging over the circles the gaussian free field in the Poincar{\\'e} disk",
 "v": 1
 },
@@ -1046,6 +1393,8 @@
 "math.PR"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Exploring Metastability in Ising models: critical droplets, energy barriers and exit time",
 "v": 1
 },
@@ -1055,6 +1404,8 @@
 "math.AP"
 ],
 "d": "2025-01-10",
+"scan": "tex",
+"sv": 1,
 "t": "Existence, uniqueness and asymptotic stability of invariant measures for the stochastic Allen-Cahn-Navier-Stokes system with singular potential",
 "v": 1
 },
@@ -1064,6 +1415,8 @@
 "math.PR"
 ],
 "d": "2025-01-04",
+"scan": "tex",
+"sv": 1,
 "t": "Minkowski type functions on probability distributions",
 "v": 1
 },
@@ -1073,6 +1426,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Linear Algebraic Truncation Algorithm with A Posteriori Error Bounds for Computing Markov Chain Equilibrium Gradients",
 "v": 1
 },
@@ -1085,6 +1440,8 @@
 "math.PR"
 ],
 "d": "2025-01-11",
+"scan": "tex",
+"sv": 2,
 "t": "Strong Low Degree Hardness for Stable Local Optima in Spin Glasses",
 "v": 2
 },
@@ -1094,6 +1451,8 @@
 "math.PR"
 ],
 "d": "2025-01-11",
+"scan": "tex",
+"sv": 1,
 "t": "Efficient stochastic simulation of piecewise-deterministic Markov processes and its application to the Morris-Lecar model of neural dynamics",
 "v": 1
 },
@@ -1102,16 +1461,33 @@
 "math.PR"
 ],
 "d": "2025-01-11",
+"scan": "tex",
+"sv": 3,
 "t": "Convergence rate for the coupon collector's problem with Stein's method",
 "v": 3
 },
 "2501.06547": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Large language models",
+"x": "…sitions, volume 9. Walter de Gruyter, 2011. gruver2024large N. Gruver, M. Finzi, S. Qiu, and A. G. Wilson. Large language models are zero-shot time series forecasters. Advances in Neural Information Processing Systems, 36, 2024. han2023optim…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.ST",
 "math.PR",
 "stat.TH"
 ],
 "d": "2025-01-11",
+"scan": "tex",
+"sv": 4,
 "t": "Pathwise guessing in categorical time series with unbounded alphabets",
 "v": 4
 },
@@ -1122,6 +1498,8 @@
 "math.PR"
 ],
 "d": "2025-01-11",
+"scan": "tex",
+"sv": 2,
 "t": "Mean-field behavior of the quantum Ising susceptibility and a new lace expansion for the classical Ising model",
 "v": 2
 },
@@ -1130,6 +1508,8 @@
 "math.PR"
 ],
 "d": "2025-01-11",
+"scan": "tex",
+"sv": 2,
 "t": "Non-Gaussianity of invariant measures to SPDEs in Da Prato-Debussche regime",
 "v": 2
 },
@@ -1138,6 +1518,8 @@
 "math.PR"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 5,
 "t": "On the speed of coming down from infinity for subcritical branching processes with pairwise interactions",
 "v": 5
 },
@@ -1151,6 +1533,8 @@
 "q-fin.PM"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 2,
 "t": "Sequential Portfolio Selection under Latent Side Information-Dependence Structure: Optimality and Universal Learning Algorithms",
 "v": 2
 },
@@ -1160,6 +1544,8 @@
 "math.AP"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 1,
 "t": "Dirichlet problem for diffusions with jumps",
 "v": 1
 },
@@ -1168,6 +1554,8 @@
 "math.PR"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 1,
 "t": "Invariant measure for the process viewed from the particle for 2D random walks in Dirichlet environment",
 "v": 1
 },
@@ -1176,6 +1564,8 @@
 "math.PR"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 4,
 "t": "Modularity of preferential attachment graphs",
 "v": 4
 },
@@ -1185,6 +1575,8 @@
 "math.AP"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 1,
 "t": "The fluctuation behaviour of the stochastic point vortex model with common noise",
 "v": 1
 },
@@ -1194,6 +1586,8 @@
 "math.PR"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 1,
 "t": "The slicing conjecture via small ball estimates",
 "v": 1
 },
@@ -1203,6 +1597,8 @@
 "math.PR"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 1,
 "t": "Stable characterization of diagonal heat kernel upper bounds for symmetric Dirichlet forms",
 "v": 1
 },
@@ -1212,6 +1608,8 @@
 "q-fin.MF"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 1,
 "t": "Discrete-time weak approximation of a Black-Scholes model with drift and volatility Markov switching",
 "v": 1
 },
@@ -1222,6 +1620,8 @@
 "stat.TH"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 1,
 "t": "Best-possible bounds on the set of copulas with a given value of Gini's gamma",
 "v": 1
 },
@@ -1230,6 +1630,8 @@
 "math.PR"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 3,
 "t": "Tightness criteria for random compact sets of cadlag paths",
 "v": 3
 },
@@ -1242,15 +1644,34 @@
 "stat.TH"
 ],
 "d": "2025-01-12",
+"scan": "tex",
+"sv": 2,
 "t": "Monotone Curve Estimation via Convex Duality",
 "v": 2
 },
 "2501.07023": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…xt of Bayesian Inference (see e.g. [cite]). This makes this type of tree very useful in some sub-areas of computer science such as artificial intelligence and machine learning, where they are used in particular to study probabilistic and learning algorithms, such as decision trees, which allow…"
+}
+],
+"st": "This makes this type of tree very useful in some sub-areas of computer science such as artificial intelligence and machine learning, where they are used in particular to study probabilistic and learning algorithms, such as decision trees, which allow to classify data and make predictions of future outcomes based on probabilities derived from previously known data.",
+"tier": "sub",
+"uf": []
+},
 "c": [
 "math.PR",
 "math.LO"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 2,
 "t": "Probability Trees",
 "v": 2
 },
@@ -1260,6 +1681,8 @@
 "math.NT"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 1,
 "t": "Gaussian Processes Generated By Monotonically Modulated Stationary Kernels",
 "v": 1
 },
@@ -1271,16 +1694,33 @@
 "physics.soc-ph"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 1,
 "t": "Applied Probability Insights into Nonlinear Epidemic Dynamics with Independent Jumps",
 "v": 1
 },
 "2501.07115": {
+"ai": {
+"f": [
+"other"
+],
+"s": [
+{
+"f": "other",
+"t": "Llama2",
+"x": "…ariable conditional variance and expectation functions. Disclosure During the preparation of this work the authors used Llama2 in order to improve readability. After using this tool, the authors reviewed and edited the content as needed and take full responsibility…"
+}
+],
+"tier": "men"
+},
 "c": [
 "stat.AP",
 "math.PR",
 "stat.ME"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 1,
 "t": "Quality Control of Lifetime Drift in Discrete Electrical Parameters in Semiconductor Devices via Transition Modeling",
 "v": 1
 },
@@ -1292,6 +1732,8 @@
 "math.PR"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 1,
 "t": "Free energy of spherical Coulomb gases with point charges",
 "v": 1
 },
@@ -1300,6 +1742,8 @@
 "math.PR"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 2,
 "t": "Large deviation principle for the stationary solutions of stochastic functional differential equations with infinite delay",
 "v": 2
 },
@@ -1308,6 +1752,8 @@
 "math.PR"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 3,
 "t": "Spectral Criteria for the Asymptotics of Local Functionals of Gaussian Fields and Their Application to Nodal Volumes and Critical Points",
 "v": 3
 },
@@ -1317,6 +1763,8 @@
 "math.PR"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 5,
 "t": "The Return Times Theorem, Auto-Correlation and Sequences with an Empty Fourier-Bohr Spectrum",
 "v": 5
 },
@@ -1325,6 +1773,8 @@
 "math.PR"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 2,
 "t": "Weak rough kernel comparison via PPDEs for integrated Volterra processes",
 "v": 2
 },
@@ -1334,6 +1784,8 @@
 "math.PR"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 1,
 "t": "Uniform large-scale $\\varepsilon$-regularity for entropic optimal transport",
 "v": 1
 },
@@ -1346,6 +1798,8 @@
 "math.SP"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 2,
 "t": "Spectral distribution of the free Jacobi process with equal rank projections",
 "v": 2
 },
@@ -1354,6 +1808,8 @@
 "math.PR"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 1,
 "t": "Extreme values of the mass distribution associated with a tetravariate quasi-copula",
 "v": 1
 },
@@ -1364,10 +1820,35 @@
 "stat.TH"
 ],
 "d": "2025-01-13",
+"scan": "nosrc",
+"sv": 3,
 "t": "Nonparametric estimation of the multivariate Spearman's footrule: a further discussion",
 "v": 3
 },
 "2501.07738": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6",
+"x": "…eq:cutoff-time holds, and with -probability , the chain exhibits cutoff. Acknowledgements The authors used AI tools (GPT-6 Astra) to check grammar, and improve the writing. The mathematical results and proofs were developed independently by the authors. This wor…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…, [ref] holds, and with -probability , the chain exhibits cutoff. Acknowledgements The authors used AI tools (GPT-6 Astra) to check grammar, and improve the writing. The mathematical results and proofs were developed independently by the auth…"
+}
+],
+"st": "Acknowledgements The authors used AI tools (GPT-6 Astra) to check grammar, and improve the writing.",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
 "c": [
 "math.PR",
 "math-ph",
@@ -1377,6 +1858,8 @@
 "stat.TH"
 ],
 "d": "2025-01-13",
+"scan": "tex",
+"sv": 3,
 "t": "Mixing time and cutoff for the noisy SIS model on graphs",
 "v": 3
 },
@@ -1386,6 +1869,8 @@
 "math.CO"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 2,
 "t": "Monochromatic Subgraphs in Randomly Colored Dense Multiplex Networks",
 "v": 2
 },
@@ -1394,6 +1879,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 2,
 "t": "Strong existence, pathwise uniqueness and chains of collisions in infinite Brownian particle systems",
 "v": 2
 },
@@ -1402,6 +1889,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Extreme semilinear copulas",
 "v": 1
 },
@@ -1411,6 +1900,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 3,
 "t": "Quadratic variation and local times of the horizontal component of the Peano curve (square filling curve)",
 "v": 3
 },
@@ -1425,6 +1916,8 @@
 "stat.TH"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Some observations on the ambivalent role of symmetries in Bayesian inference problems",
 "v": 1
 },
@@ -1433,6 +1926,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Exact convergence rate of spectral radius of complex Ginibre to Gumbel distribution",
 "v": 1
 },
@@ -1443,6 +1938,8 @@
 "stat.ML"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Convergence Analysis of Real-time Recurrent Learning (RTRL) for a class of Recurrent Neural Networks",
 "v": 1
 },
@@ -1454,6 +1951,8 @@
 "math.RA"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 3,
 "t": "Renormalising Feynman diagrams with multi-indices",
 "v": 3
 },
@@ -1466,6 +1965,8 @@
 "q-bio.QM"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Avoiding subtraction and division of stochastic signals using normalizing flows: NFdeconvolve",
 "v": 1
 },
@@ -1476,16 +1977,33 @@
 "stat.TH"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Detecting Abrupt Changes in Point Processes: Fundamental Limits and Applications",
 "v": 1
 },
 "2501.08425": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Language Models",
+"x": "…Rate in Training Neural Networks. 33rd Conference on Neural Information Processing Systems, 2019. Malladietal2023 Fine-Tuning Language Models with Just Forward Passes. MallladiLyuPanigrahiArora2022 S. Malladi, K. Lyu, A. Panigrahi, S. Arora On the SDEs and Scali…"
+}
+],
+"tier": "men"
+},
 "c": [
 "cs.LG",
 "math.AP",
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 3,
 "t": "Is Stochastic Gradient Descent Effective? A PDE Perspective on Machine Learning processes",
 "v": 3
 },
@@ -1495,6 +2013,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 2,
 "t": "Critical Exponents on Hyperbolic Surfaces with Long Boundaries and the Asymptotic Weil-Petersson Form",
 "v": 2
 },
@@ -1504,6 +2024,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Formulation a new SIR model with non-local mobility",
 "v": 1
 },
@@ -1513,6 +2035,8 @@
 "math.DS"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Noise stability on hyperbolic groups",
 "v": 1
 },
@@ -1523,6 +2047,8 @@
 "math.MP"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 4,
 "t": "Delocalization of a general class of random block Schr\\\"odinger operators",
 "v": 4
 },
@@ -1532,6 +2058,8 @@
 "math.MG"
 ],
 "d": "2025-01-15",
+"scan": "pdf",
+"sv": 1,
 "t": "Expected extremal area of facets of random polytopes",
 "v": 1
 },
@@ -1540,6 +2068,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 2,
 "t": "Optimal $W_1$ and Berry-Esseen bound between the spectral radius of large Chiral non-Hermitian random matrices and Gumbel",
 "v": 2
 },
@@ -1548,6 +2078,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "The voter model on random regular graphs with random rewiring",
 "v": 1
 },
@@ -1556,6 +2088,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 3,
 "t": "The variance-gamma product distribution",
 "v": 3
 },
@@ -1566,6 +2100,8 @@
 "q-fin.MF"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "Eigenvector Overlaps of Random Covariance Matrices and their Submatrices",
 "v": 1
 },
@@ -1578,6 +2114,8 @@
 "stat.TH"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "Differentiability and overlap concentration in optimal Bayesian inference",
 "v": 1
 },
@@ -1586,6 +2124,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "On Erlang Queue with Multiple Arrivals and its Time-changed Variant",
 "v": 1
 },
@@ -1596,6 +2136,8 @@
 "math.MP"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 2,
 "t": "On the Lyapunov exponent for the random field Ising transfer matrix, in the critical case",
 "v": 2
 },
@@ -1605,6 +2147,8 @@
 "math.OC"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 2,
 "t": "Markov decision processes: on the convergence of the Monte-Carlo first visit algorithm",
 "v": 2
 },
@@ -1614,6 +2158,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 2,
 "t": "Connecting SPDE to SGMs",
 "v": 2
 },
@@ -1623,16 +2169,33 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "Supports of quasi-copulas",
 "v": 1
 },
 "2501.08939": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial Intelligence",
+"x": "…lore additional dependence concepts in multivariate settings. Use of AI tools declaration The authors declare that they have not used Artificial Intelligence (AI) tools in the creation of this article. Acknowledgments The authors acknowledge the comments of the reviewers, the support of the…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.ST",
 "math.PR",
 "stat.TH"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "Total positivity and dependence of order statistics",
 "v": 1
 },
@@ -1643,6 +2206,8 @@
 "stat.TH"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "The Berry-Esseen Bound for High-dimensional Self-normalized Sums",
 "v": 1
 },
@@ -1653,6 +2218,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "$p$-Energy forms on fractals: recent progress",
 "v": 1
 },
@@ -1663,6 +2230,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "Least-Squares Problem Over Probability Measure Space",
 "v": 1
 },
@@ -1671,6 +2240,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "Reliability of three-state k-out-of-n:G system with non-homogeneous Markov dependent components",
 "v": 1
 },
@@ -1681,10 +2252,25 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 2,
 "t": "Universal geometric non-embedding of random regular graphs",
 "v": 2
 },
 "2501.09173": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial Intelligence",
+"x": "…s, pages 68--85, Berlin, Heidelberg, 1982. Springer Berlin Heidelberg. Hutter2005universal M. Hutter. Universal Artificial Intelligence. Springer Berlin Heidelberg, 2005. Icard-draft T. Icard. Resource rationality. online book draft…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.OC",
 "cs.SY",
@@ -1692,6 +2278,8 @@
 "math.PR"
 ],
 "d": "2025-01-09",
+"scan": "tex",
+"sv": 1,
 "t": "Formalising the intentional stance 2: a coinductive approach",
 "v": 1
 },
@@ -1700,6 +2288,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "Existence of Periodic and Stationary Solutions to Distribution-Dependent SDEs",
 "v": 1
 },
@@ -1710,6 +2300,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 3,
 "t": "Predicting the depth of the most recent common ancestor of a random sample of $k$ species: the impact of phylogenetic tree shape",
 "v": 3
 },
@@ -1718,6 +2310,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 2,
 "t": "A diffusion limit for Markov chains with log-linear interaction on a graph",
 "v": 2
 },
@@ -1726,6 +2320,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "On reflected L\\'evy processes with collapse",
 "v": 1
 },
@@ -1735,6 +2331,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "New Approaches to the Monotonicity Inequality for Linear Stochastic PDEs",
 "v": 1
 },
@@ -1745,6 +2343,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "On the distribution of the statistical sum related to BSC",
 "v": 1
 },
@@ -1753,6 +2353,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 2,
 "t": "Edge Exchangeable Graphs: Connectedness, Gaussianity and Completeness",
 "v": 2
 },
@@ -1761,6 +2363,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 2,
 "t": "Time-changed multiparameter Poisson processes and martingales",
 "v": 2
 },
@@ -1769,6 +2373,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "SIR on locally converging dynamic random graphs",
 "v": 1
 },
@@ -1777,6 +2383,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "Peierls bounds from random Toom contours",
 "v": 1
 },
@@ -1785,6 +2393,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "Ill-posedness of the pure-noise Dean-Kawasaki equation",
 "v": 1
 },
@@ -1796,6 +2406,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "Faber-Krahn inequality for the heat content on quantum graphs via random walk expansion",
 "v": 1
 },
@@ -1809,6 +2421,8 @@
 "q-fin.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "Convergence of a Deep BSDE solver with jumps",
 "v": 1
 },
@@ -1817,6 +2431,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 2,
 "t": "Asymptotic behavior of clusters in hierarchical species sampling models",
 "v": 2
 },
@@ -1826,6 +2442,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 2,
 "t": "BN-Pool: Bayesian Nonparametric Pooling for Graphs",
 "v": 2
 },
@@ -1835,6 +2453,8 @@
 "math.PR"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 1,
 "t": "On the local well-posedness of fractionally dissipated primitive equations with transport noise",
 "v": 1
 },
@@ -1843,6 +2463,8 @@
 "math.PR"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 2,
 "t": "On Carath\\'eodory approximate scheme for a class of one-dimensional doubly perturbed diffusion processes",
 "v": 2
 },
@@ -1851,6 +2473,8 @@
 "math.PR"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 1,
 "t": "A stochastic process defined via the random permutation divisors",
 "v": 1
 },
@@ -1860,14 +2484,31 @@
 "math.DS"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 1,
 "t": "Rates of memory loss for null recurrent Markov chains",
 "v": 1
 },
 "2501.10226": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…x of in the orthonormal basis discussed at the beginning of this section, and . Let . It is a multi-index indexed by see [ref] and [ref]. By Equations [ref] and [ref], we have . Hence, by Lemma lem: description…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.PR"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 2,
 "t": "Zeros and critical points of Gaussian fields: cumulants asymptotics and limit theorems",
 "v": 2
 },
@@ -1878,6 +2519,8 @@
 "stat.TH"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 2,
 "t": "Martingale Approach to Gambler's Ruin Problem for Correlated Random Walks",
 "v": 2
 },
@@ -1886,6 +2529,8 @@
 "math.PR"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 2,
 "t": "Strong law of large numbers for a branching random walk among Bernoulli traps",
 "v": 2
 },
@@ -1895,6 +2540,8 @@
 "math.AP"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 1,
 "t": "Almost global existence for the stochastic Navier-Stokes equations with small $H^{1/2}$ data",
 "v": 1
 },
@@ -1905,6 +2552,8 @@
 "math.PR"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 1,
 "t": "Resolution of Erd\\H{o}s' problems about unimodularity",
 "v": 1
 },
@@ -1914,6 +2563,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "tex",
+"sv": 1,
 "t": "Discrete time stochastic impulse control with delay",
 "v": 1
 },
@@ -1923,6 +2574,8 @@
 "math.PR"
 ],
 "d": "2025-01-15",
+"scan": "tex",
+"sv": 1,
 "t": "A Generalized Benford Framework for Threat Identification in Counter-Intelligence",
 "v": 1
 },
@@ -1932,6 +2585,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 2,
 "t": "Evaluating Gaussianity of heterogeneous fractional Brownian motion",
 "v": 2
 },
@@ -1945,6 +2600,8 @@
 "stat.OT"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 1,
 "t": "Simulation of Random LR Fuzzy Intervals",
 "v": 1
 },
@@ -1953,6 +2610,8 @@
 "math.PR"
 ],
 "d": "2025-01-17",
+"scan": "tex",
+"sv": 2,
 "t": "Poisson statistics, vanishing correlations, and extremal particle limits for symmetric exclusion in d > 1",
 "v": 2
 },
@@ -1961,6 +2620,8 @@
 "math.PR"
 ],
 "d": "2025-01-18",
+"scan": "tex",
+"sv": 2,
 "t": "Coexistence of Species in a Competition Model on Random Geometric Graphs",
 "v": 2
 },
@@ -1969,14 +2630,31 @@
 "math.PR"
 ],
 "d": "2025-01-18",
+"scan": "tex",
+"sv": 1,
 "t": "Critical radii and suprema of random waves over Riemannian manifolds",
 "v": 1
 },
 "2501.10820": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…the title STORM: Stochastics for Time-Space Risk Models (Grant No.\\ 274410). The second-named author was supported by the 6G-life and ScaDS.AI Dresden/Leipzig projects. Introduction In this paper we study the asymptotic behaviour of a normalized and…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.PR"
 ],
 "d": "2025-01-18",
+"scan": "tex",
+"sv": 1,
 "t": "Functional limit theorems for a time-changed multidimensional Wiener process",
 "v": 1
 },
@@ -1985,6 +2663,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 5,
 "t": "Mean Field Backward Stochastic Differential Equations with Double Mean Reflections",
 "v": 5
 },
@@ -1994,6 +2674,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 2,
 "t": "Binary Galton-Watson trees with mutations",
 "v": 2
 },
@@ -2006,6 +2688,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 1,
 "t": "The stochastic porous medium equation in one dimension",
 "v": 1
 },
@@ -2014,6 +2698,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 6,
 "t": "Well-posedness of kinetic McKean-Vlasov equations",
 "v": 6
 },
@@ -2022,6 +2708,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 2,
 "t": "Continuity of the Revuz correspondence under the absolute continuity condition",
 "v": 2
 },
@@ -2031,6 +2719,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 2,
 "t": "Gaussian Correlation via Inverse Brascamp-Lieb",
 "v": 2
 },
@@ -2040,6 +2730,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 4,
 "t": "Almost sure bounds for weighted sums of Rademacher random multiplicative functions",
 "v": 4
 },
@@ -2048,6 +2740,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 1,
 "t": "Isolated vertices in two duplication-divergence models with edge deletion",
 "v": 1
 },
@@ -2059,6 +2753,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 1,
 "t": "On Gegenbauer polynomials and Wronskian determinants of trigonometric functions",
 "v": 1
 },
@@ -2068,6 +2764,8 @@
 "math.CO"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 1,
 "t": "Random Subwords and Billiard Walks in Affine Weyl Groups",
 "v": 1
 },
@@ -2076,6 +2774,8 @@
 "math.PR"
 ],
 "d": "2025-01-19",
+"scan": "tex",
+"sv": 2,
 "t": "Multivariate Poisson approximation of joint subgraph counts in random graphs via size-biased couplings",
 "v": 2
 },
@@ -2087,6 +2787,8 @@
 "math.CO"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "Local Limits of Small World Networks",
 "v": 2
 },
@@ -2097,6 +2799,8 @@
 "stat.TH"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "A Bayesian sequential soft classification problem for a Brownian motion's drift",
 "v": 1
 },
@@ -2105,15 +2809,42 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "Iterated Poisson Processes for Catastrophic Risk Modeling in Ruin Theory",
 "v": 2
 },
 "2501.11379": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ir kind feedback and advice. Declaration of generative AI in the writing process During the preparation of this work, the author used ChatGPT to improve spelling, grammar and style. After using this tool, the author reviewed and edited the content as needed and takes full responsi…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…oof Acknowledgments The author warmly thanks Manon Michel and Arnaud Guillin for their kind feedback and advice. Declaration of generative AI in the writing process During the preparation of this work, the author used ChatGPT to improve spelling, grammar and style. After using th…"
+}
+],
+"st": "Declaration of generative AI in the writing process During the preparation of this work, the author used ChatGPT to improve spelling, grammar and style. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
 "c": [
 "math.PR",
 "cond-mat.stat-mech"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "Steady state and mixing of two run-and-tumble particles interacting through jamming and attractive forces",
 "v": 1
 },
@@ -2124,6 +2855,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 5,
 "t": "Global Regularity Estimates for Optimal Transport via Entropic Regularisation",
 "v": 5
 },
@@ -2134,6 +2867,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 3,
 "t": "Trace Reconstruction of First-Order Reed-Muller Codewords Using Run Statistics",
 "v": 3
 },
@@ -2144,6 +2879,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "Large deviations for sticky-reflecting Brownian motion with boundary diffusion",
 "v": 1
 },
@@ -2152,6 +2889,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "Brochette first-passage percolation",
 "v": 1
 },
@@ -2161,6 +2900,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "A threshold for Poisson behavior of non-stationary product measures",
 "v": 2
 },
@@ -2170,15 +2911,32 @@
 "math.MG"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "The distance problem via subadditivity",
 "v": 2
 },
 "2501.11573": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial Intelligence",
+"x": "…Development Fund (Grant No. UDF01003336) and is partly supported by the Guangdong Provincial Key Laboratory of Mathematical Foundations for Artificial Intelligence (Grant No. 2023B1212010001). Wang's work is supported by the Provincial Natural Science Research Project of Anhui Colleges (2022AH050067).…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.PR",
 "stat.AP"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "Second-order Asymptotic Analysis of Tail Probabilities of Bidimensional Randomly Weighted Sums",
 "v": 2
 },
@@ -2187,6 +2945,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "On the time constant of high dimensional first passage percolation, revisited",
 "v": 1
 },
@@ -2196,6 +2956,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "The Probability that a Random Triangle in a Cube is Obtuse",
 "v": 1
 },
@@ -2204,6 +2966,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "Inference for dynamic Erd\\H{o}s-R\\'enyi random graphs under regime switching",
 "v": 2
 },
@@ -2213,6 +2977,8 @@
 "q-fin.ST"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "Mean-Field Limits for Nearly Unstable Hawkes Processes",
 "v": 1
 },
@@ -2222,6 +2988,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 3,
 "t": "Nonuniform expansion and diffusive noise imply random horseshoes and random Young towers",
 "v": 3
 },
@@ -2231,6 +2999,8 @@
 "math.CO"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "A Probabilistic Parking Process and Labeled IDLA",
 "v": 2
 },
@@ -2240,6 +3010,8 @@
 "math.PR"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "Proportion of Nilpotent Subgroups in Finite Groups and Their Properties",
 "v": 2
 },
@@ -2251,6 +3023,8 @@
 "stat.CO"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "Counting the number of group orbits by marrying the Burnside process with importance sampling",
 "v": 2
 },
@@ -2261,6 +3035,8 @@
 "math.MP"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 1,
 "t": "Order of fluctuations of the free energy in the positive semi-definite MSK model at critical temperature",
 "v": 1
 },
@@ -2271,6 +3047,8 @@
 "stat.CO"
 ],
 "d": "2025-01-20",
+"scan": "tex",
+"sv": 2,
 "t": "Non-Reversible Langevin Algorithms for Constrained Sampling",
 "v": 2
 },
@@ -2279,6 +3057,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "Freidlin-Wentzell type exit-time estimates for time-inhomogeneous diffusions and their applications",
 "v": 1
 },
@@ -2287,6 +3067,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 2,
 "t": "Averaging principles and central limit theorems for multiscale McKean-Vlasov stochastic systems",
 "v": 2
 },
@@ -2295,6 +3077,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 2,
 "t": "Large Deviations for Slow-Fast Mean-Field Diffusions",
 "v": 2
 },
@@ -2304,6 +3088,8 @@
 "math.CA"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 3,
 "t": "It\\^o formula for planarly branched rough paths",
 "v": 3
 },
@@ -2314,15 +3100,32 @@
 "math.DS"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "A trajectorial approach to the gradient flow of McKean-Vlasov SDEs with mobility",
 "v": 1
 },
 "2501.11941": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…(A. H. Fan) LAMFA, UMR 7352 CNRS, University of Picardie, 33 rue Saint Leu, 80039 Amiens, France and Wuhan Institute for Math \\& AI, Wuhan University, Wuhan 430072, China ai-hua.fan@u-picardie.fr Evgeny Verbitskiy (E. Verbitskiy) Mathematical…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.DS",
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "Computation of Lyapunov exponents of matrix products",
 "v": 1
 },
@@ -2331,14 +3134,31 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 2,
 "t": "Quenched scaling limit of critical percolation clusters on Galton-Watson trees",
 "v": 2
 },
 "2501.12170": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…ance martin.krejca@polytechnique.edu Diffusion processes pervade numerous areas of AI, abstractly modeling the dynamics of exchanging, oftentimes volatile, information in networks. A central question is how long the informati…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "Gradually Declining Immunity Retains the Exponential Duration of Immunity-Free Diffusion",
 "v": 1
 },
@@ -2349,6 +3169,8 @@
 "math.MP"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 2,
 "t": "A quadratic BSDE approach to normalization for the finite volume 2D sine-Gordon model in the finite ultraviolet regime",
 "v": 2
 },
@@ -2358,6 +3180,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "The random graph process is globally synchronizing",
 "v": 1
 },
@@ -2370,6 +3194,8 @@
 "stat.TH"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "Quantitative Error Bounds for Scaling Limits of Stochastic Iterative Algorithms",
 "v": 1
 },
@@ -2378,6 +3204,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "Asymptotics of Some Feynman-Kac Functionals",
 "v": 1
 },
@@ -2387,6 +3215,8 @@
 "q-bio.PE"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "An individual-based stochastic model reveals strong constraints on allometric relationships with minimal metabolic and ecological assumptions",
 "v": 1
 },
@@ -2399,6 +3229,8 @@
 "math.QA"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 3,
 "t": "Stochastic Calculus and Hochschild Homology",
 "v": 3
 },
@@ -2408,6 +3240,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "Colouring random Hasse diagrams and box-Delaunay graphs",
 "v": 1
 },
@@ -2416,6 +3250,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "On large deviation probabilities for self-normalized sums of random variables",
 "v": 1
 },
@@ -2425,6 +3261,8 @@
 "math.OC"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 2,
 "t": "Freidlin-Wentzell solutions of discrete Hamilton Jacobi equations",
 "v": 2
 },
@@ -2434,6 +3272,8 @@
 "math.PR"
 ],
 "d": "2025-01-21",
+"scan": "tex",
+"sv": 1,
 "t": "Major Index Distribution",
 "v": 1
 },
@@ -2444,6 +3284,8 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 2,
 "t": "Optimal Rebate Design: Incentives, Competition and Efficiency in Auction Markets",
 "v": 2
 },
@@ -2454,15 +3296,32 @@
 "math.MP"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "Limit shape of the leaky Abelian sandpile model with multiple layers",
 "v": 1
 },
 "2501.12688": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…J. H. Holland, Adaptation in natural and artificial systems: an introductory analysis with applications to biology, control, and artificial intelligence, University of Michigan Press, Ann Arbor, 1975. Ken10 J. Kennedy, Particle swarm optimization, in Encyclopedia of…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.AP",
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "Replicator dynamics as the large population limit of a discrete Moran process in the weak selection regime: A proof via Eulerian specification",
 "v": 1
 },
@@ -2472,16 +3331,43 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 3,
 "t": "Constrained mean-field control with singular controls: Existence, stochastic maximum principle and constrained FBSDE",
 "v": 3
 },
 "2501.12763": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "Chat GPT",
+"x": "…g that our results remain valid without any restriction on the sign of . AI declaration We generated the figures with the help of AI (Chat GPT-6 Astra). All other parts of this manuscript are solely the work of the authors. Proofs Notational simplifications From now on,…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…hat improved the readability of this manuscript, and for noting that our results remain valid without any restriction on the sign of . AI declaration We generated the figures with the help of AI (Chat GPT-6 Astra). All other parts of this manuscript are solely the work of the…"
+}
+],
+"st": "AI declaration We generated the figures with the help of AI (Chat GPT-6 Astra).",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
 "c": [
 "math.PR",
 "math.DS",
 "math.NT"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 2,
 "t": "On a Problem of Kac concerning Anisotropic Lacunary Sums",
 "v": 2
 },
@@ -2490,6 +3376,8 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "On Elephant Random Walk with Random Memory",
 "v": 1
 },
@@ -2499,6 +3387,8 @@
 "math.DS"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 4,
 "t": "Stability of travelling wave solutions to reaction-diffusion equations driven by additive noise with H\\\"older continuous paths",
 "v": 4
 },
@@ -2507,6 +3397,8 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "Uniform temporal trees",
 "v": 1
 },
@@ -2515,6 +3407,8 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "A new cutoff criterion for non-negatively curved chains",
 "v": 1
 },
@@ -2525,6 +3419,8 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "Higher-Order Ambiguity Attitudes",
 "v": 1
 },
@@ -2533,6 +3429,8 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "Likelihood-Based Root State Reconstruction on a Tree: Sensitivity to Parameters and Applications",
 "v": 1
 },
@@ -2544,6 +3442,8 @@
 "stat.TH"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 2,
 "t": "Continuity of the Distribution Function of the argmax of a Gaussian Process",
 "v": 2
 },
@@ -2555,6 +3455,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "Linear extrapolation for the graph of function of single variable based on walks",
 "v": 1
 },
@@ -2564,6 +3466,8 @@
 "math.MG"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "Visibility and intersection density for Boolean models in hyperbolic space",
 "v": 2
 },
@@ -2573,6 +3477,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "Error bounds in a smooth metric for Brownian approximation of dynamical systems via Stein's method",
 "v": 2
 },
@@ -2583,6 +3489,8 @@
 "math.DS"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "Synchronization by noise for traveling pulses",
 "v": 1
 },
@@ -2591,6 +3499,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "Linearization of ergodic McKean SDEs and applications",
 "v": 2
 },
@@ -2601,6 +3511,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "Dual-Domain Exponent of Maximum Mutual Information Decoding",
 "v": 2
 },
@@ -2612,6 +3524,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "Large Deviations in Switching Diffusion: from Free Cumulants to Dynamical Transitions",
 "v": 2
 },
@@ -2620,6 +3534,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "Regularizing random points by deleting a few",
 "v": 1
 },
@@ -2630,10 +3546,25 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "On entropy-constrained Gaussian channel capacity via the moment problem",
 "v": 2
 },
 "2501.13820": {
+"ai": {
+"f": [
+"openai"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…oxy , then Any Bernoulli, binomial, and Poisson random variable is sub-Poisson with variance proxy . ChatGPT claims that Bernoulli is sub-Poisson w/ Let . Then . Let . Let us write w…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.ST",
 "cs.LG",
@@ -2641,6 +3572,8 @@
 "stat.TH"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "Consistent spectral clustering in sparse tensor block models",
 "v": 2
 },
@@ -2650,6 +3583,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 2,
 "t": "Cutting a unit square and permuting blocks",
 "v": 2
 },
@@ -2659,6 +3594,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "Spikes can transmit neurons' subthreshold membrane potentials",
 "v": 1
 },
@@ -2667,6 +3604,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 4,
 "t": "Moments of generalized fractional polynomial processes",
 "v": 4
 },
@@ -2676,6 +3615,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "Connections between coupling and Ishii-Lions methods for tug-of-war with noise stochastic games",
 "v": 1
 },
@@ -2685,6 +3626,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "On Extended Concentration Inequalities for Fast JL Embeddings of Infinite Sets",
 "v": 1
 },
@@ -2693,6 +3636,8 @@
 "math.PR"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "Reliability of coherent systems whose operating life is defined by the lifetime and power of the components",
 "v": 1
 },
@@ -2702,6 +3647,8 @@
 "math.OC"
 ],
 "d": "2025-01-23",
+"scan": "tex",
+"sv": 1,
 "t": "The Wasserstein Space of Stochastic Processes in Continuous Time",
 "v": 1
 },
@@ -2710,6 +3657,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 2,
 "t": "The critical velocity of the bullet process appears pathwise",
 "v": 2
 },
@@ -2718,6 +3667,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 2,
 "t": "Hitting probabilities, thermal capacity, and Hausdorff dimension results for the Brownian sheet",
 "v": 2
 },
@@ -2726,6 +3677,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 7,
 "t": "Anticipated backward stochastic Volterra integral equations and their applications to nonzero-sum stochastic differential games",
 "v": 7
 },
@@ -2735,6 +3688,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Probabilistic interpretation of quantum field theories",
 "v": 1
 },
@@ -2743,6 +3698,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "First passage locations for two-dimensional lattice random walks and the bell-shape",
 "v": 1
 },
@@ -2753,6 +3710,8 @@
 "math.MP"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 3,
 "t": "Mesoscopic Edge Universality of Orthogonal Polynomial Ensembles",
 "v": 3
 },
@@ -2761,6 +3720,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 2,
 "t": "Poisson representations for tree-indexed Markov chains",
 "v": 2
 },
@@ -2774,6 +3735,8 @@
 "stat.TH"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Statistical Verification of Linear Classifiers",
 "v": 1
 },
@@ -2782,6 +3745,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Mixing for Poisson representable processes and consequences for the Ising model and the contact process",
 "v": 1
 },
@@ -2793,6 +3758,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Diffusive transport on the real line: semi-contractive gradient flows and their discretization",
 "v": 1
 },
@@ -2803,10 +3770,27 @@
 "stat.TH"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "On the multidimensional elephant random walk with stops",
 "v": 1
 },
 "2501.14660": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "large language models",
+"x": "…ts increases. In classical machine learning, mixture of experts have been extensively used in several contexts, including transformer-based large language models (LLMs) [8, 16, 24, 40]. We consider a uniform mixture of N identical experts: 1 \u0002 f (θ i,N , x), N N FN (\u0002 N , x):= (1.2) i=1 where…"
+}
+],
+"st": "In classical machine learning, mixture of experts have been extensively used in several contexts, including transformer-based large language models (LLMs) [8, 16, 24, 40].",
+"tier": "wri",
+"uf": []
+},
 "c": [
 "math-ph",
 "cs.LG",
@@ -2814,6 +3798,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "pdf",
+"sv": 2,
 "t": "Mean-field limit from general mixtures of experts to quantum neural networks",
 "v": 2
 },
@@ -2822,6 +3808,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Analytic continuation of time in Brownian motion. Stochastic distributions approach",
 "v": 1
 },
@@ -2832,6 +3820,8 @@
 "math.MP"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 2,
 "t": "Limit theorems for the number of sign and level-set clusters of the Gaussian free field",
 "v": 2
 },
@@ -2841,6 +3831,8 @@
 "math.PR"
 ],
 "d": "2025-01-22",
+"scan": "tex",
+"sv": 1,
 "t": "Sharp exact recovery threshold for two-community Euclidean random graphs",
 "v": 1
 },
@@ -2849,6 +3841,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Dynamics and large deviations for fractional stochastic partial differential equations with L\\'evy noise",
 "v": 1
 },
@@ -2858,6 +3852,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "How fast extinction occurs in bisexual populations with size-depending mating dynamics?",
 "v": 1
 },
@@ -2868,6 +3864,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 14,
 "t": "On the Optimality of Gaussian Code-books for Signaling over a Two-Users Weak Gaussian Interference Channel",
 "v": 14
 },
@@ -2877,10 +3875,25 @@
 "math.AP"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Certain results on uniform circle random covering problems",
 "v": 1
 },
 "2501.14974": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…l privacy, HDP and PDP, PMHDE, private algorithms, statistical efficiency Introduction Recently, the adoption of AI (artificial intelligence)- whose success relies on data- by many scientific fields has brought an increased focus on data privacy. Many entities collect individuall…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.ST",
 "cs.CR",
@@ -2890,6 +3903,8 @@
 "stat.TH"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 4,
 "t": "Private Minimum Hellinger Distance Estimation via Hellinger Distance Differential Privacy",
 "v": 4
 },
@@ -2899,6 +3914,8 @@
 "math.CA"
 ],
 "d": "2025-01-25",
+"scan": "tex",
+"sv": 1,
 "t": "The largest slice of fractal percolation",
 "v": 1
 },
@@ -2908,6 +3925,8 @@
 "math.PR"
 ],
 "d": "2025-01-25",
+"scan": "tex",
+"sv": 2,
 "t": "Sampling with time-changed Markov processes",
 "v": 2
 },
@@ -2919,6 +3938,8 @@
 "math.PR"
 ],
 "d": "2025-01-25",
+"scan": "tex",
+"sv": 1,
 "t": "On Spectral Approach to the Synthesis of Shaping Filters",
 "v": 1
 },
@@ -2927,6 +3948,8 @@
 "math.PR"
 ],
 "d": "2025-01-25",
+"scan": "tex",
+"sv": 1,
 "t": "Thermodynamical limits for models of car-sharing systems: the Autolib example",
 "v": 1
 },
@@ -2938,6 +3961,8 @@
 "math.OC"
 ],
 "d": "2025-01-25",
+"scan": "tex",
+"sv": 1,
 "t": "Turing in the shadows of Nobel and Abel: an algorithmic story behind two recent prizes",
 "v": 1
 },
@@ -2947,6 +3972,8 @@
 "math.PR"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 1,
 "t": "Periodic solutions for McKean-Vlasov SDEs under periodic distribution-dependent Lyapunov conditions",
 "v": 1
 },
@@ -2956,6 +3983,8 @@
 "math.CO"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 5,
 "t": "The Integrable Snake Model",
 "v": 5
 },
@@ -2965,6 +3994,8 @@
 "math.AP"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 2,
 "t": "Uniform-in-time propagation of chaos for the Cucker--Smale model",
 "v": 2
 },
@@ -2975,6 +4006,8 @@
 "math.NA"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 1,
 "t": "Randomised Euler-Maruyama method for SDEs with H\\\"older continuous drift coefficient",
 "v": 1
 },
@@ -2983,6 +4016,8 @@
 "math.PR"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 1,
 "t": "McKean-Vlasov processes of bridge type",
 "v": 1
 },
@@ -2991,6 +4026,8 @@
 "math.PR"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 1,
 "t": "$\\mathbb{L}^p$-solution of generalized BSDEs in a general filtration with stochastic monotone coefficients",
 "v": 1
 },
@@ -2999,6 +4036,8 @@
 "math.PR"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 2,
 "t": "Iterated Ergodic Theorems and Erd\\\" os--R\\' enyi law of large numbers",
 "v": 2
 },
@@ -3009,6 +4048,8 @@
 "stat.TH"
 ],
 "d": "2025-01-26",
+"scan": "tex",
+"sv": 2,
 "t": "Random Processes with Stationary Increments and Intrinsic Random Functions on the Real Line",
 "v": 2
 },
@@ -3021,6 +4062,8 @@
 "stat.TH"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 3,
 "t": "Hard edge asymptotics of correlation functions between singular values and eigenvalues",
 "v": 3
 },
@@ -3031,6 +4074,8 @@
 "math.MP"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 1,
 "t": "Hydrodynamic limit for an active-passive exclusion process",
 "v": 1
 },
@@ -3041,6 +4086,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "A divisor generating $q$-series and cumulants arising from random graphs",
 "v": 2
 },
@@ -3051,6 +4098,8 @@
 "math.MP"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "Liouville Brownian motion and quantum cones in dimension $d > 2$",
 "v": 2
 },
@@ -3060,10 +4109,25 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "\\'Etude statistique du facteur premier m\\'edian, 3 : lois de r\\'epartition",
 "v": 2
 },
 "2501.16055": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial Intelligence",
+"x": "…L. Bottou, Stochastic learning, in Advanced Lectures on Machine Learning, O. Bousquet and U. von Luxburg, eds., Lecture Notes in Artificial Intelligence, LNAI 3176, Springer Verlag, Berlin, 2004, pp. 146--168. Bottou2009 height 2pt depth -1.6pt width 23pt,…"
+}
+],
+"tier": "men"
+},
 "c": [
 "math.NA",
 "cs.NA",
@@ -3071,6 +4135,8 @@
 "stat.ML"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "Random Reshuffling for Stochastic Gradient Langevin Dynamics",
 "v": 2
 },
@@ -3081,6 +4147,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 4,
 "t": "Quantitative low-temperature spectral asymptotics for reversible diffusions in temperature-dependent domains",
 "v": 4
 },
@@ -3089,6 +4157,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 4,
 "t": "Log-Sobolev Inequalities and Exponential Ergodicity for Non-degenerate and Degenerate McKean-Vlasov SDEs",
 "v": 4
 },
@@ -3098,6 +4168,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "Improved estimates of statistical properties in some non-uniformly hyperbolic dynamical systems",
 "v": 2
 },
@@ -3107,6 +4179,8 @@
 "math.MG"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "A refinement of the Sylvester problem: Probabilities of combinatorial types",
 "v": 2
 },
@@ -3115,6 +4189,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 1,
 "t": "Non-ergodicity for the noisy majority vote process on trees",
 "v": 1
 },
@@ -3123,6 +4199,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "H\\\"older regularity for a class of nonlinear stochastic heat equations",
 "v": 2
 },
@@ -3132,6 +4210,8 @@
 "math.OC"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 1,
 "t": "The Fundamental Theorem of Weak Optimal Transport",
 "v": 1
 },
@@ -3142,6 +4222,8 @@
 "math.MP"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "Extremal eigenvectors of sparse random matrices",
 "v": 2
 },
@@ -3151,6 +4233,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 3,
 "t": "The Gaussian Minkowski-type problems for $C$-pseudo-cones",
 "v": 3
 },
@@ -3161,6 +4245,8 @@
 "q-fin.MF"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 1,
 "t": "Solvability of the Gaussian Kyle model with imperfect information and risk aversion",
 "v": 1
 },
@@ -3172,6 +4258,8 @@
 "math.PR"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 1,
 "t": "Statistical solutions to the Schr\\\"odinger map equation in 1D, via the randomly forced Landau-Lifschitz-Gilbert equation",
 "v": 1
 },
@@ -3185,6 +4273,8 @@
 "stat.TH"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 2,
 "t": "Symmetric Perceptrons, Number Partitioning and Lattices",
 "v": 2
 },
@@ -3199,6 +4289,8 @@
 "stat.TH"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 1,
 "t": "Ancestral Inference and Learning for Branching Processes in Random Environments",
 "v": 1
 },
@@ -3211,6 +4303,8 @@
 "stat.TH"
 ],
 "d": "2025-01-27",
+"scan": "tex",
+"sv": 1,
 "t": "Comparison theorems for the minimum eigenvalue of a random positive-semidefinite matrix",
 "v": 1
 },
@@ -3219,6 +4313,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 2,
 "t": "On the Law of Large Numbers and Convergence Rates for the Random Projections",
 "v": 2
 },
@@ -3228,6 +4324,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 3,
 "t": "Critical values for Intermediate and Box dimension of projections and other images",
 "v": 3
 },
@@ -3238,6 +4336,8 @@
 "math.MP"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 2,
 "t": "On the subcritical self-catalytic branching Brownian motions",
 "v": 2
 },
@@ -3250,6 +4350,8 @@
 "nlin.SI"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 4,
 "t": "Hard to soft edge transition for the Muttalib-Borodin ensembles with integer parameter $\\theta$",
 "v": 4
 },
@@ -3258,6 +4360,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 1,
 "t": "Lambda-Fleming-Viot processes arising in logistic Bienaym\\'e-Galton-Watson processes with a large carrying capacity",
 "v": 1
 },
@@ -3267,6 +4371,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 7,
 "t": "Flow Matching: Markov Kernels, Stochastic Processes and Transport Plans",
 "v": 7
 },
@@ -3276,15 +4382,32 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 2,
 "t": "Hopf-Lax approximation for value functions of L\\'evy optimal control problems",
 "v": 2
 },
 "2501.16853": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…design of the study and collection, analysis, and interpretation of data and in writing the manuscript are declared. Authors’ contribution AI carried the conceptualization by formulating the goals, and aims of the research article, formal analysis by applying the statistical, math…"
+}
+],
+"tier": "men"
+},
 "c": [
 "stat.ME",
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "pdf",
+"sv": 2,
 "t": "Bias-Corrected and Variance-Corrected MLE for the New Median Based Unit Weibull Distribution (MBUW)",
 "v": 2
 },
@@ -3293,6 +4416,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 2,
 "t": "Phase transitions for contact processes on one-dimensional networks",
 "v": 2
 },
@@ -3301,6 +4426,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 1,
 "t": "On a formulation of the central limit theorem",
 "v": 1
 },
@@ -3309,6 +4436,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 4,
 "t": "Probability laws associated to the independence preserving quadrirational Yang-Baxter maps -- the ultimate case",
 "v": 4
 },
@@ -3318,6 +4447,8 @@
 "cs.LG"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 1,
 "t": "Generative diffusion models from a PDE perspective",
 "v": 1
 },
@@ -3327,6 +4458,8 @@
 "math.PR"
 ],
 "d": "2025-01-24",
+"scan": "tex",
+"sv": 1,
 "t": "Improved quasi-invariance result for the periodic Benjamin-Ono-BBM equation",
 "v": 1
 },
@@ -3335,6 +4468,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 1,
 "t": "Some limit theorems for locally stationary Hawkes processes",
 "v": 1
 },
@@ -3344,6 +4479,8 @@
 "math.PR"
 ],
 "d": "2025-01-28",
+"scan": "tex",
+"sv": 1,
 "t": "On the first positive position of a random walker",
 "v": 1
 },
@@ -3353,6 +4490,8 @@
 "math.AP"
 ],
 "d": "2025-01-29",
+"scan": "tex",
+"sv": 1,
 "t": "Heat kernel estimates for Schr\\\"odinger operators with supercritical killing potentials",
 "v": 1
 },
@@ -3364,6 +4503,8 @@
 "math.PR"
 ],
 "d": "2025-01-29",
+"scan": "tex",
+"sv": 4,
 "t": "Separating complexity classes of LCL problems on grids",
 "v": 4
 },
@@ -3706,6 +4847,8 @@
 "math.PR"
 ],
 "d": "2025-01-16",
+"scan": "tex",
+"sv": 1,
 "t": "Periodicity and absolute zeta functions of multi-state Grover walks on cycles",
 "v": 1
 },
@@ -22296,6 +23439,8 @@
 "math.PR"
 ],
 "d": "2025-01-14",
+"scan": "pdf",
+"sv": 1,
 "t": "M|D|$\\infty$ Queue Busy Period and Busy Cycle Distributions Computational Calculus",
 "v": 1
 },
@@ -37620,7 +38765,7 @@
 "scan": "tex",
 "sv": 4,
 "t": "Ergodicity bounds in the Sliced Wasserstein distance for Schur stable autoregressive processes",
-"v": 4
+"v": 5
 },
 "2508.12103": {
 "c": [
@@ -40281,7 +41426,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "The Poisson boundary of discrete subgroups of semisimple Lie groups without moment conditions",
-"v": 2
+"v": 3
 },
 "2509.02504": {
 "c": [
@@ -46647,7 +47792,7 @@
 "scan": "tex",
 "sv": 4,
 "t": "Spectral gap for the signed interchange process with arbitrary sets",
-"v": 4
+"v": 5
 },
 "2510.04269": {
 "c": [
@@ -62761,7 +63906,7 @@
 "scan": "tex",
 "sv": 4,
 "t": "Lambda Expected Shortfall",
-"v": 4
+"v": 5
 },
 "2512.23149": {
 "c": [
@@ -68870,7 +70015,7 @@
 "scan": "tex",
 "sv": 3,
 "t": "High-dimensional learning dynamics of multi-pass Stochastic Gradient Descent in multi-index models",
-"v": 3
+"v": 4
 },
 "2601.21158": {
 "c": [
@@ -71497,7 +72642,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Fake stationary rough Heston volatility: Microstructure-inspired foundations",
-"v": 1
+"v": 2
 },
 "2602.11036": {
 "c": [
@@ -79995,7 +81140,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Moment bounds and exclusion processes on random Delaunay triangulations with conductances",
-"v": 1
+"v": 2
 },
 "2603.22611": {
 "c": [
@@ -81632,8 +82777,8 @@
 "d": "2026-03-31",
 "scan": "tex",
 "sv": 3,
-"t": "Stochastic Cahn--Hilliard Equations from One-Dimensional Ising--Kac--Kawasaki Dynamics",
-"v": 3
+"t": "Stochastic Cahn--Hilliard Equation and $\\phi^4_1$ Gibbs Measure from One-Dimensional Ising--Kac--Kawasaki Dynamics",
+"v": 4
 },
 "2603.30013": {
 "ai": {
@@ -85385,7 +86530,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "The Multinomial Allocation Model and the Random Box Load",
-"v": 2
+"v": 3
 },
 "2604.15191": {
 "c": [
@@ -92628,7 +93773,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Analysis of a twisted Bose-Einstein Markov chain with applications to sampling Catalan structures",
-"v": 2
+"v": 3
 },
 "2605.16448": {
 "c": [
@@ -102899,7 +104044,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Typical geometry of self-repelling polymers in a constant force field",
-"v": 1
+"v": 2
 },
 "2606.24385": {
 "c": [
@@ -118325,7 +119470,7 @@
 "scan": "tex",
 "sv": 3,
 "t": "Sharp functional quantization and empirical Wasserstein rates for It\\^o processes",
-"v": 3
+"v": 4
 },
 "2608.07883": {
 "c": [
@@ -130105,8 +131250,8 @@
 "d": "2026-09-04",
 "scan": "tex",
 "sv": 1,
-"t": "The oriented Kesten--McKay law for random regular digraphs",
-"v": 1
+"t": "The oriented Kesten-McKay law for random regular digraphs",
+"v": 2
 },
 "2609.05317": {
 "ai": {
@@ -133258,8 +134403,8 @@
 "d": "2026-09-08",
 "scan": "tex",
 "sv": 1,
-"t": "Gumbel convergence for maximal packing distances from uniform random samples",
-"v": 1
+"t": "Gumbel Convergence for Maximal Packing Distances from Uniform Random Samples",
+"v": 2
 },
 "2609.10828": {
 "c": [
@@ -138993,7 +140138,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Maximum Entropy Probability Distributions on Spheres with Fixed Mean Busemann Function and Holomorphic-Information-Geometric Model of Cognition",
-"v": 1
+"v": 2
 },
 "2609.20422": {
 "ai": {
@@ -140114,7 +141259,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Spherical Harmonic Sliced Wasserstein Displacement Interpolation for Acoustic Source and Reflection Density Modeling",
-"v": 2
+"v": 3
 },
 "2609.22065": {
 "c": [
@@ -140318,7 +141463,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Directed distances in spanning-tree-decorated planar maps: exact exponent, scaling limit and universality",
-"v": 1
+"v": 2
 },
 "2609.22520": {
 "c": [
@@ -151836,7 +152981,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "The mixing time of Mean-Field Gibbs-Ornstein-Uhlenbeck processes",
-"v": 1
+"v": 2
 },
 "2610.08127": {
 "ai": {
@@ -165191,7 +166336,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "A stochastic mirror descent algorithm for mean-field control problems",
-"v": 1
+"v": 2
 },
 "2610.32394": {
 "c": [
@@ -168240,7 +169385,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Local Law and Eigenvector Delocalization for Random Lifts",
-"v": 1
+"v": 2
 },
 "2610.37521": {
 "ai": {
@@ -179793,7 +180938,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Integration by parts and DLR equations for SPDEs on the whole line",
-"v": 1
+"v": 2
 },
 "2611.14216": {
 "c": [
@@ -180509,7 +181654,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "On shared responsibility, fish, and the strong law of large numbers",
-"v": 1
+"v": 2
 },
 "2611.15334": {
 "ai": {
@@ -184495,7 +185640,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Approximating It\\^o Processes in Adapted Wasserstein Distance with Finite Support Laws",
-"v": 1
+"v": 2
 },
 "2611.22285": {
 "ai": {
@@ -185144,6 +186289,7 @@
 },
 "c": [
 "math.DS",
+"astro-ph.EP",
 "cs.SY",
 "eess.SY",
 "math.PR"
@@ -197094,7 +198240,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Likelihood-based Inference for Multi-species Stochastic Interacting Particle Systems",
-"v": 1
+"v": 2
 },
 "2612.03986": {
 "c": [
@@ -200784,6 +201930,1275 @@
 "scan": "tex",
 "sv": 1,
 "t": "Universality in random graphs via containers",
+"v": 1
+},
+"2612.11727": {
+"c": [
+"cs.LG",
+"math.PR",
+"stat.ML"
+],
+"d": "2026-08-12",
+"scan": "tex",
+"sv": 1,
+"t": "The Statistical Complexity of Selective State-Space Models",
+"v": 1
+},
+"2612.11773": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…notwithstanding any copyright notation herein. Declaration of AI-Assisted Technologies The authors acknowledge the use of OpenAI's ChatGPT 5.6 Pro and Anthropic's Claude Opus 5.5 to improve the language and presentation of the manuscript. The principal ideas, mathematical argum…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…copyright notation herein. Declaration of AI-Assisted Technologies The authors acknowledge the use of OpenAI's ChatGPT 5.6 Pro and Anthropic's Claude Opus 5.5 to improve the language and presentation of the manuscript. The principal ideas, mathematical arguments, and proof strate…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…authorized to reproduce and distribute reprints for Government purposes notwithstanding any copyright notation herein. Declaration of AI-Assisted Technologies The authors acknowledge the use of OpenAI's ChatGPT 5.6 Pro and Anthropic's Claude Opus 5.5 to improve the languag…"
+}
+],
+"st": "Declaration of AI-Assisted Technologies The authors acknowledge the use of OpenAI's ChatGPT 5.6 Pro and Anthropic's Claude Opus 5.5 to improve the language and presentation of the manuscript. Before the release of both GPT-5.6 and Opus 5.5, the authors had already completed most of the calculations, as well as drafts of Sections [ref]--[ref] and Lemma [ref]. AI assistance with the mathematical content was limited to formulating elementary calculations in Section [ref], such as Taylor expansions, to improve the efficiency of writing the paper. These calculations can be readily verified by a human.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.NA",
+"cs.NA",
+"math.PR"
+],
+"d": "2026-11-20",
+"scan": "tex",
+"sv": 1,
+"t": "Discretization of the Fluctuating Active Matter Equation and Weak Error Estimates",
+"v": 1
+},
+"2612.11846": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…coarse. Its exponent stops growing at order . Lemma [ref] supplies the moment bound for observations beyond that point. AI statement Nearly all concepts, proofs and ideas were developed by the author. The sole exceptions are the counter examples. AI was also…"
+}
+],
+"st": "AI was also used for spelling, writing and assessing correctness of the proofs.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-07",
+"scan": "tex",
+"sv": 1,
+"t": "Optimal self-normalized Cram\\'{e}r-type moderate deviation principles, improved optimal transport and weak dependence",
+"v": 1
+},
+"2612.11869": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"other",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…the use of artificial intelligence: During the preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discuss…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…intelligence: During the preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discussion, exploration and refi…"
+},
+{
+"f": "other",
+"t": "DeepSeek",
+"x": "…he preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discussion, exploration and refinement of proof strat…"
+},
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…for future work on hypoelliptic dynamics, invariant measures, and singular moduli spaces. Acknowledgements and statement on the use of artificial intelligence: During the preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Cl…"
+}
+],
+"st": "Acknowledgements and statement on the use of artificial intelligence: During the preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discussion, exploration and refinement of proof strategies, examination of mathematical arguments, development of possible extensions, and improvement of the organization and exposition of the manuscript. They also assisted with language editing and clarification of technical explanations. The AI-generated suggestions and outputs were critically evaluated, selectively revised, or discarded by the author.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic",
+"other"
+]
+},
+"c": [
+"math.PR",
+"math.DG"
+],
+"d": "2026-11-22",
+"scan": "tex",
+"sv": 1,
+"t": "Brownian motion on regular Kuranishi loci and stochastic deformations of complex structures",
+"v": 1
+},
+"2612.11871": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"other",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…the use of artificial intelligence: During the preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discuss…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…intelligence: During the preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discussion, exploration and refi…"
+},
+{
+"f": "other",
+"t": "DeepSeek",
+"x": "…he preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discussion, exploration and refinement of proof strat…"
+},
+{
+"f": "generic",
+"t": "large language model",
+"x": "…self-attention with deterministic query, key and value maps. It does not by itself give a central limit theorem for components of a trained large language model, for random Transformer weights, or for a conventional finite-width parameterization of the query, key and value matrices; these settings i…"
+}
+],
+"st": "Acknowledgements and statement on the use of artificial intelligence: During the preparation of this manuscript, the author used several AI-assisted tools, including OpenAI ChatGPT, OpenAI Codex, Anthropic Claude, and DeepSeek-R1, as auxiliary research and writing tools. These tools were used for mathematical discussion, exploration and refinement of proof strategies, examination of mathematical arguments, development of possible extensions, and improvement of the organization and exposition of the manuscript. They also assisted with language editing and clarification of technical explanations. The AI-generated suggestions and outputs were critically evaluated, selectively revised, or discarded by the author.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic",
+"other"
+]
+},
+"c": [
+"math.PR",
+"cs.AI",
+"cs.LG",
+"math.FA"
+],
+"d": "2026-11-21",
+"scan": "tex",
+"sv": 1,
+"t": "Central Limit Theorem and Gaussian Fluctuations for Mean-Field Transformer Dynamics",
+"v": 1
+},
+"2612.11941": {
+"c": [
+"q-fin.MF",
+"math.PR"
+],
+"d": "2026-12-07",
+"scan": "tex",
+"sv": 1,
+"t": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
+"v": 1
+},
+"2612.12100": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-07",
+"scan": "tex",
+"sv": 1,
+"t": "A quantitative independence criterion for multiple stochastic integrals",
+"v": 1
+},
+"2612.12191": {
+"ai": {
+"f": [
+"openai"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-5.6",
+"x": "…mes are noisier due to the finite number of runs. Acknowledgments We are grateful to OpenAI's GPT-5.6 and GPT-6.2 for many helpful conversations, especially about the entropy-to-covariance estimate in Lemma [ref], the n…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.ST",
+"cs.NA",
+"math.NA",
+"math.PR",
+"stat.TH"
+],
+"d": "2026-12-07",
+"scan": "tex",
+"sv": 1,
+"t": "Affine Invariant Exponential Convergence for Covariance Preconditioned Mean-Field Langevin",
+"v": 1
+},
+"2612.12276": {
+"c": [
+"math.ST",
+"econ.TH",
+"math.PR",
+"q-fin.ST",
+"stat.TH"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Invisible Hand Theorem at Walras's Bourse",
+"v": 1
+},
+"2612.12311": {
+"ai": {
+"f": [
+"openai"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…on functions and boundary conditions in the Ising ferromagnet. J. Stat. Phys., 17(4):245--262, 1977. OpenAIZ3 OpenAI. Critical bond and site percolation on the cubic lattice, 2026. https://github.com/openai/math/tree/adc7f1241b42e3…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Polynomial one-arm decay for the critical Ising model in dimension three",
+"v": 1
+},
+"2612.12312": {
+"ai": {
+"f": [
+"openai"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…00440-014-0604-6doi:10.1007/s00440-014-0604-6; https://arxiv.org/abs/1401.0218v2arXiv:1401.0218v2. openai-2026-223f OpenAI. Conformal Limits of Critical Square-Lattice Random-Cluster Interfaces. Preprint, October 5, 2026. https://github…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Mixing-rate and thermal exponents for planar random-cluster models",
+"v": 1
+},
+"2612.12316": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…-decay-1 is satisfied because , and [ref] is satisfied because . Statement on AI use No AI was used in this submission. LpDiss.bbl…"
+}
+],
+"st": "Statement on AI use",
+"tier": "wri",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Limit Theory of $\\ell^p$ Functionals of Stationary $S\\alpha S$ Processes Driven by Dissipative Flows: the short memory regime",
+"v": 1
+},
+"2612.12353": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…fAcknowledgement. I would like to thank Subhro Ghosh and Stephen Muirhead for several illuminating discussions. AI disclosure: ChatGPT 6 was used for reviewing, editing, and streamlining proofs. It was also used to construct the Cameron-Martin directions used in the lower b…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…eorems. Acknowledgement. I would like to thank Subhro Ghosh and Stephen Muirhead for several illuminating discussions. AI disclosure: ChatGPT 6 was used for reviewing, editing, and streamlining proofs. It was also used to construct the Cameron-Martin direction…"
+}
+],
+"st": "AI disclosure: ChatGPT 6 was used for reviewing, editing, and streamlining proofs. It was also used to construct the Cameron-Martin directions used in the lower bound for .",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Critical point holes in smooth Gaussian fields",
+"v": 1
+},
+"2612.12470": {
+"c": [
+"math.CO",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "A power improvement of the Hammersley--Welsh bound for square-lattice self-avoiding walks",
+"v": 1
+},
+"2612.12489": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Countable mixtures in long-range percolation and dimension formulas for groups",
+"v": 1
+},
+"2612.12502": {
+"ai": {
+"f": [
+"openai"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…a - b)2 (2 – (a-b)). The author shame-facedly confesses that he did not fancy the task of verifying this, so he solicited the assistance of ChatGPT, which subtracted the left from the right side, and factored the result to show that the problem was equivalent to showing 0 ≤ ¼ (a – b)(a…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "pdf",
+"sv": 1,
+"t": "The BlackwellCover Guessing Strategy for Arbitrary Probability Spaces - II",
+"v": 1
+},
+"2612.12672": {
+"c": [
+"math.ST",
+"math.PR",
+"stat.TH"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Upper and Lower Bounds for Spearman's $\\rho$ in Ratio-Type Separable Copulas",
+"v": 1
+},
+"2612.12726": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Cycle Counts in a Geometric Random Graph on the Discrete Circle",
+"v": 1
+},
+"2612.12753": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT6 Pro",
+"x": "…false So far, we have focused on third moment bounds in favor of minimum moment assumption for the rate. Preliminary arguments (provided by GPT6 Pro) indicate that a fourth-moment bound is also possible: For each fixed , there exist positive constants and depending only on…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…FSWW'26, fourth-moment bounds may be beneficial in improving the dimensional dependence in typical situations. Statement of AI use. The authors formulated the research problem and conjectured the main result. The proof was discovered with the help of GPT 6 Pro. The…"
+}
+],
+"st": "Statement of AI use. The authors formulated the research problem and conjectured the main result. The proof was discovered with the help of GPT 6 Pro.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Third-moment $p$-Wasserstein bounds for self-normalized central limit theorems",
+"v": 1
+},
+"2612.12799": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ne. During this process, the AI models were not provided with the context of the specific problems considered here. As an example, we asked ChatGPT to show existing approaches for proving Feynman--Kac path potential with non-semimartingale processes in general. The model suggested the C…"
+},
+{
+"f": "anthropic",
+"t": "Claude Code",
+"x": "…proved Theorem [ref] independently by a much easier routine instead. After the first draft has been made, we have prompted Claude Code to act as a reviewer to provide feedback and find technical errors, and we have incorporated the feedback that we agree. Claude Code has be…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…drature with 129 nodes. Declaration of AI usage The idea, problem formulation, and development of the main results are independent of generative AI. AI models were not asked to generate the first technical note and the first draft, and we have made these two documents publicly available…"
+}
+],
+"st": "Declaration of AI usage The idea, problem formulation, and development of the main results are independent of generative AI. Prior to the draft, we have used AI to search for existing results including proof techniques and related work as a search engine. After the first draft has been made, we have prompted Claude Code to act as a reviewer to provide feedback and find technical errors, and we have incorporated the feedback that we agree. Claude Code has been used to assist in coding and calculus, specifically, 1) the routinary calculus in Section [ref] was facilitated by sympy symbolic computation, 2) performing unit tests of implemented algorithms, 3) improving matplotlib codes for better visualisation, 4) and bash scripting for running experiments in a computation cluster.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"stat.ML",
+"cs.LG",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Time reversal of Volterra generative diffusion models",
+"v": 1
+},
+"2612.12837": {
+"c": [
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-07",
+"scan": "tex",
+"sv": 1,
+"t": "Large deviations for heat kernels of discrete Schr\\\"odinger operators on increasing graphs",
+"v": 1
+},
+"2612.12903": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…irkhoff coordinates, inverse spectral theory, integrable systems By steering different generative AI models - provided by OpenAI and Anthropic - we prove the existence of a strong solution to the cubic NLS equation with white-noise initial data. These r…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…rdinates, inverse spectral theory, integrable systems By steering different generative AI models - provided by OpenAI and Anthropic - we prove the existence of a strong solution to the cubic NLS equation with white-noise initial data. These results are int…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…ation, Zakharov--Shabat operator, Birkhoff coordinates, inverse spectral theory, integrable systems By steering different generative AI models - provided by OpenAI and Anthropic - we prove the existence of a strong solution to the cubic NLS equation with white-noise initial…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.AP",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Cubic NLS on the circle with white-noise initial data: a strong solution",
+"v": 1
+},
+"2612.12949": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…an formalization repository. https://github.com/nitromannitol/percolation-after-anthropic GitHub repository. BouRabee ChatGPT 5.6 Sol and Claude Fable 5.1. Kozma--Nitzan connection inequalities for Bernoulli percolation, 2026. AI-generated…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…of . Preprint arXiv:2610.10502, 2026. BouRabeeLeder A. Bou-Rabee and J. Leder. Percolation after Anthropic: Lean 4 proofs of the Kozma--Nitzan connection inequalities and of site percolation at criticality, 2026. Lean formalization…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…KozmaNitzan showed that their conjectured inequality implies for Bernoulli bond percolation on , . The conjecture has since been proved by AI systems [cite]. For , the inequality follows immediately from FKG. For larger sets , one would like to explore a co…"
+}
+],
+"st": "[3] Acknowledgements and use of AI.\\ We thank Žarko Bulić, Ruairi Garrett, Ike Glassbrook, and Zhiqi Zhao for their talks and helpful comments on earlier drafts, as well as all participants for the many lively discussions and laughs in the reading group that led to this note. The reading group thanks Arthur Blanc-Renaudie and Jean-Baptiste Gou\\'er\\'e for diving into AI-generated work which helped us to gain deeper understanding, and the author thanks them for reading an early draft. We used AI tools to obtain a deeper understanding of the proofs in [cite], to polish and iterate on our write-up, to find the short deduction of Theorem [ref] from Proposition [ref], and to characterize the weights in Section [ref]. AI-generated manuscript, prompted by A.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Exploration-based proof of the Kozma-Nitzan inequality",
+"v": 1
+},
+"2612.12956": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…es. To demonstrate the applicability of the remain results, we include a good number of examples. Disclosure of AI use. The examples in Appendix [ref] and [ref] are generated in part with the help of AI. The remaining part of the p…"
+}
+],
+"st": "Disclosure of AI use. The examples in Appendix [ref] and [ref] are generated in part with the help of AI. Disclosure of AI use. The examples in Appendix [ref] and [ref] are generated in part with the help of AI agents.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math.DS"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Quasi-Stationary Distributions on $\\mathbb{N}$",
+"v": 1
+},
+"2612.12972": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Harnack inequalities and H\\\"older regularities for non-local operators with diffusive components",
+"v": 1
+},
+"2612.12983": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial intelligence",
+"x": "…was received for this work. Competing interests The authors declare that they have no competing interests. Statement on AI use Artificial intelligence (AI) tools were used to assist with linguistic editing, improve the clarity and readability of the manuscript, and support the verification…"
+}
+],
+"st": "Statement on AI use Artificial intelligence (AI) tools were used to assist with linguistic editing, improve the clarity and readability of the manuscript, and support the verification of certain auxiliary mathematical results.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Reflected Backward Stochastic Differential Equations on Meyer $\\sigma$-Fields and Nonlinear Optimal Stopping",
+"v": 1
+},
+"2612.13031": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ofs, computations, figures and the text of this paper were developed with substantial assistance from the AI systems Claude (Anthropic) and ChatGPT (OpenAI), in an interactive process directed by the authors. BJ used these systems through scientific licences provided by Anthropic and Op…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…imulations, proofs, computations, figures and the text of this paper were developed with substantial assistance from the AI systems Claude (Anthropic) and ChatGPT (OpenAI), in an interactive process directed by the authors. BJ used these systems through scientific licences provided by Ant…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…mergent Behavior in Complex Networks, and of the Deutsche Forschungsgemeinschaft (DFG) through Project P27 within the SPP 2265. Use of AI tools The simulations, proofs, computations, figures and the text of this paper were developed with substantial assistance from the AI s…"
+}
+],
+"st": "Use of AI tools The simulations, proofs, computations, figures and the text of this paper were developed with substantial assistance from the AI systems Claude (Anthropic) and ChatGPT (OpenAI), in an interactive process directed by the authors. BJ used these systems through scientific licences provided by Anthropic and OpenAI.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "A nontrivial phase transition for isotropic Poisson line Cox percolation",
+"v": 1
+},
+"2612.13039": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Moderate deviations for continuous-time branching processes with immigration",
+"v": 1
+},
+"2612.13046": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Non-asymptotic bounds for the random Rotar central limit theorem via Trotter operators",
+"v": 1
+},
+"2612.13118": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…al profile comparisons use integers. Acknowledgements Generative-AI use disclosure: ChatGPT was used to explore proof strategies, develop and refine mathematical arguments and exposition, and assist in preparing computational verif…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ndpoint test and final profile comparisons use integers. Acknowledgements Generative-AI use disclosure: ChatGPT was used to explore proof strategies, develop and refine mathematical arguments and exposition, and assist in prep…"
+}
+],
+"st": "Generative-AI use disclosure: ChatGPT was used to explore proof strategies, develop and refine mathematical arguments and exposition, and assist in preparing computational verification procedures. Building on the dimension-induction approach developed in [cite], the authors used ChatGPT to investigate various modifications of the auxiliary kernels and profiles introduced therein, with the aim of proving Conjecture [ref].",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"cs.IT",
+"math.IT",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Symmetric Noise Stability on the Hypercube: Order $1/2$",
+"v": 1
+},
+"2612.13123": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…y the Agence nationale de la recherche (ANR), Grant ANR-23-CE40-0017 (Project SOCOT). Use of artificial intelligence. The author used ChatGPT (OpenAI) to explore proof strategies and to assist with exposition, editing and bibliographic research. In particular, ChatGPT suggested th…"
+},
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…ther settings. The author is supported by the Agence nationale de la recherche (ANR), Grant ANR-23-CE40-0017 (Project SOCOT). Use of artificial intelligence. The author used ChatGPT (OpenAI) to explore proof strategies and to assist with exposition, editing and bibliographic research. In partic…"
+}
+],
+"st": "The new ingredient of the present paper, discovered by AI, concerns the density ratio , whose existence is justified in the proof. Use of artificial intelligence. The author used ChatGPT (OpenAI) to explore proof strategies and to assist with exposition, editing and bibliographic research. In particular, ChatGPT suggested the submartingale argument for the density ratio and the resulting variance argument, which form the main new ingredient of the proof.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.FA",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Presenting a Proof of Caffarelli's Contraction Theorem via Convex-Order Projections",
+"v": 1
+},
+"2612.13145": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…l Natural Science Foundation of China Grant (No. 12526204). ZZ is funded by the ERC SPRaPaF and the Swiss FNS. AI Disclosure. The alternative formulation [ref] of [ref] was found by frontier AI models. We take full responsibility f…"
+}
+],
+"st": "AI Disclosure. The alternative formulation [ref] of [ref] was found by frontier AI models.",
+"tier": "wri",
+"uf": []
+},
+"c": [
+"math-ph",
+"cond-mat.stat-mech",
+"hep-th",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Full conformal field theory of two-dimensional critical loop models",
+"v": 1
+},
+"2612.13186": {
+"c": [
+"math.AP",
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Scaling Bounds for Stochastic Porous Media Convection",
+"v": 1
+},
+"2612.13224": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…ng the final stages of preparation of the manuscript, the authors used large language models for selected symbolic computations and checks. OpenAI Codex also assisted with proof development and computational verification, and Anthropic's Claude with numerical checks, exposition, and pr…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…models for selected symbolic computations and checks. OpenAI Codex also assisted with proof development and computational verification, and Anthropic's Claude with numerical checks, exposition, and preparation of the source. The authors take full responsibility for the content.…"
+},
+{
+"f": "generic",
+"t": "large language models",
+"x": "…C). This project began during Y.C.'s long-term visit to Kyoto. During the final stages of preparation of the manuscript, the authors used large language models for selected symbolic computations and checks. OpenAI Codex also assisted with proof development and computational verification, and Anthro…"
+}
+],
+"st": "During the final stages of preparation of the manuscript, the authors used large language models for selected symbolic computations and checks. OpenAI Codex also assisted with proof development and computational verification, and Anthropic's Claude with numerical checks, exposition, and preparation of the source.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"math.CO"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Moments of centered monomials in random permutation matrices",
+"v": 1
+},
+"2612.13250": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Generative AI",
+"x": "…CC BY public copyright license to any author-accepted manuscript version arising from this submission. Declaration of Generative AI in Scientific Writing. During the preparation of this work, the authors used AI tools to assist in drafting initial text for routine tech…"
+}
+],
+"st": "Declaration of Generative AI in Scientific Writing. During the preparation of this work, the authors used AI tools to assist in drafting initial text for routine technical descriptions and to perform language editing and stylistic revisions. All AI-generated content was thoroughly reviewed, verified, and refined by the authors, who retain full responsibility for the scientific accuracy, integrity, and final content of the manuscript.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.FA",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Essential self-adjointness for the generators of the Vershik and Gamma diffusions",
+"v": 1
+},
+"2612.13284": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…o not represent empirical or simulated data. Use of artificial intelligence. During the preparation of this manuscript, the author used ChatGPT (OpenAI) to assist with drafting, copyediting, proofreading, and language refinement. The AI tool did not contribute to the scholarly reaso…"
+},
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…s. The author initiated the study, directed the mathematical investigation, and reviewed successive versions of the manuscript. The use of artificial intelligence in the development and preparation of the manuscript is described below. Data availability. No datasets were generated or analysed duri…"
+}
+],
+"st": "AI-assisted LaTeX/TikZ schematic. AI-assisted LaTeX/TikZ schematic. The use of artificial intelligence in the development and preparation of the manuscript is described below. Use of artificial intelligence. During the preparation of this manuscript, the author used ChatGPT (OpenAI) to assist with drafting, copyediting, proofreading, and language refinement.",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Extremes of Reducible Two-Type Branching Brownian Motion with Local Competition",
+"v": 1
+},
+"2612.13313": {
+"c": [
+"math.PR",
+"math.OC"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Win Martingales and the Delayed Halftime Principle",
+"v": 1
+},
+"2612.13338": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…d AI-assisted technologies in the manuscript preparation process During the preparation of this work, the author used Claude Sonnet 5.5 (Anthropic), accessed through claude.ai in 2026 for assisting with drafting and editing the text, constructing and checking examples, and formatting t…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…arp threshold condition under which the local law persists in this degenerate regime therefore remains an open problem. Declaration of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this work, the author used Claude Sonnet 5.…"
+}
+],
+"st": "Declaration of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this work, the author used Claude Sonnet 5.5 (Anthropic), accessed through claude.ai in 2026 for assisting with drafting and editing the text, constructing and checking examples, and formatting the LaTeX source.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"math.ST",
+"stat.TH"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Beyond regular variation: The Williamson transform and Kendall renewal through Matuszewska indices",
+"v": 1
+},
+"2612.13469": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Claude Opus",
+"x": "…of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this work, the authors used Claude Opus 5.5 to assist with drafting and revising the text. After using this tool, the authors reviewed and edited the content as needed and take fu…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…PersOn project (P21-03), which has received funding from Nederlandse Organisatie voor Wetenschappelijk Onderzoek (NWO). Declaration of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this work, the authors used Claude Opus 5.5 t…"
+}
+],
+"st": "Declaration of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this work, the authors used Claude Opus 5.5 to assist with drafting and revising the text. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.",
+"tier": "wri",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Lower and Upper Stationary Distributions and the Limit Behaviour of Imprecise Markov Chains",
+"v": 1
+},
+"2612.13484": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…Lean theorem. The development is available at https://github.com/Gabo-Naj/dyck-paths-mixing. Use of AI. We used ChatGPT (OpenAI, GPT-5.6 Sol) to explore proof strategies. It suggested ideas that we used in the proofs and drafted early versions of several tech…"
+},
+{
+"f": "anthropic",
+"t": "Claude Code",
+"x": "…dex was used to help with the preparation of the manuscript, and the paper was heavily manually edited for clarity and exposition. Claude Code was used for the formalization in Lean 4. We checked and revised the arguments to the best of our ability and take responsibility for the f…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…esult to its Lean theorem. The development is available at https://github.com/Gabo-Naj/dyck-paths-mixing. Use of AI. We used ChatGPT (OpenAI, GPT-5.6 Sol) to explore proof strategies. It suggested ideas that we used in the proofs and drafted early version…"
+}
+],
+"st": "Use of AI. We used ChatGPT (OpenAI, GPT-5.6 Sol) to explore proof strategies. It suggested ideas that we used in the proofs and drafted early versions of several technical lemmas. Codex was used to help with the preparation of the manuscript, and the paper was heavily manually edited for clarity and exposition. Claude Code was used for the formalization in Lean 4.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.CO",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Mixing Time of a Random Transpositions Chain on Dyck Paths",
+"v": 1
+},
+"2612.13517": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…input and output channels. Use of AI tools The problems studied in this paper were formulated by the authors. Claude (Anthropic) and ChatGPT (OpenAI) were used to assist in drafting the manuscript and the proofs. Access to Claude was provided through Anthropic's Claude Team plan…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…h finitely many input and output channels. Use of AI tools The problems studied in this paper were formulated by the authors. Claude (Anthropic) and ChatGPT (OpenAI) were used to assist in drafting the manuscript and the proofs. Access to Claude was provided through Anthropic's Clau…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…proofs are collected in [ref], and [ref] deals with finitely many input and output channels. Use of AI tools The problems studied in this paper were formulated by the authors. Claude (Anthropic) and ChatGPT (OpenAI) were used to assist in dr…"
+}
+],
+"st": "Use of AI tools The problems studied in this paper were formulated by the authors. Claude (Anthropic) and ChatGPT (OpenAI) were used to assist in drafting the manuscript and the proofs.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.AP",
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Inverse problems with a single random measurement",
+"v": 1
+},
+"2612.13572": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…pported by Simons Foundation grant MPS-TSM-00012155. This work was also supported in part by a grant of access to OpenAI models through the ChatGPT for Academic Researchers program and by Anthropic through the Claude for Scientists program. [F. Rassoul-Agha]Firas Rassoul-Agha…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…155. This work was also supported in part by a grant of access to OpenAI models through the ChatGPT for Academic Researchers program and by Anthropic through the Claude for Scientists program. [F. Rassoul-Agha]Firas Rassoul-Agha Firas Rassoul-Agha University of Utah…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…y semi-infinite geodesic is generated by one of the two extreme Busemann functions of its face. This project was developed with the help of generative AI and has been formalized in Lean. tocdepth1 Introduction Corner growt…"
+}
+],
+"st": "This project was developed with the help of generative AI and has been formalized in Lean. AI Acknowledgments This paper was written with the help of the generative AI systems ChatGPT and Claude. In a discussion of these approaches, Astra suggested the approach presented here. Their ideas strongly influenced our prior efforts on this problem, which several of the notes that we gave to Astra developed. Anthropic's Claude Fable 5.2 produced a revised draft, which the authors subsequently rewrote, using Claude to help copy edit the revisions.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Geodesics with a common direction in the planar corner growth model",
+"v": 1
+},
+"2612.13579": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…artial order on this family of laws. AI disclosure. The author completed this paper with the assistance of OpenAI's GPT models. The author takes full responsibility for the correctness of the paper. 99 GO C. Genest and…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ions forces and hence equal pair laws. Thus the induced relation is a partial order on this family of laws. AI disclosure. The author completed this paper with the assistance of OpenAI's GPT models. The author takes full responsibility for the corre…"
+}
+],
+"st": "AI disclosure. The author completed this paper with the assistance of OpenAI's GPT models.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Joint Responses and Induced Wishart Orders",
+"v": 1
+},
+"2612.13603": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ion-upper-bound, this proves [ref]. Statement on AI Use The authors used a large language model (ChatGPT Astra 6.2) during the preparation of this manuscript for mathematical, editorial and expository support. The main idea for the proof was hu…"
+},
+{
+"f": "generic",
+"t": "large language model",
+"x": "…with [ref], this proves [ref]. Statement on AI Use The authors used a large language model (ChatGPT Astra 6.2) during the preparation of this manuscript for mathematical, editorial and expository support. The main idea for the pro…"
+}
+],
+"st": "Statement on AI Use The authors used a large language model (ChatGPT Astra 6.2) during the preparation of this manuscript for mathematical, editorial and expository support. All AI-generated suggestions were reviewed, revised, and approved by the authors, who take full responsibility for the content of the manuscript.",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "The fractal dimension of the exceptional times of the critical dynamical Erd\\H{o}s-R\\'enyi graph",
+"v": 1
+},
+"2612.13635": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Large language models",
+"x": "…l its information reaches every particle. Our study is motivated by the following two applications. Motivation 1: Noisy Transformers. Large language models based on transformer neural networks divide input text into tokens, map them to vectors called embeddings, and use successive self-attentio…"
+}
+],
+"st": "Declaration of AI assistance. LLMs assisted with exposition, illustrative visualizations, and drafting and checking mathematical arguments.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"astro-ph.EP",
+"stat.ML"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
+"v": 1
+},
+"2612.13652": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…nts The author would like to thank Nicholas Marshall for his guidance and support during this project. AI Disclosure The author used Anthropic's Claude Sonnet 5.5 and Opus 5.5 in the preparation of this paper. AI was used for the purpose of proofreading, code generation, and litera…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ng execution. Acknowledgments The author would like to thank Nicholas Marshall for his guidance and support during this project. AI Disclosure The author used Anthropic's Claude Sonnet 5.5 and Opus 5.5 in the preparation of this paper. AI was used for the purpose of pro…"
+}
+],
+"st": "AI Disclosure The author used Anthropic's Claude Sonnet 5.5 and Opus 5.5 in the preparation of this paper. AI was used for the purpose of proofreading, code generation, and literature review. In particular, Claude Opus 5.5 developed the final numerical experiment, Section [ref], and assisted in checking the proofs of Theorem [ref] and all corollaries. The author has personally verified each AI suggestion.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.NA",
+"cs.NA",
+"math.PR",
+"stat.ML"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Bound-Optimized Randomized Kaczmarz for Least-Squares Problems",
+"v": 1
+},
+"2612.13690": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Claude Opus",
+"x": "…'s triple product identity, the author realised that it was compatible with a discrete Gaussian distribution for the height at 0, and asked Claude Opus 5.5 to prove it. It came up with Lemma [ref], and could provide a proof of Theorem [ref]. We also relied on Claud…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ain Panis for useful discussions related to this work. This work was funded by ERC grant VORTEX 101043450. 1cm starwithouttocAI disclosure statement AI tools were used in this work. More precisely, this project was initiated in 2024, initially relying on a different…"
+}
+],
+"st": "starwithouttocAI disclosure statement AI tools were used in this work. By observing Baxter's formula for the magnetisation and Jacobi's triple product identity, the author realised that it was compatible with a discrete Gaussian distribution for the height at 0, and asked Claude Opus 5.5 to prove it. The rest of the mathematical content was developed by the author, and the present manuscript was entirely human-written, except for the figure which was generated by Claude Opus 5.5.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-08",
+"scan": "tex",
+"sv": 1,
+"t": "Baxter's formulas for planar critical FK-percolation with $q>4$ and the isotropic antiferroelectric 6-vertex model",
 "v": 1
 }
 }
