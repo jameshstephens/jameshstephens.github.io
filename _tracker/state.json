@@ -1,5 +1,5 @@
 {
-"harvested_through": "2026-12-16",
+"harvested_through": "2026-12-19",
 "papers": {
 "2501.00703": {
 "c": [
@@ -3575,7 +3575,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Consistent spectral clustering in sparse tensor block models",
-"v": 2
+"v": 3
 },
 "2501.13844": {
 "c": [
@@ -17608,7 +17608,7 @@
 "scan": "tex",
 "sv": 3,
 "t": "Symmetric splitting of one-dimensional noises",
-"v": 3
+"v": 4
 },
 "2504.06851": {
 "c": [
@@ -29515,7 +29515,7 @@
 "scan": "tex",
 "sv": 3,
 "t": "Detection and Reconstruction of a Random Hypergraph from Noisy Graph Projection",
-"v": 3
+"v": 4
 },
 "2506.17598": {
 "c": [
@@ -31988,8 +31988,8 @@
 "d": "2025-07-05",
 "scan": "tex",
 "sv": 1,
-"t": "Divergence-Kernel method for scores of random systems",
-"v": 1
+"t": "Divergence-kernel formulas for scores of random dynamical systems",
+"v": 2
 },
 "2507.04058": {
 "c": [
@@ -51118,7 +51118,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Beneath the kinetic interpretation of noise",
-"v": 1
+"v": 2
 },
 "2510.20598": {
 "c": [
@@ -59962,7 +59962,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Convergence of weighted branching processes",
-"v": 1
+"v": 2
 },
 "2512.07740": {
 "c": [
@@ -67624,7 +67624,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Smoothness of martingale observables and generalized Feynman-Kac formulas",
-"v": 2
+"v": 3
 },
 "2601.10545": {
 "ai": {
@@ -70723,7 +70723,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Analysis of multivariate symbol statistics in primitive rational models",
-"v": 1
+"v": 2
 },
 "2602.02446": {
 "c": [
@@ -73039,7 +73039,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Local Coordination and the Geometry of Social Networks",
-"v": 2
+"v": 3
 },
 "2602.12581": {
 "c": [
@@ -75825,7 +75825,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "The interplay of selection and dormancy in a Moran model can lead to coexistence of types",
-"v": 1
+"v": 2
 },
 "2602.24189": {
 "c": [
@@ -76401,7 +76401,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Learning Optimal Search Strategies",
-"v": 2
+"v": 3
 },
 "2603.02360": {
 "ai": {
@@ -81400,7 +81400,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Derivation of optimal stochastic Runge-Kutta methods with exotic and decorated Butcher series for the weak integration of stochastic dynamics",
-"v": 1
+"v": 2
 },
 "2603.24266": {
 "c": [
@@ -82482,7 +82482,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Invariant measures of randomized quantum trajectories",
-"v": 1
+"v": 2
 },
 "2603.28702": {
 "c": [
@@ -84362,8 +84362,8 @@
 "d": "2026-04-07",
 "scan": "tex",
 "sv": 1,
-"t": "Well-posedness and Hurst parameter estimation for fluid equations driven by fractional transport noise",
-"v": 1
+"t": "Global well-posedness and quantitative Hurst parameter estimation for fluid equations driven by fractional transport noise",
+"v": 2
 },
 "2604.05911": {
 "c": [
@@ -84454,7 +84454,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "REM universality for linear random energy",
-"v": 1
+"v": 2
 },
 "2604.06281": {
 "c": [
@@ -95966,7 +95966,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Immigration Processes with Binomial Catastrophes and Random Survival Parameters",
-"v": 1
+"v": 2
 },
 "2605.24685": {
 "ai": {
@@ -99713,7 +99713,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "REM universality and Poisson-Dirichlet Gibbs weights for linear random energy",
-"v": 2
+"v": 3
 },
 "2606.07820": {
 "ai": {
@@ -99807,7 +99807,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Pointwise Complexity for Gaussian Fields: Upper Envelopes, Algorithmic Lower Bounds, and Separation",
-"v": 3
+"v": 4
 },
 "2606.08008": {
 "c": [
@@ -101487,7 +101487,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Delayed acceptance sampling with Hamiltonian proposal subchains for random field materials inference",
-"v": 1
+"v": 2
 },
 "2606.14789": {
 "c": [
@@ -110021,7 +110021,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Limit laws for component-pruned sparse random graphs and percolated tori",
-"v": 2
+"v": 3
 },
 "2607.11062": {
 "c": [
@@ -119091,7 +119091,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "On the Gardner Transition in the Ising Pure $p$-Spin Glass II",
-"v": 1
+"v": 2
 },
 "2608.06565": {
 "c": [
@@ -124595,7 +124595,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "The stochastic Cahn-Hilliard equation in critical spaces",
-"v": 1
+"v": 2
 },
 "2608.21063": {
 "c": [
@@ -129689,7 +129689,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Paracontrolled approach to the stochastic Cahn-Hilliard equation",
-"v": 1
+"v": 2
 },
 "2609.02257": {
 "ai": {
@@ -133795,7 +133795,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Pathwise Global-in-Time Existence for the generalised KPZ Equation in the Full Subcritical Regime",
-"v": 1
+"v": 2
 },
 "2609.09100": {
 "c": [
@@ -151645,7 +151645,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "Measuring the roughness of a signal",
-"v": 2
+"v": 3
 },
 "2610.05474": {
 "ai": {
@@ -154581,7 +154581,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Expected mixed volumes of convex hulls of random walks and L\\'evy processes",
-"v": 1
+"v": 2
 },
 "2610.10233": {
 "ai": {
@@ -157937,7 +157937,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "A Proof of the Erd\\H{o}s Matching Conjecture for Large Matchings via Sharp Tail Probability for Sums of i.i.d. Nonnegative Random Variables",
-"v": 1
+"v": 2
 },
 "2610.16216": {
 "c": [
@@ -159854,7 +159854,7 @@
 "scan": "tex",
 "sv": 2,
 "t": "On the discrete Fisher information",
-"v": 2
+"v": 3
 },
 "2610.19151": {
 "ai": {
@@ -167323,7 +167323,7 @@
 "scan": "pdf",
 "sv": 2,
 "t": "A superprocess model for eDNA transport in random river environment",
-"v": 2
+"v": 3
 },
 "2610.34063": {
 "c": [
@@ -169297,7 +169297,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "A semigroup approach for rough partial differential equations with jumps",
-"v": 1
+"v": 2
 },
 "2610.37413": {
 "ai": {
@@ -176301,7 +176301,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Exponential decay for the two-dimensional Heisenberg model",
-"v": 1
+"v": 2
 },
 "2611.04955": {
 "c": [
@@ -177918,8 +177918,8 @@
 "d": "2026-11-05",
 "scan": "tex",
 "sv": 1,
-"t": "Darboux transformations of linear birth-death processes",
-"v": 1
+"t": "Darboux transformations of birth-death processes with linear and quadratic rates",
+"v": 2
 },
 "2611.08026": {
 "c": [
@@ -180189,8 +180189,8 @@
 "d": "2026-11-09",
 "scan": "tex",
 "sv": 1,
-"t": "Sampling Colorings on $G(n, d/n)$ via Glauber Dynamics",
-"v": 1
+"t": "Glauber Dynamics for Antiferromagnetic Spin Systems on $G(n, d/n)$: Rapid Mixing up to Uniqueness for Colorings and beyond Uniqueness for Potts and Hard-Core",
+"v": 2
 },
 "2611.12525": {
 "c": [
@@ -186121,7 +186121,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Second-class particle in ASEP. Rarefaction fan",
-"v": 1
+"v": 2
 },
 "2611.23402": {
 "ai": {
@@ -188526,7 +188526,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Optimal High-Dimensional Martingale CLTs over Rectangles",
-"v": 1
+"v": 2
 },
 "2611.27935": {
 "ai": {
@@ -189556,7 +189556,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Coalescence and the Two-Point Covariance in the Directed Landscape",
-"v": 1
+"v": 2
 },
 "2611.30115": {
 "ai": {
@@ -197418,7 +197418,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Critical process: rigidity and variance saturation",
-"v": 1
+"v": 2
 },
 "2612.01784": {
 "c": [
@@ -197705,7 +197705,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for isotropic and anisotropic triangular-lattice quantum dimer models",
-"v": 3
+"v": 4
 },
 "2612.02277": {
 "ai": {
@@ -198680,7 +198680,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Sectional curvature of the Fisher-Rao metric: Gaussian models, exponential families and Gaussian mixtures",
-"v": 1
+"v": 2
 },
 "2612.04633": {
 "ai": {
@@ -200930,7 +200930,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Mean-Field Error Bounds for Random Batch Particle Systems with Mollified Coulomb-Type Forces",
-"v": 1
+"v": 2
 },
 "2612.09407": {
 "ai": {
@@ -200965,7 +200965,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Graph reconstruction from the colours observed along a random walk",
-"v": 1
+"v": 2
 },
 "2612.09423": {
 "c": [
@@ -201311,7 +201311,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Li-Yau inequalities for heat kernels on Dirichlet spaces",
-"v": 1
+"v": 2
 },
 "2612.10014": {
 "ai": {
@@ -201737,7 +201737,8 @@
 "math-ph",
 "math.MP",
 "math.PR",
-"physics.class-ph"
+"physics.class-ph",
+"physics.data-an"
 ],
 "d": "2026-11-29",
 "scan": "tex",
@@ -202467,7 +202468,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Cubic NLS on the circle with white-noise initial data: a strong solution",
-"v": 1
+"v": 2
 },
 "2612.12949": {
 "ai": {
@@ -203794,7 +203795,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Flow Poincar\\'{e} inequalities for non-reversible Markov chains and application to persistent Metropolis chains",
-"v": 1
+"v": 2
 },
 "2612.14591": {
 "c": [
@@ -207365,7 +207366,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "The Random $k$-SAT threshold",
-"v": 1
+"v": 2
 },
 "2612.21255": {
 "c": [
@@ -207679,7 +207680,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "The Ashkin--Teller polarization field at the parafermionic point",
-"v": 1
+"v": 2
 },
 "2612.21647": {
 "ai": {
@@ -208482,7 +208483,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "A Reduction Principle for Uniqueness in Stochastic Heat Equations",
-"v": 1
+"v": 2
 },
 "2612.22858": {
 "ai": {
@@ -208879,7 +208880,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Fourier's law in the rare-collision limit of a ball-piston chain with stochastic boundary baths",
-"v": 1
+"v": 2
 },
 "2612.23961": {
 "c": [
@@ -208901,7 +208902,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Capacity for critical level-set percolation of the metric-graph Gaussian free field",
-"v": 1
+"v": 2
 },
 "2612.24071": {
 "ai": {
@@ -209330,7 +209331,7 @@
 "scan": "tex",
 "sv": 1,
 "t": "Polynomial decay of the one-arm probability for critical percolation in dimensions three and higher",
-"v": 1
+"v": 2
 },
 "2612.24697": {
 "ai": {
@@ -209591,6 +209592,2865 @@
 "scan": "tex",
 "sv": 1,
 "t": "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees",
+"v": 1
+},
+"2612.25192": {
+"c": [
+"math.OC",
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-10-14",
+"scan": "tex",
+"sv": 1,
+"t": "Optimal Dirichlet Boundary Control for 2D Stochastic Navier--Stokes Flows",
+"v": 1
+},
+"2612.25210": {
+"c": [
+"math.ST",
+"math.PR",
+"stat.TH"
+],
+"d": "2026-10-15",
+"scan": "tex",
+"sv": 1,
+"t": "Ambiguity operator under sublinear expectation",
+"v": 1
+},
+"2612.25233": {
+"c": [
+"math.OC",
+"math.PR"
+],
+"d": "2026-10-20",
+"scan": "tex",
+"sv": 1,
+"t": "Mean Field Games with Forward-backward State Dynamics: Maximum Principle and Well-posedness",
+"v": 1
+},
+"2612.25243": {
+"c": [
+"cs.NI",
+"math.PR"
+],
+"d": "2026-10-21",
+"scan": "tex",
+"sv": 1,
+"t": "Modelling Skill-Based Queueing Systems using Pass-and-Swap Queues and Whittle Networks",
+"v": 1
+},
+"2612.25400": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…by using the intermediate bound [ref], we then find as desired. AI disclosure We used artificial intelligence tools extensively over several months of sustained, iterative work, with many successive questions, repeated proof attempts and revisions a…"
+}
+],
+"st": "We used artificial intelligence tools extensively over several months of sustained, iterative work, with many successive questions, repeated proof attempts and revisions aimed at obtaining the results and understanding their proofs. AI tools also assisted with checks of arguments and calculations, and with the exposition, figures and source. In particular, the second author used AI tools to transcribe and organize handwritten mathematical notes into .",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math.MG"
+],
+"d": "2026-12-15",
+"scan": "tex",
+"sv": 1,
+"t": "Entropic Ricci Curvature of the Symmetric Group",
+"v": 1
+},
+"2612.25454": {
+"c": [
+"math.AP",
+"math.PR"
+],
+"d": "2026-12-15",
+"scan": "tex",
+"sv": 1,
+"t": "Clausius Theorem for Hyperbolic Scalar Conservation Laws",
+"v": 1
+},
+"2612.25490": {
+"ai": {
+"f": [
+"openai",
+"anthropic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…or useful discussions about multivariate reverse hypercontractivity on the sphere. We employed Claude Sonnet 4.6 (Anthropic) and Codex 5.5 (OpenAI) for numerically verifying bounds, and proof checking. We take full responsibility for the correctness, originality, and accuracy of the ma…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…(Sun Yat-sen University) for useful discussions about multivariate reverse hypercontractivity on the sphere. We employed Claude Sonnet 4.6 (Anthropic) and Codex 5.5 (OpenAI) for numerically verifying bounds, and proof checking. We take full responsibility for the correctness, originality,…"
+}
+],
+"st": "We employed Claude Sonnet 4.6 (Anthropic) and Codex 5.5 (OpenAI) for numerically verifying bounds, and proof checking.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"cs.CC",
+"math.PR"
+],
+"d": "2026-10-23",
+"scan": "tex",
+"sv": 2,
+"t": "Multivariate Reverse Hypercontractivity on the Sphere and Robust Hardness of Promise CSPs",
+"v": 2
+},
+"2612.25502": {
+"c": [
+"math.PR",
+"cs.DM"
+],
+"d": "2026-12-15",
+"scan": "tex",
+"sv": 1,
+"t": "Optimality in stochastic matching I: average cost with bounded regret in heavy traffic",
+"v": 1
+},
+"2612.25503": {
+"c": [
+"math.PR",
+"cs.DM"
+],
+"d": "2026-12-15",
+"scan": "tex",
+"sv": 1,
+"t": "Optimality in stochastic hypergraph matching II: general-weighted hypergraphs",
+"v": 1
+},
+"2612.25550": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…mments on the draft; the author would also like to thank Benjamin P. Eisley for the insightful comments on the draft. The author has used ChatGPT 5.6 sol for language editing and for generating the proofs of Lemma 3.7, Proposition 3.5 and blackAppendices A, B, C, with…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…em [ref] and Theorem [ref]. Acknowledgments and AI declaration. The author would like to thank Paul Bourgade for his helpful discussion and insightful comments on the draft; the author woul…"
+}
+],
+"st": "Acknowledgments and AI declaration. The author would like to thank Paul Bourgade for his helpful discussion and insightful comments on the draft; the author would also like to thank Benjamin P. The author has used ChatGPT 5.6 sol for language editing and for generating the proofs of Lemma 3.7, Proposition 3.5 and blackAppendices A, B, C, with blackthe author's manual revision afterwards; ChatGPT 5.6 sol has also pointed out Conjecture [ref] implies [ref] could be completely removed and every argument works with the unsmoothed field.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.NT",
+"math.PR"
+],
+"d": "2026-12-15",
+"scan": "tex",
+"sv": 1,
+"t": "Field Convergence and Multilinear Statistics of the Zeros of the Riemann Zeta-Function",
+"v": 1
+},
+"2612.25660": {
+"ai": {
+"f": [
+"openai"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…discussions over the years. The third author thanks Ehrhard Behrends for sharing a copy of his 1976 article [cite]. The authors used ChatGPT (OpenAI) to explore proof strategies, refine arguments, search the literature, and revise the manuscript. They take full responsibility for…"
+}
+],
+"st": "The authors used ChatGPT (OpenAI) to explore proof strategies, refine arguments, search the literature, and revise the manuscript.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.MG",
+"math.DG",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Two-point measures and isometric rigidity of Wasserstein spaces",
+"v": 1
+},
+"2612.25733": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…tional on hives with measure-valued Hessians. .3in .9 Declaration of AI usage. OpenAI's Codex contributed the main mathematical argument involving the use of the Brenier map for optimal transport and the pointwise ergodic the…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…e full functional on hives with measure-valued Hessians. .3in .9 Declaration of AI usage. OpenAI's Codex contributed the main mathematical argument involving the use of the Brenier map for optimal transport and the pointw…"
+}
+],
+"st": ".3in .9 Declaration of AI usage. OpenAI's Codex contributed the main mathematical argument involving the use of the Brenier map for optimal transport and the pointwise ergodic theorem of Lindenstrauss.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.AP",
+"math.CO",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Strict convexity of hive surface tension",
+"v": 1
+},
+"2612.25752": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "A super-Brownian scaling limit for a self-avoiding branching random walk in four or more dimensions",
+"v": 1
+},
+"2612.25775": {
+"c": [
+"math.PR",
+"math.DS",
+"math.ST",
+"stat.TH"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Sharp dependence conditions for Koml\\'os--Major--Tusn\\'ady approximation of stationary processes",
+"v": 1
+},
+"2612.25852": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…[ref] and [ref], this proves [ref]. AI statement. The authors used frontier AI models to explore mathematical ideas, work through derivations and examine individual ste…"
+}
+],
+"st": "AI statement. The authors used frontier AI models to explore mathematical ideas, work through derivations and examine individual steps in the proofs. They also used these tools to improve the exposition and check the consistency of the notation and references.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Coexistence for positively correlated symbiotic branching in transient dimensions",
+"v": 1
+},
+"2612.25887": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…optimizer whenever . Statement on AI use. \\; All proofs in this paper are human generated. We used AI (namely ChatGPT Plus and Claude Fable 5) for proofreading, to find references, and to generate figures. Sharp lower bound for spanning lines via…"
+},
+{
+"f": "anthropic",
+"t": "Claude",
+"x": "…r . Statement on AI use. \\; All proofs in this paper are human generated. We used AI (namely ChatGPT Plus and Claude Fable 5) for proofreading, to find references, and to generate figures. Sharp lower bound for spanning lines via isoperimetry an…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…f the cost at the critical exponent , and leave open the problem of finding an optimizer whenever . Statement on AI use. \\; All proofs in this paper are human generated. We used AI (namely ChatGPT Plus and Claude Fable 5) for proofreading, to find refe…"
+}
+],
+"st": "Statement on AI use. We used AI (namely ChatGPT Plus and Claude Fable 5) for proofreading, to find references, and to generate figures.",
+"tier": "wri",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.MG",
+"math.GR",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "On random spanning line and spanning tree approximations",
+"v": 1
+},
+"2612.25892": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT 6.2",
+"x": "…uction of networks that contain a layer of one parity, this proves the theorem. Use of AI tools We acknowledge the use of GPT 6.2 Astra to come up with mathematical arguments. We also used Cognition's Devin agent with the SWE 2.1 model to assist with improving the expo…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…heckerboard-threshold. With the reduction of networks that contain a layer of one parity, this proves the theorem. Use of AI tools We acknowledge the use of GPT 6.2 Astra to come up with mathematical arguments. We also used Cognition's Devin agent with the SWE 2.…"
+}
+],
+"st": "Use of AI tools We acknowledge the use of GPT 6.2 Astra to come up with mathematical arguments.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"cs.DS",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "How Many Coin Flips Does It Take to Shuffle a Deck?",
+"v": 1
+},
+"2612.25901": {
+"c": [
+"math.PR",
+"math.OC"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Critical Heat Fluctuations and Equilibrium among Firms",
+"v": 1
+},
+"2612.25913": {
+"c": [
+"math.PR",
+"cs.NA",
+"math.NA"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "On scalar autonomous stochastic differential equations with arbitrarily slow convergence rates for adaptive strong approximation",
+"v": 1
+},
+"2612.25941": {
+"c": [
+"math.PR",
+"math.OA"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "A multivariate free Lukacs property, free Poisson integrals, and free Dirichlet mean laws",
+"v": 1
+},
+"2612.25965": {
+"c": [
+"math.PR",
+"cs.DM"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Stability in stochastic hypergraph matching IV: $\\texttt{NCOND}$ and general-weight case revisited",
+"v": 1
+},
+"2612.26019": {
+"c": [
+"cs.IT",
+"math.IT",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Entropy Bounds for the Multivariate Stable Central Limit Theorem",
+"v": 1
+},
+"2612.26053": {
+"c": [
+"math.DS",
+"math.AP",
+"math.PR",
+"q-fin.MF"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
+"v": 1
+},
+"2612.26058": {
+"c": [
+"math.PR",
+"math.AP",
+"math.FA"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Sharp stability for the Pr\\'ekopa-Leindler inequality in terms of moment measures",
+"v": 1
+},
+"2612.26078": {
+"c": [
+"math.PR",
+"math.CO"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Linear extensions of random interval orders",
+"v": 1
+},
+"2612.26139": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6",
+"x": "…arguments and key ideas were developed independently of AI. During the preparation of this manuscript, the author used generative AI tools (GPT-6 Astra) for language polishing, editorial revision, discussions of mathematical arguments and verification of calculations. In particular, t…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…t would require additional computations. The author acknowledges that the alternative proof based on energy comparison was suggested by the generative AI tool (GPT Astra). The same limiting argument recovers the two outer regimes recalled in Sec…"
+}
+],
+"st": "The author acknowledges that the alternative proof based on energy comparison was suggested by the generative AI tool (GPT Astra). AI use disclosure The author declares that the main mathematical arguments and key ideas were developed independently of AI. During the preparation of this manuscript, the author used generative AI tools (GPT-6 Astra) for language polishing, editorial revision, discussions of mathematical arguments and verification of calculations. In particular, these interactions helped simplify and shorten one of the proofs, as explained in Remark [ref]. AI tools were also used in the Lean formalisation of the mathematical results, as described below. The formalisation was carried out with the assistance of OpenAI's Codex, following Scott Armstrong's Lean AutoFormalization skills.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.CV",
+"math.MP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "What is the probability that all eigenvalues of a Ginibre matrix lie in a half-plane, and how are they distributed?",
+"v": 1
+},
+"2612.26151": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…s supported by NSFC grant QXH1411004. The work of O. Z. was supported by Israel Science Foundation grant \\#621/24. Use of AI. An AI assistant was used to proofread a first version of the paper, and the revision was made with its help. The AI revealed a gap in Sec…"
+}
+],
+"st": "Use of AI. An AI assistant was used to proofread a first version of the paper, and the revision was made with its help. The AI made it more precise to close the gap: it sharpened Lemma [ref] with a spectral gap argument, so that the error in the number of blocks, previously of order , tends to ; Lemma [ref] and the definition of perfect(2) points were updated accordingly, with essentially unchanged proofs. The AI then introduced the functions and in Section [ref] and wrote the proof of Proposition [ref]. Finally, we used AI to generate the figures of the paper.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Thick points of planar Brownian motion via excursion counts",
+"v": 1
+},
+"2612.26167": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…started about two years ago, and all mathematical content (results and proofs) was developed by the authors without the help of AI tools. A generative AI assistant was used only on the final written version, to proofread the manuscript. This review led to very few local minor corrections, and…"
+}
+],
+"st": "A generative AI assistant was used only on the final written version, to proofread the manuscript.",
+"tier": "wri",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Joint mean-field and Donsker-Varadhan large deviations for general diffusions",
+"v": 1
+},
+"2612.26177": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Strong averaging in H\\\"older norms for SDEs driven by fractional Brownian motion",
+"v": 1
+},
+"2612.26223": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "The stochastic Euler equations driven by jump noise",
+"v": 1
+},
+"2612.26235": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "large language models",
+"x": "…anced by the French government under the France 2030 program, reference ANR-11-IDEX-0003 within the OI H-Code. Declarations Use of large language models. The authors used an LLM to assist with proofreading, English translation and implementation of the numerical experiments. All numerical r…"
+}
+],
+"st": "Use of large language models. The authors used an LLM to assist with proofreading, English translation and implementation of the numerical experiments.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.AP",
+"math.OC",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Iterating semi-discrete JKO steps by stochastic approximation",
+"v": 1
+},
+"2612.26297": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ndently obtained the leading asymptotics for the mean volume, surface area and Euler--Poincar\\'e characteristic. They used Claude Fable and ChatGPT Astra 6.2 in the proofs of Theorem [ref] for the lower Minkowski functionals of orders and in part of the proof for the surface ar…"
+},
+{
+"f": "anthropic",
+"t": "Claude",
+"x": "…he authors independently obtained the leading asymptotics for the mean volume, surface area and Euler--Poincar\\'e characteristic. They used Claude Fable and ChatGPT Astra 6.2 in the proofs of Theorem [ref] for the lower Minkowski functionals of orders and in part of the proof…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…as supported by EIMI (Leonhard Euler International Mathematical Institute, Saint Petersburg), grant 075-15-2019-1620 as of 08/11/2019. AI disclosure The authors independently obtained the leading asymptotics for the mean volume, surface area and Euler--Poincar\\'e characterist…"
+}
+],
+"st": "AI disclosure The authors independently obtained the leading asymptotics for the mean volume, surface area and Euler--Poincar\\'e characteristic. They used Claude Fable and ChatGPT Astra 6.2 in the proofs of Theorem [ref] for the lower Minkowski functionals of orders and in part of the proof for the surface area. The formal proof files and the material from the AI-assisted checks are available from the authors upon request.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"math.MG"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Asymptotics of the mean Minkowski functionals of Gaussian excursions",
+"v": 1
+},
+"2612.26302": {
+"ai": {
+"f": [
+"other",
+"generic"
+],
+"s": [
+{
+"f": "other",
+"t": "DeepSeek",
+"x": "…of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this manuscript, the AI tool DeepSeek was used for grammar correction, language polishing, and a basic overall check. The authors subsequently reviewed and revised the content a…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…k reported in this article. Data availability No datasets were generated or analyzed in this theoretical study. Declaration of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this manuscript, the AI tool DeepSeek was use…"
+}
+],
+"st": "Declaration of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this manuscript, the AI tool DeepSeek was used for grammar correction, language polishing, and a basic overall check.",
+"tier": "sub",
+"uf": [
+"other"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Moderate Deviations for Stochastic Reaction--Diffusion Equations on Thin Product Graph Channels with Non-Trace-Class Noise",
+"v": 1
+},
+"2612.26368": {
+"c": [
+"math.PR",
+"math.AP",
+"math.FA"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Stochastic Evolution Equations in an Invariant Subspace: An Integrated Semigroup Approach",
+"v": 1
+},
+"2612.26401": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "A.I.",
+"x": "…and his valuable suggestions, as well as Amine Asselah and Yueyun Hu for their helpful guidance and discussions throughout this work. A.I. use. All ideas and results presented here were found and written without the use of AI. plain references…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Non-Intersection of Branching Random Walks in Low Dimensions",
+"v": 1
+},
+"2612.26461": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "The Empirical Process of Strongly Mixing Data",
+"v": 1
+},
+"2612.26465": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Periodic invariant measures and ergodicity of a class of regime-switching stochastic differential equations with time-periodic coefficients",
+"v": 1
+},
+"2612.26475": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6",
+"x": "…i-Xia Xu was partially supported by the National Natural Science Foundation of China under grant numbers 12431008, 12371257 and 11971492. GPT-6 Astra, GPT-6.2 Astra and GPT-6.2 Astra (OpenAI) were used as a writing tool to resolve some technicalities. The authors provided the mathem…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…2 Astra (OpenAI) were used as a writing tool to resolve some technicalities. The authors provided the mathematical content and verified all AI-assisted output against independent checks. The authors take full responsibility for the accuracy and integrity of all content, including A…"
+}
+],
+"st": "GPT-6 Astra, GPT-6.2 Astra and GPT-6.2 Astra (OpenAI) were used as a writing tool to resolve some technicalities. The authors provided the mathematical content and verified all AI-assisted output against independent checks. The authors take full responsibility for the accuracy and integrity of all content, including AI-assisted portions.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR",
+"math.CA",
+"nlin.SI"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "The Tracy--Widom distribution for $\\beta=2n$ and the matrix Painlev\\'e II equation",
+"v": 1
+},
+"2612.26498": {
+"c": [
+"q-fin.MF",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Sharp upper bounds for Bermudan puts from European option smiles",
+"v": 1
+},
+"2612.26563": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6",
+"x": "…ote the programs, and drafted the text of all sections. GPT models of OpenAI, through Codex, were used in early discussions of the problem (GPT-6 Astra) and to review the proofs and the programs (GPT-6.2 Astra). The first author selected the problems, chose the proof strategies among…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…sections/experiments sections/appendix_experiments Acknowledgment Use of generative AI. Claude models of Anthropic (Claude Opus 5.5, Claude Fable 5.1 and Claude Fable 5.2), through Claude Code, proposed the proof strategies, drafted the proofs in Section…"
+},
+{
+"f": "generic",
+"t": "large language model",
+"x": "…temmalinovskii2025higgs V. Malinovskii, A. Panferov, I. Ilin, H. Guo, P. Richt\\'arik, and D. Alistarh, “HIGGS: Pushing the limits of large language model quantization via the linearity theorem,” in Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Associa…"
+}
+],
+"st": "Acknowledgment Use of generative AI. Claude models of Anthropic (Claude Opus 5.5, Claude Fable 5.1 and Claude Fable 5.2), through Claude Code, proposed the proof strategies, drafted the proofs in Sections [ref] and [ref] and in the appendixes, wrote the programs, and drafted the text of all sections. GPT models of OpenAI, through Codex, were used in early discussions of the problem (GPT-6 Astra) and to review the proofs and the programs (GPT-6.2 Astra).",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"cs.IT",
+"math.IT",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Sixteen-Point Quantizers of the Standard Gaussian: Symmetric Codes and Certified Bounds",
+"v": 1
+},
+"2612.26587": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial Intelligence",
+"x": "…rotational invariance of three-dimensional spin models Zhongpu Qiu Beijing Normal University, Beijing, China; and Shanghai Artificial Intelligence Laboratory, Shanghai, China. Email: slszqzp@outlook.com 16 December 2026 overview…"
+}
+],
+"st": "Preparation. AI tools were used extensively in developing, checking and writing the proofs.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"cond-mat.stat-mech"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Universal rotational invariance of three-dimensional spin models",
+"v": 1
+},
+"2612.26619": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…radient-flow formulation of the partially biased ABF dynamics (Lemma [ref]) was first inferred from interactions with ChatGPT Astra (OpenAI). The code used for the numerical experiments of Section [ref] was developed with the assistance of Claude Opus 5…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…ra (OpenAI). The code used for the numerical experiments of Section [ref] was developed with the assistance of Claude Opus 5.5 (Anthropic), and was reviewed and tested by the authors. Large language models were also used for language editing and typographical corrections. The…"
+},
+{
+"f": "generic",
+"t": "Large language models",
+"x": "…of Section [ref] was developed with the assistance of Claude Opus 5.5 (Anthropic), and was reviewed and tested by the authors. Large language models were also used for language editing and typographical corrections. The authors take full responsibility for the content of this publication…"
+}
+],
+"st": "Declaration on the use of generative AI The nonlocal gradient-flow formulation of the partially biased ABF dynamics (Lemma [ref]) was first inferred from interactions with ChatGPT Astra (OpenAI). The code used for the numerical experiments of Section [ref] was developed with the assistance of Claude Opus 5.5 (Anthropic), and was reviewed and tested by the authors. Large language models were also used for language editing and typographical corrections.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.NA",
+"cond-mat.stat-mech",
+"cs.NA",
+"math.AP",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Entropy Dissipation and Exponential Convergence for Adaptive Biasing Dynamics",
+"v": 1
+},
+"2612.26623": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…the method to study maximal degree developed in [cite] should be adaptable to the present labelled setting. AI Disclosure No generative AI was used for developing ideas or proving any mathematical statement. Generative AI was only used to help with the redaction of several sect…"
+}
+],
+"st": "Generative AI was only used to help with the redaction of several sections of the manuscript, which the authors subsequently proofread and adapted.",
+"tier": "wri",
+"uf": []
+},
+"c": [
+"math.PR",
+"math.CO"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Scaling limits of series-parallel graphs with both vertex and edge counts",
+"v": 1
+},
+"2612.26637": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…bibitemYM1 S. Armstrong and collaborators, The construction of four-dimensional quantum Yang--Mills theory, Informalisation of the OpenAI Lean construction; https://github.com/scottnarmstrong/yang-mills-informalizationgithub.com/scottnarmstrong/yang-mills-informalizati…"
+},
+{
+"f": "generic",
+"t": "LLM",
+"x": "…ion positivity, Manuscript RPM1 in the repository of L. Alp\\\"oge and E. Sussman (2026); https://github.com/ethanwsussman/Yang--Mills-LLM-experimentgithub.com/ethanwsussman/Yang--Mills-LLM-experiment. YM1 S. Armstrong and collaborators, The construction of…"
+}
+],
+"st": "AI disclosure statement. An AI model was used to help the author understand the argument for rotational invariance developed in [cite], on which this work is based, as well as the arguments presented in [cite]. It was also used to search the literature, review the entire manuscript after its completion, correct some mathematical errors, improve presentation as well as prepare the bibliographic entries. YM1 S. Armstrong and collaborators, The construction of four-dimensional quantum Yang--Mills theory, Informalisation of the OpenAI Lean construction; https://github.com/scottnarmstrong/yang-mills-informalizationgithub.com/scottnarmstrong/yang-mills-informalization.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Rotational invariance of the $\\Phi^4$ model on the plane",
+"v": 1
+},
+"2612.26655": {
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Non-crossing probability of a square-root boundary by coalescing and annihilating Brownian motions",
+"v": 1
+},
+"2612.26657": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "large language models",
+"x": "…fix-num AI usage disclosure and revision notes The author developed the main approach, and discussed mathematical ideas with large language models to help rule out some alternative approaches. The author used AI assistance in proving mathematical results and formalizing the proofs in L…"
+}
+],
+"st": "AI usage disclosure and revision notes The author developed the main approach, and discussed mathematical ideas with large language models to help rule out some alternative approaches. The author used AI assistance in proving mathematical results and formalizing the proofs in Lean. The author also used large language models to help write the manuscript.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"cs.DS",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "The sharp prophet secretary inequality",
+"v": 1
+},
+"2612.26661": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…cture and language and to write the simulation code. After a complete first draft of the manuscript had been written, the authors also used ChatGPT (OpenAI, GPT-6.2) to review and restructure the manuscript, advise on the division of material between the main text and the appendix and i…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…The random seeds are fixed in the scripts, so all numbers can be reproduced. The authors used Claude (Anthropic, Opus 5.5), a generative AI tool, to refine the manuscript's structure and language and to write the simulation code. After a complete firs…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…cursion of Section [ref]. The random seeds are fixed in the scripts, so all numbers can be reproduced. The authors used Claude (Anthropic, Opus 5.5), a generative AI tool, to refine the manuscript's structure and language and to write the si…"
+}
+],
+"st": "The authors used Claude (Anthropic, Opus 5.5), a generative AI tool, to refine the manuscript's structure and language and to write the simulation code. After a complete first draft of the manuscript had been written, the authors also used ChatGPT (OpenAI, GPT-6.2) to review and restructure the manuscript, advise on the division of material between the main text and the appendix and implement the corresponding changes, generate critical reviews, check the mathematical arguments and exposition, and refine the language.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.ST",
+"math.PR",
+"stat.ME",
+"stat.TH"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "E-processes in a common filtration: a dependence structure for merging p-values",
+"v": 1
+},
+"2612.26664": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6",
+"x": "…ct tocdepth2 No AI was used to develop the main mathematical ideas or the original proof strategy of this paper. The AI tool GPT-6 Astra was used only to assist with proof verification, identifying possible refinements or simplifications, checking references, and improv…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…the last expression converges to . Comparing the two limits proves toc tocdepth0 AI disclosure toc tocdepth2 No AI was used to develop the main mathematical ideas or the o…"
+}
+],
+"st": "The AI tool GPT-6 Astra was used only to assist with proof verification, identifying possible refinements or simplifications, checking references, and improving grammar, presentation, and style.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Gaussian-Driven McKean--Vlasov Rough Differential Equations : Short-Time Well-Posedness via Gaussian Integration by Parts",
+"v": 1
+},
+"2612.26700": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "large language models",
+"x": "…nd block scores. AI usage disclosure and revision notes The author developed the main approach, and discussed mathematical ideas with large language models to help rule out some alternative approaches. The author used AI assistance in proving mathematical results and formalizing the proofs in L…"
+}
+],
+"st": "AI usage disclosure and revision notes The author developed the main approach, and discussed mathematical ideas with large language models to help rule out some alternative approaches. The author used AI assistance in proving mathematical results and formalizing the proofs in Lean. The author also used large language models to help write the manuscript.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"cs.DS",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "The sharp free-order prophet inequality",
+"v": 1
+},
+"2612.26728": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…Use of generative AI The metric and the questions studied here originated with the authors. Generative AI assistants (primarily Claude, Anthropic; several model versions between April 2025 and December 2026) were then used throughout the development and writing of this work: to cross-…"
+},
+{
+"f": "generic",
+"t": "large language models",
+"x": "…k: to cross-check statements and proofs, to draft and revise text, and to write the code behind the numerical examples. Nothing produced by large language models was taken on trust: every statement was checked against the primary sources, which gave the authors a welcome reason to reopen their old co…"
+}
+],
+"st": "Use of generative AI The metric and the questions studied here originated with the authors. Generative AI assistants (primarily Claude, Anthropic; several model versions between April 2025 and December 2026) were then used throughout the development and writing of this work: to cross-check statements and proofs, to draft and revise text, and to write the code behind the numerical examples. Nothing produced by large language models was taken on trust: every statement was checked against the primary sources, which gave the authors a welcome reason to reopen their old copies of Stein, Triebel and Villani.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.CA",
+"math.FA",
+"math.PR",
+"stat.ML"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "An explicit multiscale metric for probability measures",
+"v": 1
+},
+"2612.26738": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"google",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT 6",
+"x": "…xing, and [ref] are almost sharp. AI Disclosure The main ideas were developed through extensive interaction with GPT 6 Astra. We simplified and streamlined the arguments, aiming for a clean exposition. Other AI tools were used in this process, including Clau…"
+},
+{
+"f": "anthropic",
+"t": "Claude Opus",
+"x": "…PT 6 Astra. We simplified and streamlined the arguments, aiming for a clean exposition. Other AI tools were used in this process, including Claude Opus 5.5 and Gemini 4 Carbon. While preparing this manuscript, we became aware of a recent preprint by Shao and Shi [cite], which announces…"
+},
+{
+"f": "google",
+"t": "Gemini 4",
+"x": "…ified and streamlined the arguments, aiming for a clean exposition. Other AI tools were used in this process, including Claude Opus 5.5 and Gemini 4 Carbon. While preparing this manuscript, we became aware of a recent preprint by Shao and Shi [cite], which announces a formal proof i…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…settings assuming . Thus the thresholds in our [ref], [ref], and [ref] are almost sharp. AI Disclosure The main ideas were developed through extensive interaction with GPT 6 Astra. We simplified and streamlined the arguments, ai…"
+}
+],
+"st": "The main ideas were developed through extensive interaction with GPT 6 Astra. Other AI tools were used in this process, including Claude Opus 5.5 and Gemini 4 Carbon.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic",
+"google"
+]
+},
+"c": [
+"cs.DS",
+"cs.DM",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Optimal Mixing of Glauber Dynamics for Multi-spin Systems Near the Tree Uniqueness Threshold",
+"v": 1
+},
+"2612.26791": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Claude",
+"x": "…l (VR) and the Ragnar S\\\"oderberg Foundation through the Swedish Foundations’ Starting Grant programme. Use of AI. The authors used Claude to assist with correcting grammatical errors and identifying typographical errors. All mathematical ideas, results and proofs are the autho…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…wedish Research Council (VR) and the Ragnar S\\\"oderberg Foundation through the Swedish Foundations’ Starting Grant programme. Use of AI. The authors used Claude to assist with correcting grammatical errors and identifying typographical errors. All mathematical ideas, result…"
+}
+],
+"st": "Use of AI. The authors used Claude to assist with correcting grammatical errors and identifying typographical errors.",
+"tier": "wri",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Fisher-Hartwig asymptotics for the spherical ensemble",
+"v": 1
+},
+"2612.26946": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…see [cite]), it follows that Taking absolutely continuous parts, we obtain , for a.e. . AI statement The authors began discussing the problem behind Theorem [ref] in September 2026. After several back and forth with GPT-As…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Sharp threshold for the emergence of absolutely continuous spectrum in Galton-Watson trees",
+"v": 1
+},
+"2612.26982": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…nts above, including the choice of , can therefore be taken uniform on this interval. This proves Proposition [ref]. AI statement This paper was developed in genuine collaboration with the AI system GPT-Astra. 99…"
+}
+],
+"st": "AI statement This paper was developed in genuine collaboration with the AI system GPT-Astra.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Gaussian approximation for maxima under physical dependence",
+"v": 1
+},
+"2612.27027": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…e Foundation of China (No. 12631006). WM is supported by National Natural Science Foundation of China (T2225001). AI statement. The results and proofs presented in this paper were obtained through extensive discussions with AI. We worked with AI to develo…"
+}
+],
+"st": "AI statement. The results and proofs presented in this paper were obtained through extensive discussions with AI. We worked with AI to develop the main arguments, refine the technical details, simplify the proofs and improve the exposition.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Scaling relations for the three-dimensional Ising model",
+"v": 1
+},
+"2612.27033": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Claude",
+"x": "…istol, United Kingdom, for hospitality in April 2022. Role of AI. This paper was built up without the help of AI. Claude was used to eliminate logical inconsistencies and to assist in working out a number of technical details.…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…e Heilbronn Institute for Mathematical Research in Bristol, United Kingdom, for hospitality in April 2022. Role of AI. This paper was built up without the help of AI. Claude was used to eliminate logical inconsistencies and to assist in working out a numbe…"
+}
+],
+"st": "Claude was used to eliminate logical inconsistencies and to assist in working out a number of technical details.",
+"tier": "wri",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"math.AP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Large deviations for the capacity of the Wiener sausage",
+"v": 1
+},
+"2612.27038": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…me law of the eccentricity gives the density ([ref]) and, at independence, the Fisher information ([ref]). Acknowledgment AI tools were used for proofreading, literature search, language refinement and independent numerical checks of the results, all verified by t…"
+}
+],
+"st": "Acknowledgment AI tools were used for proofreading, literature search, language refinement and independent numerical checks of the results, all verified by the author.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math.ST",
+"stat.TH"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "The Density of Yule's Nonsense Correlation",
+"v": 1
+},
+"2612.27057": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6.2",
+"x": "…g an explicit order threshold. Declaration of AI assistance During the preparation of this work, the authors used OpenAI GPT-6.2 Sol and GPT-6.3 Astra to improve the clarity and the readability of the manuscript. After using these tools, the authors reviewed and edite…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ty for at every sufficiently large fixed truncation order, without specifying an explicit order threshold. Declaration of AI assistance During the preparation of this work, the authors used OpenAI GPT-6.2 Sol and GPT-6.3 Astra to improve the clarity and the reada…"
+}
+],
+"st": "Declaration of AI assistance During the preparation of this work, the authors used OpenAI GPT-6.2 Sol and GPT-6.3 Astra to improve the clarity and the readability of the manuscript. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.LO",
+"math.FA",
+"math.NT",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "$\\Sigma^0_1-$Completeness of the Truncated $\\mathbb{Z}^d-$Moment Problem",
+"v": 1
+},
+"2612.27119": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ges support from the National Science Centre, Poland, via project 2024/53/B/ST1/00703. The authors also acknowledge complimentary access to ChatGPT through OpenAI's ChatGPT for Academic Researchers program. Declaration of AI use During the preparation of this article, the authors…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…emic Researchers program. Declaration of AI use During the preparation of this article, the authors used ChatGPT (OpenAI) and Claude (Anthropic) to assist with exploring and checking mathematical arguments, searching the literature, and preparing and revising the manuscript. The aut…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…The authors also acknowledge complimentary access to ChatGPT through OpenAI's ChatGPT for Academic Researchers program. Declaration of AI use During the preparation of this article, the authors used ChatGPT (OpenAI) and Claude (Anthropic) to assist with exploring and checking…"
+}
+],
+"st": "Declaration of AI use During the preparation of this article, the authors used ChatGPT (OpenAI) and Claude (Anthropic) to assist with exploring and checking mathematical arguments, searching the literature, and preparing and revising the manuscript.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.ST",
+"math.PR",
+"stat.TH"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Rigidity of conditional dispersion for Gaussian vectors and uniqueness of the 20/60/20 rule",
+"v": 1
+},
+"2612.27146": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…supported by the Deutsche Forschungs\\-gemeinschaft (DFG, German Research Foundation), project number 516672205. AI statement. The results of this paper were obtained without AI assistance while the first author was pursuing his PhD under the supervision…"
+}
+],
+"st": "The authors used AI to check and revise the manuscript.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math.MG"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Fluctuations of the lattice point enumerator of Gaussian polytopes",
+"v": 1
+},
+"2612.27190": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6.3",
+"x": "…es are organized and in the treatment of key details. Interestingly, the two papers share some similar ideas. For example, we likewise used GPT-6.3 Astra to settle the case of small , also by induction on . The Lean 4 formalization of our main results and other supplementary materials…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…and below by positive constants. Subscripts on asymptotic notation indicate the parameters on which the implicit constants may depend. AI disclosure and author note. The author used models in the GPT Astra series, including 6, 6.2 and 6.3, for mathematical discussions and man…"
+}
+],
+"st": "AI disclosure and author note. The author used models in the GPT Astra series, including 6, 6.2 and 6.3, for mathematical discussions and manuscript drafting. For example, we likewise used GPT-6.3 Astra to settle the case of small , also by induction on .",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.CO",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "On the Erd\\H{o}s matching conjecture and its rainbow version",
+"v": 1
+},
+"2612.27200": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…f arbitrary connectivity. More than a century later, this conjecture remains open A proof of this result was recently announced by OpenAI [cite], although at the time when this version was written it had not been verified nor formalized., despite major ad…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…aptiste Cerclé, Rémy Mahfouf, Alex Rodriguez for many interesting discussions. The third author is supported by NSF grant DMS-2350481. AI statement AI was used for 1) proofreading: correcting mathematical and grammatical typos and mistakes, and checking consistency of the not…"
+}
+],
+"st": "AI statement AI was used for 1) proofreading: correcting mathematical and grammatical typos and mistakes, and checking consistency of the notation; 2) generating the code corresponding to the simulations in Figures [ref], [ref], [ref]; 3) providing a succinct proof for the elementary Lemma [ref] in Appendix [ref].",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.CV",
+"math.MP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Conformal uniformization of the CLE carpet",
+"v": 1
+},
+"2612.27202": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…re for fixed indices in the open square. 14.65894bp16.7760bp DECLARATION OF AI USE The author used generative AI (ChatGPT, OpenAI) to assist with language polishing and literature searches during the preparation of this work. The author takes full responsibil…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…. These uses are for fixed indices in the open square. 14.65894bp16.7760bp DECLARATION OF AI USE The author used generative AI (ChatGPT, OpenAI) to assist with language polishing and literature searches during the preparation of this work. The author takes full re…"
+}
+],
+"st": "14.65894bp16.7760bp DECLARATION OF AI USE The author used generative AI (ChatGPT, OpenAI) to assist with language polishing and literature searches during the preparation of this work.",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-15",
+"scan": "tex",
+"sv": 1,
+"t": "Universality and Scaling Limits of Random Walks in Dynamically Resampled Heavy-Tailed Resistance Environments",
+"v": 1
+},
+"2612.27205": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…by the New Cornerstone Science Foundation through the New Cornerstone Investigator Program and XPLORER PRIZE. Statement on the use of AI The original proofs of Theorems [ref] and [ref] grew out of extensive discussions with AI in Septembe…"
+}
+],
+"st": "Statement on the use of AI The original proofs of Theorems [ref] and [ref] grew out of extensive discussions with AI in September 2026, and that of Theorem [ref] emerged from further discussions in October 2026.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Planted measures and planar Ising interfaces: Reconstruction, random-field limits, and quenched singularity",
+"v": 1
+},
+"2612.27279": {
+"c": [
+"math.OC",
+"math.PR"
+],
+"d": "2026-10-28",
+"scan": "tex",
+"sv": 1,
+"t": "Convergence rates for path-dependent mean field control: from discrete to continuous time",
+"v": 1
+},
+"2612.27402": {
+"c": [
+"math.PR",
+"math.ST",
+"stat.TH"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Karhunen-Lo\\`{e}ve expansion and regularity of isotropic random fields on the product of spheres",
+"v": 1
+},
+"2612.27413": {
+"c": [
+"math.ST",
+"math.PR",
+"stat.ML",
+"stat.TH"
+],
+"d": "2026-12-15",
+"scan": "tex",
+"sv": 1,
+"t": "Optimal weak detection in non-Gaussian spiked random matrix models via joint linear spectral and entrywise statistics",
+"v": 1
+},
+"2612.27428": {
+"c": [
+"math.ST",
+"cs.IT",
+"math.IT",
+"math.PR",
+"stat.TH"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Mixing-Agnostic Estimation of Markov Chains",
+"v": 1
+},
+"2612.27542": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…independent of the simulations. Declaration of generative AI use. During this work, the authors used OpenAI's ChatGPT and Anthropic's Claude as research assistants to explore candidate proof strategies, check intermediate derivations, generate scripts for n…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…of the simulations. Declaration of generative AI use. During this work, the authors used OpenAI's ChatGPT and Anthropic's Claude as research assistants to explore candidate proof strategies, check intermediate derivations, generate scripts for numerical verif…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…refeq:masterpair and check [ref]. The proofs are independent of the simulations. Declaration of generative AI use. During this work, the authors used OpenAI's ChatGPT and Anthropic's Claude as research assistants to explore candidate proof strategi…"
+}
+],
+"st": "Declaration of generative AI use. During this work, the authors used OpenAI's ChatGPT and Anthropic's Claude as research assistants to explore candidate proof strategies, check intermediate derivations, generate scripts for numerical verification, summarize background literature, and improve the clarity, structure, and language of the manuscript.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Random ideal hyperbolic polytopes: Conformal corrections to the mean and universal Gaussian fluctuations",
+"v": 1
+},
+"2612.27602": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…pplied to all subsequent versions up to the Author Accepted Manuscript arising from this submission. Declaration on the use of AI. No artificial intelligence tools were used in the development of the mathematical ideas, arguments, or proofs presented in this paper, nor were they used for drafting…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR",
+"math.CO"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Locality for modified two-neighbour bootstrap percolation",
+"v": 1
+},
+"2612.27631": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…The main idea of this paper is the author's own and builds on his earlier joint work [cite]. The author used OpenAI's ChatGPT (Astra) for mathematical discussions, particularly on extending the arguments from the Brownian to the -stable setting. He also used it to…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…with in place of proves [ref]. \\@tocwrite \\@tocwrite\\@gobbletwo AI usage \\@tocwrite The main idea of this paper is the author's own and builds on his earlier joint work…"
+}
+],
+"st": "The author used OpenAI's ChatGPT (Astra) for mathematical discussions, particularly on extending the arguments from the Brownian to the -stable setting. He also used it to refine the proofs, check calculations and references, and improve the exposition.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.AP",
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "A uniform weighted spectral gap and heat kernel bounds for interacting stable particles",
+"v": 1
+},
+"2612.27645": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…eclarations Statement on the use of artificial intelligence This paper grew out of an extended dialogue between the human author and ChatGPT (GPT-6.2 and GPT-6) and is a natural continuation of [cite]. In that paper, the norm of the mean Gaussian metric projection…"
+},
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…s a linear subspace, the same decomposition of mean metric projections yields Declarations Statement on the use of artificial intelligence This paper grew out of an extended dialogue between the human author and ChatGPT (GPT-6.2 and GPT-6) and is a natural continuation of…"
+}
+],
+"st": "Statement on the use of artificial intelligence This paper grew out of an extended dialogue between the human author and ChatGPT (GPT-6.2 and GPT-6) and is a natural continuation of [cite]. ChatGPT played a key role in the mathematical development of the present paper. Suggestions generated by ChatGPT were critically examined, corrected, refined, or omitted from the final manuscript.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR",
+"math.MG"
+],
+"d": "2026-12-16",
+"scan": "tex",
+"sv": 1,
+"t": "Extremal properties of circular cones",
+"v": 1
+},
+"2612.27755": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…nd its derivation from Theorem [ref], and Theorem [ref]. During the preparation of this work the author used Claude (Anthropic) to assist with the literature search, the drafting of Sections [ref] and [ref], the detailed write-up of sev…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…) gives . Conversely, at a zero of , the positive concave differentiable function attains its maximum, so . Declaration of generative AI and AI-assisted technologies in the manuscript preparation process The following results and proof ideas are due to the author: the signed…"
+}
+],
+"st": "Declaration of generative AI and AI-assisted technologies in the manuscript preparation process The following results and proof ideas are due to the author: the signed decomposition of Section [ref] and the combinatorial proof based on it (which completes the argument sketched in [cite]), Proposition … During the preparation of this work the author used Claude (Anthropic) to assist with the literature search, the drafting of Sections [ref] and [ref], the detailed write-up of several proofs, and the numerical and symbolic verification of the formulas.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.MG",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Slices and sections of simplices: formulas, history, and the state of the art",
+"v": 1
+},
+"2612.27772": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Limit Theorems for Discrete-Time Nonlinear Marked Hawkes Processes",
+"v": 1
+},
+"2612.27784": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Functional Central Limit Theorems for Multivariate Nonlinear Hawkes Processes",
+"v": 1
+},
+"2612.27801": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "generative artificial intelligence",
+"x": "…y acknowledges the support of SECIHTI, Mexico, through grant CF-2023-I-2566. AI Disclosure. The authors declare that generative artificial intelligence tools were not used in the development of the mathematical arguments, proofs, results, or scientific conclusions presented in this work. Su…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Individuals sampled at constant rate along branches of Galton-Watson trees",
+"v": 1
+},
+"2612.27963": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…ve use of large language models made it possible for me to turn the idea in Section [ref] into a proof of Theorem [ref]. I used OpenAI's Astra, OpenAI Codex and Anthropic's Claude Fable to develop and check the mathematics. I relied heavily on Codex to formalize proofs in L…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…ade it possible for me to turn the idea in Section [ref] into a proof of Theorem [ref]. I used OpenAI's Astra, OpenAI Codex and Anthropic's Claude Fable to develop and check the mathematics. I relied heavily on Codex to formalize proofs in Lean, write verification scripts, and…"
+},
+{
+"f": "generic",
+"t": "large language models",
+"x": "…nternational Computer Science Institute (ICSI) for providing a stimulating research environment. Statement on AI use Extensive use of large language models made it possible for me to turn the idea in Section [ref] into a proof of Theorem [ref]. I used OpenAI's Astra, OpenAI Codex an…"
+}
+],
+"st": "Statement on AI use Extensive use of large language models made it possible for me to turn the idea in Section [ref] into a proof of Theorem [ref]. I used OpenAI's Astra, OpenAI Codex and Anthropic's Claude Fable to develop and check the mathematics. I relied heavily on Codex to formalize proofs in Lean, write verification scripts, and draft and revise the manuscript.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"cs.IT",
+"math.IT",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "A counterexample to the MMSE conjecture",
+"v": 1
+},
+"2612.27964": {
+"c": [
+"cond-mat.stat-mech",
+"cond-mat.dis-nn",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "The distribution of shortest path lengths in a class of subcritical configuration-model networks",
+"v": 1
+},
+"2612.28007": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…ep-all-tagged follows. Acknowledgment K. Tsunoda has been supported by JSPS KAKENHI Grant Number JP26K06832. Use of generative AI Generative AI tools were used to generate proofs and prepare the manuscript. 2 99…"
+}
+],
+"st": "Use of generative AI Generative AI tools were used to generate proofs and prepare the manuscript.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Fluctuations of all tagged particles in the one-dimensional symmetric simple exclusion process",
+"v": 1
+},
+"2612.28096": {
+"c": [
+"cs.DS",
+"cs.GT",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Sharp 1/n Convergence Rates in Prophet Inequalities",
+"v": 1
+},
+"2612.28216": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…t Data availability. No data were used for the research described in this article. AI usage. The authors used ChatGPT (GPT-6) to assist in discussing proof strategies, checking proofs, and improving exposition. All mathematical arguments and conclusions inc…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ed in this paper. Data availability. No data were used for the research described in this article. AI usage. The authors used ChatGPT (GPT-6) to assist in discussing proof strategies, checking proofs, and improving exposition. All mathemati…"
+}
+],
+"st": "AI usage. The authors used ChatGPT (GPT-6) to assist in discussing proof strategies, checking proofs, and improving exposition.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR",
+"math.CO"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Bootstrap percolation on Hamming graphs",
+"v": 1
+},
+"2612.28244": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6.0",
+"x": "…ini [cite], we expected long-range correlations to affect the critical SHF limit only through its parameter. We asked GPT-6.0 Astra to adapt the discrete moment semigroup method from the short-range setting and identify the limit using Tsai's axiomatic characteriza…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…vedaddvspace [1] 0.28em AI declaration. After reading Berger and Cottini [cite], we expected long-range correlations to affect the critical SHF…"
+}
+],
+"st": "We asked GPT-6.0 Astra to adapt the discrete moment semigroup method from the short-range setting and identify the limit using Tsai's axiomatic characterization [cite]. The model generated initial proofs of Theorems [ref] and [ref]. With AI assistance, we simplified these proofs and reduced the manuscript from 100 pages to 69. In subsequent discussions with GPT-6.3 Astra, we developed the extensions in Theorems [ref], [ref] and [ref].",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Critical stochastic heat flow for planar directed polymers with non-summable spatial correlations",
+"v": 1
+},
+"2612.28268": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…implementation of the algorithm for the small population size . Statement on AI use No AI was used in this work (neither in the generation of ideas, nor in the production of this manuscript). Statement on data and…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Perfect simulation of S-I-R epidemics conditioned on removals",
+"v": 1
+},
+"2612.28276": {
+"ai": {
+"f": [
+"openai"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…nghai Municipality (Grant No. 23JC1400300), and the Pujiang Program of Shanghai Magnolia Talent Plan (Grant No. 24PJD002). The authors used OpenAI Codex to polish the English and to assist in writing and reviewing the numerical code. The authors assume responsibility for all content.…"
+}
+],
+"st": "The authors used OpenAI Codex to polish the English and to assist in writing and reviewing the numerical code.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.NA",
+"cs.NA",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "A total variation limiter for stochastic conservation laws with DG spatial discretization and SSPRK3-Milstein time stepping",
+"v": 1
+},
+"2612.28304": {
+"c": [
+"math-ph",
+"math.FA",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Spectral analysis of the linearized Henderson problem",
+"v": 1
+},
+"2612.28381": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…ast , the number of epsilon misses 0.75 The author has not used any AI for this work, neither for the mathematics, statistics, probability, or generating of ideas, nor, in particular, for the actual writing of…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR",
+"math.ST",
+"stat.TH"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "The last time the sample mean is $\\boldsymbol{\\varepsilon}$ away from its target, for infinite variance stable distributions",
+"v": 1
+},
+"2612.28384": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ip Disclaimer: Usage of AI. During the preparation of this manuscript, the authors combined Anthropic's Claude and OpenAI's ChatGPT to assist with language verification, mathematical checking, and (adversarial) revisions of the proofs. All revisions/suggestions were veri…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…responsible for them. Disclaimer: Usage of AI. During the preparation of this manuscript, the authors combined Anthropic's Claude and OpenAI's ChatGPT to assist with language verification, mathematical checking, and (adversarial) revisions of the proofs. All r…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ive Agency (EACEA). Neither the European Union nor EACEA can be held responsible for them. Disclaimer: Usage of AI. During the preparation of this manuscript, the authors combined Anthropic's Claude and OpenAI's ChatGPT to assist with language verificat…"
+}
+],
+"st": "Disclaimer: Usage of AI. During the preparation of this manuscript, the authors combined Anthropic's Claude and OpenAI's ChatGPT to assist with language verification, mathematical checking, and (adversarial) revisions of the proofs.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Sliced and classical Wasserstein distances: Explicit H\\\"older bounds under moment assumptions",
+"v": 1
+},
+"2612.28396": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "A joint bidirectional stochastic order with an application to index funds",
+"v": 1
+},
+"2612.28397": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…from ANR Grant No. ANR-23-CE30-0020-01 EDIPS. During the preparation of this manuscript, the authors used Claude (Anthropic, Opus 5.5) and ChatGPT (OpenAI, GPT-6) to help check calculations, to reword some textual passages, and to generate the code used for the numerical tests. The a…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…nd GS acknowledge support from ANR Grant No. ANR-23-CE30-0020-01 EDIPS. During the preparation of this manuscript, the authors used Claude (Anthropic, Opus 5.5) and ChatGPT (OpenAI, GPT-6) to help check calculations, to reword some textual passages, and to generate the code used for the…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…d some textual passages, and to generate the code used for the numerical tests. The authors reviewed, validated and critically assessed all AI-assisted outputs and take full responsibility for the content of the manuscript. equation…"
+}
+],
+"st": "During the preparation of this manuscript, the authors used Claude (Anthropic, Opus 5.5) and ChatGPT (OpenAI, GPT-6) The authors reviewed, validated and critically assessed all AI-assisted outputs and take full responsibility for the content of the manuscript.",
+"tier": "wri",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"cond-mat.stat-mech",
+"cond-mat.dis-nn",
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Replica approach to top-eigenvalue large deviations: localization transition in diluted Gaussian Wigner matrices",
+"v": 1
+},
+"2612.28431": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Claude Sonnet",
+"x": "…sult of Kondratiev and Lytvynov [cite]. The authors have worked on improving the result, with the usage of Claude Sonnet 5 and Claude Opus 4.8 limited to discussion of known results and searching for literature. The author has written down the proofs…"
+},
+{
+"f": "generic",
+"t": "LLM",
+"x": "…the bound [ref] yields Disclosure of AI usage The author had used the assistance of LLM for various tasks, including discussion for understanding of standard or known results, literature research, checking for some calculations…"
+}
+],
+"st": "Disclosure of AI usage The author had used the assistance of LLM for various tasks, including discussion for understanding of standard or known results, literature research, checking for some calculations and discussion of proof strategies. The authors have worked on improving the result, with the usage of Claude Sonnet 5 and Claude Opus 4.8 limited to discussion of known results and searching for literature.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Witten Laplacian method for Gibbs point processes: exponential decay of correlations",
+"v": 1
+},
+"2612.28432": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…e family of extremal distributions and the properties of the bound [ref]. Artificial intelligence (AI) use disclosure. ChatGPT (OpenAI) was used in the preparation of this manuscript for publication, in particular to identify errors in the draft and gaps in the proo…"
+},
+{
+"f": "generic",
+"t": "Artificial intelligence",
+"x": "…on presents several observations concerning the family of extremal distributions and the properties of the bound [ref]. Artificial intelligence (AI) use disclosure. ChatGPT (OpenAI) was used in the preparation of this manuscript for publication, in particular to identify errors in…"
+}
+],
+"st": "Artificial intelligence (AI) use disclosure. ChatGPT (OpenAI) was used in the preparation of this manuscript for publication, in particular to identify errors in the draft and gaps in the proofs, as well as to assist with translation into English and language polishing. All AI-generated suggestions incorporated into the manuscript were manually checked by the author, who takes full responsibility for the content and mathematical results of the paper.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR",
+"math.ST",
+"stat.TH"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Gauss Inequality for Star-Unimodal Random Vectors: A Direct Proof and Sharpness",
+"v": 1
+},
+"2612.28450": {
+"ai": {
+"f": [
+"google",
+"generic"
+],
+"s": [
+{
+"f": "google",
+"t": "Gemini 4",
+"x": "…completes the proof. AI assistance. The underlying ideas are due to the author and his colleagues. Google Gemini 4 Hydrogen was used to review the mathematical arguments, check spelling and grammar, and sharpen the dependence on in the inequalities of Th…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…onverges, and hence that, almost surely, there is a random such that for all , This completes the proof. AI assistance. The underlying ideas are due to the author and his colleagues. Google Gemini 4 Hydrogen was used to review the mathematical ar…"
+}
+],
+"st": "AI assistance. The underlying ideas are due to the author and his colleagues. Google Gemini 4 Hydrogen was used to review the mathematical arguments, check spelling and grammar, and sharpen the dependence on in the inequalities of Theorem [ref].",
+"tier": "sub",
+"uf": [
+"google"
+]
+},
+"c": [
+"math.NT",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Random Dirichlet series in vertical lines",
+"v": 1
+},
+"2612.28452": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…on path spaces over the full input domain and couples them to their finite-width counterparts uniformly on compact input sets. Use of AI We used Astra 6.2 and Sol 6.2 to find references and revise the exposition. These tools also helped us extend the coupling result to the…"
+}
+],
+"st": "Use of AI We used Astra 6.2 and Sol 6.2 to find references and revise the exposition. These tools also helped us extend the coupling result to the backward activations. In particular, they helped us use the continuity of the Gaussian adjoint term to establish the existence of a continuous modification (Lemma [ref]).",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"cs.LG",
+"math.PR",
+"stat.ML"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Operator representations of maximal-update limits for neural networks and pathwise continuous couplings with uniform error bounds on compacta",
+"v": 1
+},
+"2612.28464": {
+"c": [
+"q-fin.PR",
+"math.PR",
+"q-fin.MF"
+],
+"d": "2026-11-18",
+"scan": "tex",
+"sv": 1,
+"t": "Option Pricing under P\\'olya Urn Type Processes",
+"v": 1
+},
+"2612.28469": {
+"c": [
+"math.RA",
+"math.PR"
+],
+"d": "2026-12-11",
+"scan": "tex",
+"sv": 1,
+"t": "Eigenvalue region for monotone stochastic matrices of order 4",
+"v": 1
+},
+"2612.28515": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…efootnote] [#1] authblk orcidlink []Cecilia Holmgren Supported by the Wallenberg AI, Autonomous Systems and Software Program (WASP) funded by the Knut and Alice Wallenberg Foundation, the Ragnar Söderberg's Foundation and t…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR",
+"math.CO"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Cutting Resilient Split Trees",
+"v": 1
+},
+"2612.28522": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…ardinality exactly . Consequently the factor in the upper bound of [cite] is optimal up to a numerical constant. Use of AI. This paper was prepared with the assistance of GPT ASTA 6.3. 9 F Y. Fang, Dimension-fre…"
+}
+],
+"st": "Use of AI. This paper was prepared with the assistance of GPT ASTA 6.3.",
+"tier": "wri",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Two-sided estimates for the spectral norm of matrices with independent entries",
+"v": 1
+},
+"2612.28573": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…ts in [cite], as part of a research program. After the manuscript was completely written and nearly finalized, they used AI tools (ChatGPT and Claude) to check the arguments and improve the presentation. Claude suggested that with a small adjustment in three places of the proof…"
+},
+{
+"f": "anthropic",
+"t": "Claude",
+"x": "…CaoChen1, as part of a research program. After the manuscript was completely written and nearly finalized, they used AI tools (ChatGPT and Claude) to check the arguments and improve the presentation. Claude suggested that with a small adjustment in three places of the proofs, our resu…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…Council of Hong Kong, and by a direct grant for research (4053774) from the Chinese University of Hong Kong. AI Usage Disclosure. The authors first studied and developed the proofs for the quenched invariance principle in the i.i.d. random environmen…"
+}
+],
+"st": "AI Usage Disclosure. The authors first studied and developed the proofs for the quenched invariance principle in the i.i.d. random environments in 2023, alongside with the results in [cite], as part of a research program. After the manuscript was completely written and nearly finalized, they used AI tools (ChatGPT and Claude) to check the arguments and improve the presentation. Claude suggested that with a small adjustment in three places of the proofs, our results can be extended from the i.i.d random environments to locally symmetric, polynomially mixing environments, which we did in this final version.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Stochastic Homogenization on Generalized Unbounded Sierpi\\'{n}ski Carpets",
+"v": 1
+},
+"2612.28791": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6",
+"x": "…ive AI and AI-assisted technologies in the manuscript preparation process During the preparation of this work, the authors used OpenAI GPT-6 Astra in order to proofread. After using this service, the authors reviewed and edited the content as needed and take full responsibility f…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…9. C.K. thanks Herold Dehling for a useful discussion on laws of the iterated logarithm in function spaces. Declaration of generative AI and AI-assisted technologies in the manuscript preparation process During the preparation of this work, the authors used OpenAI GPT-6…"
+}
+],
+"st": "Declaration of generative AI and AI-assisted technologies in the During the preparation of this work, the authors used OpenAI GPT-6 Astra in order to proofread.",
+"tier": "wri",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math-ph",
+"math.MP",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Spherical random field model in log-log scaling and beyond",
+"v": 1
+},
+"2612.28882": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…bitemLeb74 J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys., 35:87--92, 1974. OAI26 OpenAI. An Isolated Particle Pole for the Two-Dimensional O(3) Spin Field. OpenAI Math Release preprint, 2026. O…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…ity in [ref]. Finally, since for all sufficiently large , all degrees of belong to . Suppose . Then AI statement The authors began working together on the upper gap question in October 2023. Over the following years, they obtained several pa…"
+}
+],
+"st": "They shared their drafts of the mixing results with AI tools and worked interactively with those tools to adapt the methods. AI tools provided substantial assistance in carrying out these ideas and preparing a preliminary draft. The authors then rewrote the paper in full by hand and AI was used to typeset the handwritten paper.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "An upper gap for the near-critical planar Ising model",
+"v": 1
+},
+"2612.28928": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…nction of sparse random matrices, journal=J. Phys. A, volume=24, date=1991, pages=2273--2286 OpenAI2026article author=OpenAI, title=https://github.com/openai/math/tree/main/preprints/GOE-bulk-universality-for-fixed-degree-random-regular-graphs-September-23…"
+},
+{
+"f": "anthropic",
+"t": "Claude Opus",
+"x": "…on to those vertices. This idea came entirely from the model. We then worked with the model to write the paper and check the proof. We used Claude Opus 5.5 for proofreading and for generating Figure [ref]. Proof strategy As explained in Sec…"
+},
+{
+"f": "generic",
+"t": "LLM",
+"x": "…nnounced. We pursued energy averaging and truncation, and had not completed a proof when we asked GPT-Astra 6.2 to work on the problem. The LLM completed the argument by introducing the idea of sampling vertices and restricting the Green function to those vertices. This idea came en…"
+}
+],
+"st": "Use of AI.\\ We began working on bulk universality for Erd os--R\\'enyi graphs with diverging mean degree when the characterization in [cite] was announced. The LLM completed the argument by introducing the idea of sampling vertices and restricting the Green function to those vertices. We used Claude Opus 5.5 for proofreading and for generating Figure [ref].",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"math-ph",
+"math.MP"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Bulk universality for Erd\\H{o}s-R\\'enyi graphs with diverging mean degree",
+"v": 1
+},
+"2612.28963": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…Nimish Pujara, and Robert Argus for helpful discussions. This work was supported in part by a grant of access to OpenAI models through the ChatGPT for Academic Researchers program. Access to Claude (Anthropic) for this research group was supported through the Claude Team plan for scien…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…is work was supported in part by a grant of access to OpenAI models through the ChatGPT for Academic Researchers program. Access to Claude (Anthropic) for this research group was supported through the Claude Team plan for scientists. Use of generative AI We used ChatGPT for prelim…"
+},
+{
+"f": "generic",
+"t": "generative AI",
+"x": "…rchers program. Access to Claude (Anthropic) for this research group was supported through the Claude Team plan for scientists. Use of generative AI We used ChatGPT for preliminary calculations and Anthropic's Claude (Fable 5.1) to develop the exact step from the transition kernel and…"
+}
+],
+"st": "Use of generative AI We used ChatGPT for preliminary calculations and Anthropic's Claude (Fable 5.1) to develop the exact step from the transition kernel and formulate the splitting scheme. Claude (Fable 5.2) and OpenAI Codex (GPT-6) helped us draft proofs for the exact drift step and review the discrete-corrector argument for weak convergence. We also used AI assistance to write and test MATLAB code, check the literature, and edit the manuscript.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"cs.NA",
+"math.NA"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "A sticky step: an Euler-Maruyama-type method for sticky Brownian motion",
+"v": 1
+},
+"2612.29010": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Artificial Intelligence",
+"x": "…ly Monotone Polygonal Euler Schemes: Asymptotic and MLMC Analysis Dong-Young Lim Department of Industrial Engineering, Artificial Intelligence Graduate School, UNIST, Ulsan, South Korea, Danqi Zhuang Department of Mathematics and Statistics, University of Strathclyde, Gla…"
+}
+],
+"tier": "men"
+},
+"c": [
+"math.PR",
+"cs.NA",
+"math.NA"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Strongly Monotone Polygonal Euler Schemes: Asymptotic and MLMC Analysis",
+"v": 1
+},
+"2612.29060": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…ses, we compare our result with [cite] and prove Corollaries [ref] and [ref]. Acknowledgments and AI statement All results in this work are due to the authors. Opus 5.5 was used for proof-reading and to create the Lean 4 formalisation, whi…"
+}
+],
+"st": "Opus 5.5 was used for proof-reading and to create the Lean 4 formalisation, which is available under https://github.com/MaximGerspach/TwistedZetaCorrelations.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.NT",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Twisted Correlations of Zeta Zeros",
+"v": 1
+},
+"2612.29069": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "Large Language Models",
+"x": "…l de Investigación and by the FSE+, project PID2021-123405NB-I00; and by the project PID2024-160033NB-I00. LLM usage disclosure: Large Language Models were used as a supplementary tool during the development of this manuscript, primarily in the process of revision and troubleshooting. All…"
+}
+],
+"st": "LLM usage disclosure: Large Language Models were used as a supplementary tool during the development of this manuscript, primarily in the process of revision and troubleshooting. All AI-generated suggestions were treated strictly as advisory, and the author rigorously reviewed, adapted, and mathematically verified all outputs independently, taking full responsibility for the final content and validity of this work.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Equidistribution of point processes on compact manifolds for $p$-Wasserstein metrics",
+"v": 1
+},
+"2612.29180": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…noindent Statement on AI use. The authors have been interested in Question [ref] since 2019. Following the public release of ChatGPT-6.3 Astra, the authors revisited this question with its assistance. ChatGPT-6.3 Astra constructed the counterexample presented in this pape…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…6J0141). P.\\ Tang is supported by the National Natural Science Foundation of China No.\\ 12571151. Statement on AI use. The authors have been interested in Question [ref] since 2019. Following the public release of ChatGPT-6.3 Astra, the autho…"
+}
+],
+"st": "Statement on AI use. The authors have been interested in Question [ref] since 2019. Following the public release of ChatGPT-6.3 Astra, the authors revisited this question with its assistance. ChatGPT-6.3 Astra constructed the counterexample presented in this paper and produced an initial, condensed draft of the manuscript. During the revision process, the authors also used ChatGPT-6.3 Astra to assist with the exposition and language editing.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "One-ended Cayley graphs with uniqueness threshold one",
+"v": 1
+},
+"2612.29204": {
+"c": [
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "A Sharp Threshold for Pathwise Uniqueness in the Stochastic Heat Equation with Stable Branching",
+"v": 1
+},
+"2612.29216": {
+"ai": {
+"f": [
+"openai",
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "OpenAI",
+"x": "…s Use of AI tools. The author posed the problem and developed all mathematical arguments and proofs in this paper. Large language models (OpenAI’s GPT and Anthropic’s Claude) were used as auxiliary tools to assist with bibliographic and prior-art searches, to perform independent math…"
+},
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…ls. The author posed the problem and developed all mathematical arguments and proofs in this paper. Large language models (OpenAI’s GPT and Anthropic’s Claude) were used as auxiliary tools to assist with bibliographic and prior-art searches, to perform independent mathematical and numeric…"
+},
+{
+"f": "generic",
+"t": "Large language models",
+"x": "…e my own. Declarations Use of AI tools. The author posed the problem and developed all mathematical arguments and proofs in this paper. Large language models (OpenAI’s GPT and Anthropic’s Claude) were used as auxiliary tools to assist with bibliographic and prior-art searches, to perform independ…"
+}
+],
+"st": "Use of AI tools. Large language models (OpenAI’s GPT and Anthropic’s Claude) were used as auxiliary tools to assist with bibliographic and prior-art searches, to perform independent mathematical and numerical consistency checks, in drafting and editing the exposition, and to help develop the plotting script for Figures 1–3.",
+"tier": "sub",
+"uf": [
+"openai",
+"anthropic"
+]
+},
+"c": [
+"math.MG",
+"math.AP",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "pdf",
+"sv": 1,
+"t": "Ball rigidity and global stability from boundary chord means",
+"v": 1
+},
+"2612.29233": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "GPT-6.2",
+"x": "…al-weight case of Theorem [ref]. The authors gave a sketch of the proof, and the complete proof was provided by GPT-6.2. This served as the starting point for our study of entropy increments of log-concave sums. Later, GPT-6.2 was used to extend it to general…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…Z26 before it was posted on arXiv. The work is supported by the National Natural Science Foundation of China (NSFC) grant 62201175. AI Declaration. AI tools were used extensively in this work. The respective main contributions of the authors and AI tools are specified belo…"
+}
+],
+"st": "AI Declaration. AI tools were used extensively in this work. The respective main contributions of the authors and AI tools are specified below. The authors gave a sketch of the proof, and the complete proof was provided by GPT-6.2. Later, GPT-6.2 was used to extend it to general R\\'enyi orders with equal weights, and eventually to Theorem [ref] with a unified proof. The results on Shannon entropy increments (Theorems [ref] and [ref]) were obtained by GPT-6.2. GPT-6.2 was also used to polish the introduction, whose first draft was written by the authors.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"cs.IT",
+"math.FA",
+"math.IT",
+"math.MG",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "R\\'enyi entropy increments of weighted log-concave sums and differences",
+"v": 1
+},
+"2612.29273": {
+"ai": {
+"f": [
+"anthropic",
+"generic"
+],
+"s": [
+{
+"f": "anthropic",
+"t": "Anthropic",
+"x": "…d by projecting onto the shared noise. 2ex Use of artificial intelligence. The author worked with Claude Opus 5.5 (Anthropic) to write this paper. It was the author's idea to consider an entropic inequality dual to the functional inequality of Corollary cor:t…"
+},
+{
+"f": "generic",
+"t": "artificial intelligence",
+"x": "…nlinearly coupled Brownian motions, with a common minorant obtained by projecting onto the shared noise. 2ex Use of artificial intelligence. The author worked with Claude Opus 5.5 (Anthropic) to write this paper. It was the author's idea to consider an entropic inequality dual…"
+}
+],
+"st": "Use of artificial intelligence. The author worked with Claude Opus 5.5 (Anthropic) to write this paper. Claude helped to improve the argument, developed the proof of Lemma [ref], and was used to aid writing and editing.",
+"tier": "sub",
+"uf": [
+"anthropic"
+]
+},
+"c": [
+"math.PR",
+"cs.IT",
+"math.FA",
+"math.IT"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Convex-order Minorants and an Entropic Gaussian Correlation Inequality",
+"v": 1
+},
+"2612.29309": {
+"ai": {
+"f": [
+"generic"
+],
+"s": [
+{
+"f": "generic",
+"t": "AI",
+"x": "…d a film that presents the proof in layers is at . The proofs and the text were developed with substantial assistance from AI systems. The author has checked them and takes full responsibility for the content. The plan of the proof This sectio…"
+}
+],
+"st": "The proofs and the text were developed with substantial assistance from AI systems.",
+"tier": "sub",
+"uf": []
+},
+"c": [
+"math.CO",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "Finite-horizon win probabilities in Litt's game",
+"v": 1
+},
+"2612.29345": {
+"ai": {
+"f": [
+"openai",
+"generic"
+],
+"s": [
+{
+"f": "openai",
+"t": "ChatGPT",
+"x": "…with , this assumption follows from the upper square function estimate. AI disclosure statement The authors used various versions of ChatGPT by OpenAI throughout this project. In the spring of 2026, the authors obtained the characterisation of stochastic maximal -regularity in Th…"
+},
+{
+"f": "generic",
+"t": "AI",
+"x": "…t -sectorial. By Theorem [ref] with , this assumption follows from the upper square function estimate. AI disclosure statement The authors used various versions of ChatGPT by OpenAI throughout this project. In the spring of 2026, the authors ob…"
+}
+],
+"st": "AI disclosure statement The authors used various versions of ChatGPT by OpenAI throughout this project. In the spring of 2026, the authors obtained the characterisation of stochastic maximal -regularity in Theorem [ref] and prepared a first version of the manuscript, using models from the GPT-5 family. A second version of the manuscript was prepared in September 2026 with the assistance of GPT-5.6. In preparing the final version in December 2026, the authors used GPT-6.3 Astra to explore simplifications of proofs, check mathematical arguments, search for relevant references and improve the exposition.",
+"tier": "sub",
+"uf": [
+"openai"
+]
+},
+"c": [
+"math.FA",
+"math.AP",
+"math.PR"
+],
+"d": "2026-12-17",
+"scan": "tex",
+"sv": 1,
+"t": "New thoughts on stochastic maximal regularity: a harmonic analytic approach",
 "v": 1
 }
 }
